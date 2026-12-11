@@ -1,15 +1,16 @@
 cff-version: 1.2.0
-message: "If you use these data, please cite the associated article and this archived dataset."
+message: "If you use these data or this code, please cite the associated article and the version of this dataset that you used."
 title: "Operational conversion of hazard information into human protective action across 11 major disasters - research data and code"
 type: dataset
 authors:
   - family-names: Kim
     given-names: Seungjin
-version: 1.0.0
-date-released: 2026-09-01
+    orcid: "https://orcid.org/0009-0007-6876-0777"
+    affiliation: "Institute for Industrial Policy Studies (IPS), Seoul, Republic of Korea"
+version: 1.1.0
 repository-code: "https://github.com/seungjin-data/cee-protection-chain-11-disasters"
+license: CC-BY-4.0
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.22226107"
-license: CC-BY-4.0
-doi: "10.5281/zenodo.22226107"
+    value: "10.5281/zenodo.22226106"
+    description: "Concept DOI (all versions). The version DOI of 1.1.0 is added when Zenodo assigns it."

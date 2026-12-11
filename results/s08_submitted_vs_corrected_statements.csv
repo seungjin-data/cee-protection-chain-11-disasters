@@ -1,0 +1,6 @@
+statement,as_submitted,corrected,holds_in_exclusion_sets
+S1 and S3 observed in every event,Does not hold,Holds,0 of 11 (submitted); 11 of 11 (corrected)
+S5 the least often observed stage,Holds,Holds,11 of 11 (submitted); 11 of 11 (corrected)
+"Upstream stages (S1-S3) observed at least as often as downstream stages (S4-S5), mean share",Holds,Holds,11 of 11 (submitted); 11 of 11 (corrected)
+Each discontinuity at a different transition,Holds,Holds,11 of 11 (submitted); 11 of 11 (corrected)
+A connected chain present,Holds,Holds,10 of 11 (submitted); 10 of 11 (corrected)

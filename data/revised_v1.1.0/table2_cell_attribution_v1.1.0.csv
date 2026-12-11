@@ -1,0 +1,91 @@
+row,event_and_locality,operational_state,symbol,attribution_basis,relation_to_local_impact
+1,"West Japan 2018 — Mabi, Kurashiki",Authority,○,Unresolved in the record,Unresolved
+1,"West Japan 2018 — Mabi, Kurashiki",Request,●†,Municipal request for Self-Defense Forces; concerns an agency other than the FDMA row,Unresolved
+1,"West Japan 2018 — Mabi, Kurashiki",Dispatch,●†,Record states it is not specific to Mabi,Unresolved
+1,"West Japan 2018 — Mabi, Kurashiki",Arrival,○,Unresolved in the record,Unresolved
+1,"West Japan 2018 — Mabi, Kurashiki",Deployment,○,Unresolved in the record,Unresolved
+1,"West Japan 2018 — Mabi, Kurashiki",Field action,●†,"Event-wide shelter figure, not specific to Mabi",Unresolved
+2,Hagibis 2019 — Nationwide,Authority,●,Nationwide row; national FDMA action,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall
+2,Hagibis 2019 — Nationwide,Request,●,Nationwide row; request to prefectures,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall
+2,Hagibis 2019 — Nationwide,Dispatch,●,"Nationwide row; dispatch to Miyagi, Nagano and Fukushima",Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall
+2,Hagibis 2019 — Nationwide,Arrival,○,Unresolved in the record,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall
+2,Hagibis 2019 — Nationwide,Deployment,●,Nationwide row; teams operated six days,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall
+2,Hagibis 2019 — Nationwide,Field action,●,Nationwide row; rescues by the teams,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall
+3,Lekima 2019 — Zhejiang province,Authority,●,Level II response issued for Typhoon Lekima by the national headquarters; jurisdiction contains Zhejiang,Before landfall (forward positioning); relation to impact in individual localities not established
+3,Lekima 2019 — Zhejiang province,Request,○,Unresolved in the record,Before landfall (forward positioning); relation to impact in individual localities not established
+3,Lekima 2019 — Zhejiang province,Dispatch,●,"Record places 1,000 personnel, 70 vehicles and 145 boats in coastal and island areas of Zhejiang",Before landfall (forward positioning); relation to impact in individual localities not established
+3,Lekima 2019 — Zhejiang province,Arrival,○,Unresolved in the record,Before landfall (forward positioning); relation to impact in individual localities not established
+3,Lekima 2019 — Zhejiang province,Deployment,○,Unresolved in the record,Before landfall (forward positioning); relation to impact in individual localities not established
+3,Lekima 2019 — Zhejiang province,Field action,●†,Cumulative fire-service total; the record does not place it in Zhejiang,Before landfall (forward positioning); relation to impact in individual localities not established
+4,Black Summer 2019–20 — Whole season (no single event-wide reference),Authority,●,Whole-season row; federal reserve call-out,Unresolved
+4,Black Summer 2019–20 — Whole season (no single event-wide reference),Request,○,Unresolved in the record,Unresolved
+4,Black Summer 2019–20 — Whole season (no single event-wide reference),Dispatch,○,Unresolved in the record,Unresolved
+4,Black Summer 2019–20 — Whole season (no single event-wide reference),Arrival,○,Unresolved in the record,Unresolved
+4,Black Summer 2019–20 — Whole season (no single event-wide reference),Deployment,●,Whole-season row; Operation Bushfire Assist,Unresolved
+4,Black Summer 2019–20 — Whole season (no single event-wide reference),Field action,●,Whole-season row; Mallacoota evacuation within the season,Unresolved
+5,Zhengzhou 2021 — Mountainous districts,Authority,●,Central instruction issued for this flood; jurisdiction contains the mountainous districts,Unresolved
+5,Zhengzhou 2021 — Mountainous districts,Request,○,Unresolved in the record,Unresolved
+5,Zhengzhou 2021 — Mountainous districts,Dispatch,○,Unresolved in the record,Unresolved
+5,Zhengzhou 2021 — Mountainous districts,Arrival,○,Unresolved in the record,Unresolved
+5,Zhengzhou 2021 — Mountainous districts,Deployment,●†,PLA and armed-police deployment; the record states no locality,Unresolved
+5,Zhengzhou 2021 — Mountainous districts,Field action,○,Unresolved in the record,Unresolved
+6,Zhengzhou 2021 — Urban core,Authority,○,Unresolved in the record,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established
+6,Zhengzhou 2021 — Urban core,Request,○,Unresolved in the record,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established
+6,Zhengzhou 2021 — Urban core,Dispatch,○,Unresolved in the record,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established
+6,Zhengzhou 2021 — Urban core,Arrival,○,Unresolved in the record,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established
+6,Zhengzhou 2021 — Urban core,Deployment,○,Unresolved in the record,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established
+6,Zhengzhou 2021 — Urban core,Field action,●†,Transfer downstream of Guojiazui Reservoir; the record does not place it in the urban core of the row,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established
+7,Ahr valley 2021 — Altenahr,Authority,●,District Alarmstufe 5 for this flood; district contains Altenahr,Post-impact
+7,Ahr valley 2021 — Altenahr,Request,●,District request for federal forces; district contains Altenahr,Post-impact
+7,Ahr valley 2021 — Altenahr,Dispatch,●†,Federal forces en route; destination not stated,Post-impact
+7,Ahr valley 2021 — Altenahr,Arrival,○,Unresolved in the record,Post-impact
+7,Ahr valley 2021 — Altenahr,Deployment,○,Unresolved in the record,Post-impact
+7,Ahr valley 2021 — Altenahr,Field action,○,Unresolved in the record,Post-impact
+8,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,Authority,●,District Alarmstufe 5; separate military medical operation approved,Post-impact
+8,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,Request,●,District request; district contains Bad Neuenahr-Ahrweiler,Post-impact
+8,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,Dispatch,●†,Federal forces en route; destination not stated,Post-impact
+8,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,Arrival,●,Military medical team at the staging area in Ahrweiler,Post-impact
+8,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,Deployment,●,Medical team sent to a hotel in Ahrweiler,Post-impact
+8,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,Field action,●,20 people brought out in Ahrweiler,Post-impact
+9,Ahr valley 2021 — Sinzig,Authority,●,District Alarmstufe 5; district contains Sinzig,Impact-overlapping
+9,Ahr valley 2021 — Sinzig,Request,●,District request; district contains Sinzig,Impact-overlapping
+9,Ahr valley 2021 — Sinzig,Dispatch,●†,Federal forces en route; destination not stated,Impact-overlapping
+9,Ahr valley 2021 — Sinzig,Arrival,●,"Remagen fire service at In den Ahrwiesen, Sinzig",Impact-overlapping
+9,Ahr valley 2021 — Sinzig,Deployment,●,Fire-service evacuation task in Sinzig (source passage on Sinzig),Impact-overlapping
+9,Ahr valley 2021 — Sinzig,Field action,●,About 500 evacuations at named Sinzig streets,Impact-overlapping
+10,BC heat dome 2021 — British Columbia,Authority,○,Unresolved in the record,Impact-overlapping
+10,BC heat dome 2021 — British Columbia,Request,○,Unresolved in the record,Impact-overlapping
+10,BC heat dome 2021 — British Columbia,Dispatch,○,Unresolved in the record,Impact-overlapping
+10,BC heat dome 2021 — British Columbia,Arrival,○,Unresolved in the record,Impact-overlapping
+10,BC heat dome 2021 — British Columbia,Deployment,●,Province-wide row; PHSA and BCEHS,Impact-overlapping
+10,BC heat dome 2021 — British Columbia,Field action,○,Unresolved in the record,Impact-overlapping
+11,Osong 2023 — Gungpyeong 2 underpass,Authority,○,Unresolved in the record,Unresolved
+11,Osong 2023 — Gungpyeong 2 underpass,Request,○,Unresolved in the record,Unresolved
+11,Osong 2023 — Gungpyeong 2 underpass,Dispatch,○,Unresolved in the record,Unresolved
+11,Osong 2023 — Gungpyeong 2 underpass,Arrival,●,Fire headquarters at the inundation site; the only agency,Unresolved
+11,Osong 2023 — Gungpyeong 2 underpass,Deployment,○,Unresolved in the record,Unresolved
+11,Osong 2023 — Gungpyeong 2 underpass,Field action,●,Nine people rescued; the source concerns this underpass only,Unresolved
+12,Maui 2023 — Lahaina,Authority,●,State proclamation issued for these wildfires; jurisdiction contains Lahaina,Post-impact
+12,Maui 2023 — Lahaina,Request,○,Unresolved in the record,Post-impact
+12,Maui 2023 — Lahaina,Dispatch,○,Unresolved in the record,Post-impact
+12,Maui 2023 — Lahaina,Arrival,○,Unresolved in the record,Post-impact
+12,Maui 2023 — Lahaina,Deployment,●†,About 50 Guard personnel mobilised; the record does not place them in Lahaina,Post-impact
+12,Maui 2023 — Lahaina,Field action,●†,Guard support to search and recovery; the record does not place it in Lahaina,Post-impact
+13,Valencia 2024 — Utiel-Requena,Authority,●,UME activated for Utiel-Requena,Post-impact
+13,Valencia 2024 — Utiel-Requena,Request,●,Request by the regional government; region contains Utiel-Requena,Post-impact
+13,Valencia 2024 — Utiel-Requena,Dispatch,●,UME elements dispatched 15:28-16:36; the frozen record attributes this activity to Utiel-Requena,Post-impact
+13,Valencia 2024 — Utiel-Requena,Arrival,●,Arrival on site 17:35 in Utiel-Requena (same record),Post-impact
+13,Valencia 2024 — Utiel-Requena,Deployment,○,Unresolved in the record,Post-impact
+13,Valencia 2024 — Utiel-Requena,Field action,●,First rescues 17:55 in Utiel-Requena (same record),Post-impact
+14,Valencia 2024 — Poyo / L'Horta Sud,Authority,●†,Activation before 20:36 limited to Utiel-Requena,Unresolved
+14,Valencia 2024 — Poyo / L'Horta Sud,Request,●,Province-wide request at 20:36 issued for this event by the regional government; region contains Poyo / L'Horta Sud,Unresolved
+14,Valencia 2024 — Poyo / L'Horta Sud,Dispatch,○,Unresolved in the record,Unresolved
+14,Valencia 2024 — Poyo / L'Horta Sud,Arrival,○,Unresolved in the record,Unresolved
+14,Valencia 2024 — Poyo / L'Horta Sud,Deployment,○,Unresolved in the record,Unresolved
+14,Valencia 2024 — Poyo / L'Horta Sud,Field action,○,Unresolved in the record,Unresolved
+15,Blatten 2025 — Blatten,Authority,●,Cantonal special situation declared for this event; canton contains Blatten,Unresolved
+15,Blatten 2025 — Blatten,Request,●,Cantonal request for military support for this event,Unresolved
+15,Blatten 2025 — Blatten,Dispatch,○,Unresolved in the record,Unresolved
+15,Blatten 2025 — Blatten,Arrival,○,Unresolved in the record,Unresolved
+15,Blatten 2025 — Blatten,Deployment,●,Civil protection deployed; the cantonal source concerns Blatten,Unresolved
+15,Blatten 2025 — Blatten,Field action,●,Situation assessment and police-led search; the cantonal source concerns Blatten,Unresolved

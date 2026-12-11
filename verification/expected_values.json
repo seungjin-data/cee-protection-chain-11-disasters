@@ -1,0 +1,24 @@
+{
+ "description": "Values reported in the revised manuscript and Supplementary Information, compared with the results computed by scripts/s11_check_reported_values.py. Kappa values are compared at two decimal places as reported.",
+ "values": {
+  "events": 11,
+  "countries": 9,
+  "event_locality_records": 15,
+  "observed_by_stage_corrected": [11, 10, 11, 10, 8],
+  "observed_by_stage_submitted": [10, 10, 10, 9, 7],
+  "stage_cells_observed_unresolved_nonexecution": [50, 4, 1],
+  "primary_connected_none": [5, 1, 5],
+  "table2_symbols": [37, 12, 41],
+  "cohen_kappa_stages": ["0.48", "0.48", "0.55"],
+  "cohen_kappa_discontinuity": ["0.44", "0.00", "0.00"],
+  "fleiss_kappa_stages": "0.50",
+  "fleiss_kappa_discontinuity": "0.07",
+  "differing_units": 25,
+  "strict_preimpact_yes_events": ["BLATTEN2025"],
+  "strict_preimpact_yes_locality_no_unresolved": [1, 1, 2, 7],
+  "table1_cells_differing_from_manuscript": 0,
+  "table2_cells_differing_from_manuscript": 0,
+  "supplementary_table_1_classification_cells_differing": 0,
+  "leave_one_out_rows_differing_from_supplementary_table_6": 0
+ }
+}

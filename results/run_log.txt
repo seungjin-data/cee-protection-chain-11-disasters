@@ -1,0 +1,138 @@
+run started 2026-12-11T13:27:52+00:00; Python 3.13.18; matplotlib 3.11.2; pillow 13.0.0
+===== s01_integrity.py (exit 0)
+integrity checks: 151 run, 0 failed
+===== s02_stage_counts.py (exit 0)
+submitted	S1	10	0	1
+submitted	S2	10	0	1
+submitted	S3	10	0	1
+submitted	S4	9	1	1
+submitted	S5	7	0	4
+submitted	all 55 cells	46	1	8
+corrected	S1	11	0	0
+corrected	S2	10	0	1
+corrected	S3	11	0	0
+corrected	S4	10	1	0
+corrected	S5	8	0	3
+corrected	all 55 cells	50	1	4
+changed status cells: 4
+===== s03_table1.py (exit 0)
+Table 1: 11 rows x 8 columns; cells differing from the manuscript: 0
+===== s04_table2.py (exit 0)
+Table 2: 90 cells; ● 37, ●† 12, ○ 41; cells differing from the manuscript: 0
+===== s05_preimpact.py (exit 0)
+classification cells differing from Supplementary Table 1: 0
+submitted	3	1	2	5	LEKIMA2019 ZHENGZHOU2021 BLATTEN2025
+corrected	1	1	2	7	BLATTEN2025
+changed: [['LEKIMA2019', 'YES', 'UNRESOLVED'], ['ZHENGZHOU2021', 'YES', 'UNRESOLVED']]
+===== s06_discontinuities.py (exit 0)
+submitted	5	5	1	5	2
+corrected	5	5	1	5	2
+===== s07_agreement.py (exit 0)
+Supplementary Table 3 rows reproduced: 14 | differing from the table: 0
+Cohen kappa (first returns):
+   stage evidence status (55 cells) A vs B_first n 55 agree 48 kappa 0.4776
+   stage evidence status (55 cells) A vs C n 55 agree 47 kappa 0.4787
+   stage evidence status (55 cells) B_first vs C n 55 agree 49 kappa 0.5522
+   primary discontinuity (11 events) A vs B_first n 11 agree 6 kappa 0.4388
+   primary discontinuity (11 events) A vs C n 10 agree 5 kappa 0.0000
+   primary discontinuity (11 events) B_first vs C n 10 agree 3 kappa 0.0000
+Fleiss kappa:
+   stage evidence status (55 cells) A, B_first, C (primary) N 55 kappa 0.4999
+   stage evidence status (55 cells) A, B_v8, C (sensitivity) N 55 kappa 0.4681
+   primary discontinuity (11 events) A, B_first, C (primary) N 10 kappa 0.0693
+   primary discontinuity (11 events) A, B_v8, C (sensitivity) N 10 kappa 0.0182
+differing units: 25 | examination record units: 25 | by decision: {'corrected': 4, 'retained': 14, 'retained, final return of Coder B only': 7}
+===== s08_leave_one_out.py (exit 0)
+None (all 11)	11	11 [10]	10	11 [10]	10 [9]	8 [7]	5	5	1	5
+WJAPAN2018	10	10 [9]	9	10 [9]	9 [8]	7 [6]	4	4	1	5
+HAGIBIS2019	10	10 [9]	9	10 [9]	9 [8]	7 [6]	5	5	1	4
+LEKIMA2019	10	10 [9]	9	10 [9]	9 [8]	7 [6]	5	5	1	4
+BLACKSUMMER2019	10	10	10	10 [9]	9	7 [6]	5	5	1	4
+ZHENGZHOU2021	10	10 [9]	9	10 [9]	9 [8]	7 [6]	4	4	1	5
+AHR2021	10	10 [9]	9	10 [9]	9 [8]	7 [6]	4	4	1	5
+BCHEAT2021	10	10 [9]	9	10 [9]	9 [8]	8 [7]	5	5	1	4
+OSONG2023	10	10 [9]	9	10 [9]	10 [9]	8 [7]	4	4	1	5
+MAUI2023	10	10 [9]	9	10 [9]	9 [8]	7	4	4	1	5
+VALENCIA2024	10	10 [9]	9	10	9 [8]	8 [7]	5	5	1	4
+BLATTEN2025	10	10 [9]	9	10 [9]	9 [8]	7 [6]	5	5	0	5
+S1 and S3 observed in every event | Does not hold | Holds | 0 of 11 (submitted); 11 of 11 (corrected)
+S5 the least often observed stage | Holds | Holds | 11 of 11 (submitted); 11 of 11 (corrected)
+Upstream stages (S1-S3) observed at least as often as downstream stages (S4-S5), mean share | Holds | Holds | 11 of 11 (submitted); 11 of 11 (corrected)
+Each discontinuity at a different transition | Holds | Holds | 11 of 11 (submitted); 11 of 11 (corrected)
+A connected chain present | Holds | Holds | 10 of 11 (submitted); 10 of 11 (corrected)
+rows differing from Supplementary Table 6: 0
+===== s09_compare_versions.py (exit 0)
+01_mobilisation_matrix.csv	15	15	0	103	14
+02_human_protection_audit.csv	11	11	0	23	9
+03_ahr_evidence_matrix.csv	82	82	0	138	82
+04_protection_chain_matrix.csv	11	11	0	9	4
+05_source_registry.csv	185	241	56	78 rows identical	107 v1.0.0 rows changed or removed; 163 v1.1.0 rows changed or new
+  Ahr evidence_status OBSERVED 67 67
+  Ahr evidence_status UNRESOLVED 15 15
+  Ahr execution_state  35 36
+  Ahr execution_state COMPLETED 24 23
+  Ahr execution_state INITIATED 9 9
+  Ahr execution_state NOT_EXECUTED 3 3
+  Ahr execution_state PARTIAL 2 2
+  Ahr execution_state PLANNED 4 4
+  Ahr execution_state UNRESOLVED 5 5
+===== s10_figures.py (exit 0)
+mode: verification (file-level comparison of the 16 deposited figure files)
+mode all; canvas 183 x 150 mm; data data/revised_v1.1.0/04_protection_chain_matrix_v1.1.0.csv bf38a7cb5e2b7934; primary counts {4: 1, 1: 1, 2: 1, 3: 1, 0: 1}; none ['HAGIBIS2019', 'LEKIMA2019', 'BLACKSUMMER2019', 'BCHEAT2021', 'VALENCIA2024'] 
+s10_fig2_drawn_content.csv b60fc9e8396c9c70902fbdf4f8e6512f5379a95bb1b4b8adbb6e91ac35929dd7 
+s10_fig3_drawn_content.csv 23c8993a146363b24c0fbaf99a7790824b661d8f8a8d998f9ca02c0d2c7211ab 
+s10_fig4_drawn_content.csv 5a479b22b51ea41dffa1efbdcfcbedc2da26132745341560764f1d8469406089 
+python	3.13.18	
+platform	Linux-6.18.44-fc-v1523-x86_64-with-glibc2.39	
+matplotlib	3.11.2	3.11.2
+freetype	2.14.3	2.14.3
+freetype_build	local	local
+font normal/normal	fonts/LiberationSans-Regular.ttf 4659bc0c58c5028d	deposited
+font bold/normal	fonts/LiberationSans-Bold.ttf 3973aa5054fb467d	deposited
+font normal/italic	fonts/LiberationSans-Italic.ttf 830c5fa600505fb4	deposited
+drawing environment matches the deposited figures
+Fig1.pdf	3628394d95e2afd9	3628394d95e2afd9	bytes identical	
+Fig1.svg	e989a0d072a06e0c	e989a0d072a06e0c	bytes identical	
+Fig1_600dpi.png	2b88c73a135a445c	2b88c73a135a445c	bytes identical	
+Fig1_600dpi.tif	4996b4a40a56eb50	4996b4a40a56eb50	bytes identical	
+Fig2.pdf	4b1fe37ddc626b81	4b1fe37ddc626b81	bytes identical	
+Fig2.svg	d7fdb75266b37810	d7fdb75266b37810	bytes identical	
+Fig2_600dpi.png	289c2733c16bfc49	289c2733c16bfc49	bytes identical	
+Fig2_600dpi.tif	a78d99b8d42d81a8	a78d99b8d42d81a8	bytes identical	
+Fig3.pdf	5d1737cbb33b5d31	5d1737cbb33b5d31	bytes identical	
+Fig3.svg	bfa9eea3c92f1324	bfa9eea3c92f1324	bytes identical	
+Fig3_600dpi.png	cf53ec8fd1717c44	cf53ec8fd1717c44	bytes identical	
+Fig3_600dpi.tif	713f025d0f0a138f	713f025d0f0a138f	bytes identical	
+Fig4.pdf	d9c7e178ffce3baa	d9c7e178ffce3baa	bytes identical	
+Fig4.svg	03d46f08e4b3490f	03d46f08e4b3490f	bytes identical	
+Fig4_600dpi.png	25474e4ba865abf9	25474e4ba865abf9	bytes identical	
+Fig4_600dpi.tif	e9b1cbef3251df41	e9b1cbef3251df41	bytes identical
+Fig1	(1081, 886)	(1081, 886)	0.0000	identical at 150 dpi
+Fig2	(1081, 952)	(1081, 952)	0.0000	identical at 150 dpi
+Fig3	(1081, 1385)	(1081, 1385)	0.0000	identical at 150 dpi
+Fig4	(1081, 747)	(1081, 747)	0.0000	identical at 150 dpi
+protective_action_street_planned	1	OBSERVED	PLANNED	DE-GSTA-20251027	IV.4.b	APPROXIMATE
+protective_action_street_executed	1	UNRESOLVED	UNRESOLVED	DE-GSTA-20251027	IV.4.b|V	UNKNOWN
+figure check passed: 16 files written; appearance identical at 150 dpi; 16 of 16 files compared with the deposited files, contents identical
+===== s11_check_reported_values.py (exit 0)
+MATCH     events: reported 11 computed 11
+MATCH     countries: reported 9 computed 9
+MATCH     event_locality_records: reported 15 computed 15
+MATCH     observed_by_stage_corrected: reported [11, 10, 11, 10, 8] computed [11, 10, 11, 10, 8]
+MATCH     observed_by_stage_submitted: reported [10, 10, 10, 9, 7] computed [10, 10, 10, 9, 7]
+MATCH     stage_cells_observed_unresolved_nonexecution: reported [50, 4, 1] computed [50, 4, 1]
+MATCH     primary_connected_none: reported [5, 1, 5] computed [5, 1, 5]
+MATCH     table2_symbols: reported [37, 12, 41] computed [37, 12, 41]
+MATCH     cohen_kappa_stages: reported ["0.48", "0.48", "0.55"] computed ["0.48", "0.48", "0.55"]
+MATCH     cohen_kappa_discontinuity: reported ["0.44", "0.00", "0.00"] computed ["0.44", "0.00", "0.00"]
+MATCH     fleiss_kappa_stages: reported "0.50" computed "0.50"
+MATCH     fleiss_kappa_discontinuity: reported "0.07" computed "0.07"
+MATCH     differing_units: reported 25 computed 25
+MATCH     strict_preimpact_yes_events: reported ["BLATTEN2025"] computed ["BLATTEN2025"]
+MATCH     strict_preimpact_yes_locality_no_unresolved: reported [1, 1, 2, 7] computed [1, 1, 2, 7]
+MATCH     table1_cells_differing_from_manuscript: reported 0 computed 0
+MATCH     table2_cells_differing_from_manuscript: reported 0 computed 0
+MATCH     supplementary_table_1_classification_cells_differing: reported 0 computed 0
+MATCH     leave_one_out_rows_differing_from_supplementary_table_6: reported 0 computed 0
+19 of 19 reported values reproduced
+ALL STEPS COMPLETED; ALL CHECKS PASSED

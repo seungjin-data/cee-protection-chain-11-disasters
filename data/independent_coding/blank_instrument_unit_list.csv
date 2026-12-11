@@ -1,0 +1,663 @@
+sheet,unit_id,column,value
+Coding_S1-S5,WJAPAN2018-S1,unit_id,WJAPAN2018-S1
+Coding_S1-S5,WJAPAN2018-S1,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S1,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S1,country,Japan
+Coding_S1-S5,WJAPAN2018-S1,year,2018
+Coding_S1-S5,WJAPAN2018-S1,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S1,stage,S1
+Coding_S1-S5,WJAPAN2018-S1,stage_name,Hazard knowledge
+Coding_S1-S5,WJAPAN2018-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S2,unit_id,WJAPAN2018-S2
+Coding_S1-S5,WJAPAN2018-S2,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S2,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S2,country,Japan
+Coding_S1-S5,WJAPAN2018-S2,year,2018
+Coding_S1-S5,WJAPAN2018-S2,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S2,stage,S2
+Coding_S1-S5,WJAPAN2018-S2,stage_name,Actionable risk information
+Coding_S1-S5,WJAPAN2018-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S3,unit_id,WJAPAN2018-S3
+Coding_S1-S5,WJAPAN2018-S3,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S3,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S3,country,Japan
+Coding_S1-S5,WJAPAN2018-S3,year,2018
+Coding_S1-S5,WJAPAN2018-S3,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S3,stage,S3
+Coding_S1-S5,WJAPAN2018-S3,stage_name,Institutional activation
+Coding_S1-S5,WJAPAN2018-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S4,unit_id,WJAPAN2018-S4
+Coding_S1-S5,WJAPAN2018-S4,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S4,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S4,country,Japan
+Coding_S1-S5,WJAPAN2018-S4,year,2018
+Coding_S1-S5,WJAPAN2018-S4,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S4,stage,S4
+Coding_S1-S5,WJAPAN2018-S4,stage_name,Protective action
+Coding_S1-S5,WJAPAN2018-S5,unit_id,WJAPAN2018-S5
+Coding_S1-S5,WJAPAN2018-S5,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S5,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S5,country,Japan
+Coding_S1-S5,WJAPAN2018-S5,year,2018
+Coding_S1-S5,WJAPAN2018-S5,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S5,stage,S5
+Coding_S1-S5,WJAPAN2018-S5,stage_name,Actual human protective action
+Coding_S1-S5,HAGIBIS2019-S1,unit_id,HAGIBIS2019-S1
+Coding_S1-S5,HAGIBIS2019-S1,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S1,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S1,country,Japan
+Coding_S1-S5,HAGIBIS2019-S1,year,2019
+Coding_S1-S5,HAGIBIS2019-S1,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S1,stage,S1
+Coding_S1-S5,HAGIBIS2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,HAGIBIS2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S2,unit_id,HAGIBIS2019-S2
+Coding_S1-S5,HAGIBIS2019-S2,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S2,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S2,country,Japan
+Coding_S1-S5,HAGIBIS2019-S2,year,2019
+Coding_S1-S5,HAGIBIS2019-S2,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S2,stage,S2
+Coding_S1-S5,HAGIBIS2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,HAGIBIS2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S3,unit_id,HAGIBIS2019-S3
+Coding_S1-S5,HAGIBIS2019-S3,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S3,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S3,country,Japan
+Coding_S1-S5,HAGIBIS2019-S3,year,2019
+Coding_S1-S5,HAGIBIS2019-S3,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S3,stage,S3
+Coding_S1-S5,HAGIBIS2019-S3,stage_name,Institutional activation
+Coding_S1-S5,HAGIBIS2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S4,unit_id,HAGIBIS2019-S4
+Coding_S1-S5,HAGIBIS2019-S4,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S4,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S4,country,Japan
+Coding_S1-S5,HAGIBIS2019-S4,year,2019
+Coding_S1-S5,HAGIBIS2019-S4,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S4,stage,S4
+Coding_S1-S5,HAGIBIS2019-S4,stage_name,Protective action
+Coding_S1-S5,HAGIBIS2019-S5,unit_id,HAGIBIS2019-S5
+Coding_S1-S5,HAGIBIS2019-S5,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S5,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S5,country,Japan
+Coding_S1-S5,HAGIBIS2019-S5,year,2019
+Coding_S1-S5,HAGIBIS2019-S5,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S5,stage,S5
+Coding_S1-S5,HAGIBIS2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,LEKIMA2019-S1,unit_id,LEKIMA2019-S1
+Coding_S1-S5,LEKIMA2019-S1,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S1,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S1,country,China
+Coding_S1-S5,LEKIMA2019-S1,year,2019
+Coding_S1-S5,LEKIMA2019-S1,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S1,stage,S1
+Coding_S1-S5,LEKIMA2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,LEKIMA2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S2,unit_id,LEKIMA2019-S2
+Coding_S1-S5,LEKIMA2019-S2,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S2,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S2,country,China
+Coding_S1-S5,LEKIMA2019-S2,year,2019
+Coding_S1-S5,LEKIMA2019-S2,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S2,stage,S2
+Coding_S1-S5,LEKIMA2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,LEKIMA2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S3,unit_id,LEKIMA2019-S3
+Coding_S1-S5,LEKIMA2019-S3,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S3,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S3,country,China
+Coding_S1-S5,LEKIMA2019-S3,year,2019
+Coding_S1-S5,LEKIMA2019-S3,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S3,stage,S3
+Coding_S1-S5,LEKIMA2019-S3,stage_name,Institutional activation
+Coding_S1-S5,LEKIMA2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S4,unit_id,LEKIMA2019-S4
+Coding_S1-S5,LEKIMA2019-S4,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S4,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S4,country,China
+Coding_S1-S5,LEKIMA2019-S4,year,2019
+Coding_S1-S5,LEKIMA2019-S4,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S4,stage,S4
+Coding_S1-S5,LEKIMA2019-S4,stage_name,Protective action
+Coding_S1-S5,LEKIMA2019-S5,unit_id,LEKIMA2019-S5
+Coding_S1-S5,LEKIMA2019-S5,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S5,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S5,country,China
+Coding_S1-S5,LEKIMA2019-S5,year,2019
+Coding_S1-S5,LEKIMA2019-S5,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S5,stage,S5
+Coding_S1-S5,LEKIMA2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,BLACKSUMMER2019-S1,unit_id,BLACKSUMMER2019-S1
+Coding_S1-S5,BLACKSUMMER2019-S1,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S1,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S1,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S1,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S1,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S1,stage,S1
+Coding_S1-S5,BLACKSUMMER2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BLACKSUMMER2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S2,unit_id,BLACKSUMMER2019-S2
+Coding_S1-S5,BLACKSUMMER2019-S2,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S2,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S2,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S2,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S2,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S2,stage,S2
+Coding_S1-S5,BLACKSUMMER2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,BLACKSUMMER2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S3,unit_id,BLACKSUMMER2019-S3
+Coding_S1-S5,BLACKSUMMER2019-S3,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S3,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S3,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S3,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S3,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S3,stage,S3
+Coding_S1-S5,BLACKSUMMER2019-S3,stage_name,Institutional activation
+Coding_S1-S5,BLACKSUMMER2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S4,unit_id,BLACKSUMMER2019-S4
+Coding_S1-S5,BLACKSUMMER2019-S4,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S4,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S4,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S4,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S4,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S4,stage,S4
+Coding_S1-S5,BLACKSUMMER2019-S4,stage_name,Protective action
+Coding_S1-S5,BLACKSUMMER2019-S5,unit_id,BLACKSUMMER2019-S5
+Coding_S1-S5,BLACKSUMMER2019-S5,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S5,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S5,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S5,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S5,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S5,stage,S5
+Coding_S1-S5,BLACKSUMMER2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,ZHENGZHOU2021-S1,unit_id,ZHENGZHOU2021-S1
+Coding_S1-S5,ZHENGZHOU2021-S1,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S1,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S1,country,China
+Coding_S1-S5,ZHENGZHOU2021-S1,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S1,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S1,stage,S1
+Coding_S1-S5,ZHENGZHOU2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,ZHENGZHOU2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S2,unit_id,ZHENGZHOU2021-S2
+Coding_S1-S5,ZHENGZHOU2021-S2,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S2,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S2,country,China
+Coding_S1-S5,ZHENGZHOU2021-S2,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S2,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S2,stage,S2
+Coding_S1-S5,ZHENGZHOU2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,ZHENGZHOU2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S3,unit_id,ZHENGZHOU2021-S3
+Coding_S1-S5,ZHENGZHOU2021-S3,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S3,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S3,country,China
+Coding_S1-S5,ZHENGZHOU2021-S3,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S3,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S3,stage,S3
+Coding_S1-S5,ZHENGZHOU2021-S3,stage_name,Institutional activation
+Coding_S1-S5,ZHENGZHOU2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S4,unit_id,ZHENGZHOU2021-S4
+Coding_S1-S5,ZHENGZHOU2021-S4,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S4,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S4,country,China
+Coding_S1-S5,ZHENGZHOU2021-S4,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S4,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S4,stage,S4
+Coding_S1-S5,ZHENGZHOU2021-S4,stage_name,Protective action
+Coding_S1-S5,ZHENGZHOU2021-S5,unit_id,ZHENGZHOU2021-S5
+Coding_S1-S5,ZHENGZHOU2021-S5,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S5,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S5,country,China
+Coding_S1-S5,ZHENGZHOU2021-S5,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S5,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S5,stage,S5
+Coding_S1-S5,ZHENGZHOU2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,AHR2021-S1,unit_id,AHR2021-S1
+Coding_S1-S5,AHR2021-S1,event_id,AHR2021
+Coding_S1-S5,AHR2021-S1,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S1,country,Germany
+Coding_S1-S5,AHR2021-S1,year,2021
+Coding_S1-S5,AHR2021-S1,hazard,flash flood
+Coding_S1-S5,AHR2021-S1,stage,S1
+Coding_S1-S5,AHR2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,AHR2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S2,unit_id,AHR2021-S2
+Coding_S1-S5,AHR2021-S2,event_id,AHR2021
+Coding_S1-S5,AHR2021-S2,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S2,country,Germany
+Coding_S1-S5,AHR2021-S2,year,2021
+Coding_S1-S5,AHR2021-S2,hazard,flash flood
+Coding_S1-S5,AHR2021-S2,stage,S2
+Coding_S1-S5,AHR2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,AHR2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S3,unit_id,AHR2021-S3
+Coding_S1-S5,AHR2021-S3,event_id,AHR2021
+Coding_S1-S5,AHR2021-S3,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S3,country,Germany
+Coding_S1-S5,AHR2021-S3,year,2021
+Coding_S1-S5,AHR2021-S3,hazard,flash flood
+Coding_S1-S5,AHR2021-S3,stage,S3
+Coding_S1-S5,AHR2021-S3,stage_name,Institutional activation
+Coding_S1-S5,AHR2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S4,unit_id,AHR2021-S4
+Coding_S1-S5,AHR2021-S4,event_id,AHR2021
+Coding_S1-S5,AHR2021-S4,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S4,country,Germany
+Coding_S1-S5,AHR2021-S4,year,2021
+Coding_S1-S5,AHR2021-S4,hazard,flash flood
+Coding_S1-S5,AHR2021-S4,stage,S4
+Coding_S1-S5,AHR2021-S4,stage_name,Protective action
+Coding_S1-S5,AHR2021-S5,unit_id,AHR2021-S5
+Coding_S1-S5,AHR2021-S5,event_id,AHR2021
+Coding_S1-S5,AHR2021-S5,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S5,country,Germany
+Coding_S1-S5,AHR2021-S5,year,2021
+Coding_S1-S5,AHR2021-S5,hazard,flash flood
+Coding_S1-S5,AHR2021-S5,stage,S5
+Coding_S1-S5,AHR2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,BCHEAT2021-S1,unit_id,BCHEAT2021-S1
+Coding_S1-S5,BCHEAT2021-S1,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S1,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S1,country,Canada
+Coding_S1-S5,BCHEAT2021-S1,year,2021
+Coding_S1-S5,BCHEAT2021-S1,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S1,stage,S1
+Coding_S1-S5,BCHEAT2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BCHEAT2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S2,unit_id,BCHEAT2021-S2
+Coding_S1-S5,BCHEAT2021-S2,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S2,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S2,country,Canada
+Coding_S1-S5,BCHEAT2021-S2,year,2021
+Coding_S1-S5,BCHEAT2021-S2,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S2,stage,S2
+Coding_S1-S5,BCHEAT2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,BCHEAT2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S3,unit_id,BCHEAT2021-S3
+Coding_S1-S5,BCHEAT2021-S3,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S3,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S3,country,Canada
+Coding_S1-S5,BCHEAT2021-S3,year,2021
+Coding_S1-S5,BCHEAT2021-S3,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S3,stage,S3
+Coding_S1-S5,BCHEAT2021-S3,stage_name,Institutional activation
+Coding_S1-S5,BCHEAT2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S4,unit_id,BCHEAT2021-S4
+Coding_S1-S5,BCHEAT2021-S4,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S4,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S4,country,Canada
+Coding_S1-S5,BCHEAT2021-S4,year,2021
+Coding_S1-S5,BCHEAT2021-S4,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S4,stage,S4
+Coding_S1-S5,BCHEAT2021-S4,stage_name,Protective action
+Coding_S1-S5,BCHEAT2021-S5,unit_id,BCHEAT2021-S5
+Coding_S1-S5,BCHEAT2021-S5,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S5,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S5,country,Canada
+Coding_S1-S5,BCHEAT2021-S5,year,2021
+Coding_S1-S5,BCHEAT2021-S5,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S5,stage,S5
+Coding_S1-S5,BCHEAT2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,OSONG2023-S1,unit_id,OSONG2023-S1
+Coding_S1-S5,OSONG2023-S1,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S1,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S1,country,South Korea
+Coding_S1-S5,OSONG2023-S1,year,2023
+Coding_S1-S5,OSONG2023-S1,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S1,stage,S1
+Coding_S1-S5,OSONG2023-S1,stage_name,Hazard knowledge
+Coding_S1-S5,OSONG2023-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S2,unit_id,OSONG2023-S2
+Coding_S1-S5,OSONG2023-S2,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S2,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S2,country,South Korea
+Coding_S1-S5,OSONG2023-S2,year,2023
+Coding_S1-S5,OSONG2023-S2,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S2,stage,S2
+Coding_S1-S5,OSONG2023-S2,stage_name,Actionable risk information
+Coding_S1-S5,OSONG2023-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S3,unit_id,OSONG2023-S3
+Coding_S1-S5,OSONG2023-S3,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S3,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S3,country,South Korea
+Coding_S1-S5,OSONG2023-S3,year,2023
+Coding_S1-S5,OSONG2023-S3,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S3,stage,S3
+Coding_S1-S5,OSONG2023-S3,stage_name,Institutional activation
+Coding_S1-S5,OSONG2023-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S4,unit_id,OSONG2023-S4
+Coding_S1-S5,OSONG2023-S4,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S4,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S4,country,South Korea
+Coding_S1-S5,OSONG2023-S4,year,2023
+Coding_S1-S5,OSONG2023-S4,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S4,stage,S4
+Coding_S1-S5,OSONG2023-S4,stage_name,Protective action
+Coding_S1-S5,OSONG2023-S5,unit_id,OSONG2023-S5
+Coding_S1-S5,OSONG2023-S5,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S5,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S5,country,South Korea
+Coding_S1-S5,OSONG2023-S5,year,2023
+Coding_S1-S5,OSONG2023-S5,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S5,stage,S5
+Coding_S1-S5,OSONG2023-S5,stage_name,Actual human protective action
+Coding_S1-S5,MAUI2023-S1,unit_id,MAUI2023-S1
+Coding_S1-S5,MAUI2023-S1,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S1,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S1,country,United States
+Coding_S1-S5,MAUI2023-S1,year,2023
+Coding_S1-S5,MAUI2023-S1,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S1,stage,S1
+Coding_S1-S5,MAUI2023-S1,stage_name,Hazard knowledge
+Coding_S1-S5,MAUI2023-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S2,unit_id,MAUI2023-S2
+Coding_S1-S5,MAUI2023-S2,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S2,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S2,country,United States
+Coding_S1-S5,MAUI2023-S2,year,2023
+Coding_S1-S5,MAUI2023-S2,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S2,stage,S2
+Coding_S1-S5,MAUI2023-S2,stage_name,Actionable risk information
+Coding_S1-S5,MAUI2023-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S3,unit_id,MAUI2023-S3
+Coding_S1-S5,MAUI2023-S3,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S3,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S3,country,United States
+Coding_S1-S5,MAUI2023-S3,year,2023
+Coding_S1-S5,MAUI2023-S3,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S3,stage,S3
+Coding_S1-S5,MAUI2023-S3,stage_name,Institutional activation
+Coding_S1-S5,MAUI2023-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S4,unit_id,MAUI2023-S4
+Coding_S1-S5,MAUI2023-S4,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S4,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S4,country,United States
+Coding_S1-S5,MAUI2023-S4,year,2023
+Coding_S1-S5,MAUI2023-S4,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S4,stage,S4
+Coding_S1-S5,MAUI2023-S4,stage_name,Protective action
+Coding_S1-S5,MAUI2023-S5,unit_id,MAUI2023-S5
+Coding_S1-S5,MAUI2023-S5,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S5,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S5,country,United States
+Coding_S1-S5,MAUI2023-S5,year,2023
+Coding_S1-S5,MAUI2023-S5,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S5,stage,S5
+Coding_S1-S5,MAUI2023-S5,stage_name,Actual human protective action
+Coding_S1-S5,VALENCIA2024-S1,unit_id,VALENCIA2024-S1
+Coding_S1-S5,VALENCIA2024-S1,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S1,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S1,country,Spain
+Coding_S1-S5,VALENCIA2024-S1,year,2024
+Coding_S1-S5,VALENCIA2024-S1,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S1,stage,S1
+Coding_S1-S5,VALENCIA2024-S1,stage_name,Hazard knowledge
+Coding_S1-S5,VALENCIA2024-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S2,unit_id,VALENCIA2024-S2
+Coding_S1-S5,VALENCIA2024-S2,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S2,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S2,country,Spain
+Coding_S1-S5,VALENCIA2024-S2,year,2024
+Coding_S1-S5,VALENCIA2024-S2,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S2,stage,S2
+Coding_S1-S5,VALENCIA2024-S2,stage_name,Actionable risk information
+Coding_S1-S5,VALENCIA2024-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S3,unit_id,VALENCIA2024-S3
+Coding_S1-S5,VALENCIA2024-S3,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S3,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S3,country,Spain
+Coding_S1-S5,VALENCIA2024-S3,year,2024
+Coding_S1-S5,VALENCIA2024-S3,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S3,stage,S3
+Coding_S1-S5,VALENCIA2024-S3,stage_name,Institutional activation
+Coding_S1-S5,VALENCIA2024-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S4,unit_id,VALENCIA2024-S4
+Coding_S1-S5,VALENCIA2024-S4,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S4,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S4,country,Spain
+Coding_S1-S5,VALENCIA2024-S4,year,2024
+Coding_S1-S5,VALENCIA2024-S4,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S4,stage,S4
+Coding_S1-S5,VALENCIA2024-S4,stage_name,Protective action
+Coding_S1-S5,VALENCIA2024-S5,unit_id,VALENCIA2024-S5
+Coding_S1-S5,VALENCIA2024-S5,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S5,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S5,country,Spain
+Coding_S1-S5,VALENCIA2024-S5,year,2024
+Coding_S1-S5,VALENCIA2024-S5,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S5,stage,S5
+Coding_S1-S5,VALENCIA2024-S5,stage_name,Actual human protective action
+Coding_S1-S5,BLATTEN2025-S1,unit_id,BLATTEN2025-S1
+Coding_S1-S5,BLATTEN2025-S1,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S1,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S1,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S1,year,2025
+Coding_S1-S5,BLATTEN2025-S1,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S1,stage,S1
+Coding_S1-S5,BLATTEN2025-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BLATTEN2025-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S2,unit_id,BLATTEN2025-S2
+Coding_S1-S5,BLATTEN2025-S2,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S2,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S2,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S2,year,2025
+Coding_S1-S5,BLATTEN2025-S2,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S2,stage,S2
+Coding_S1-S5,BLATTEN2025-S2,stage_name,Actionable risk information
+Coding_S1-S5,BLATTEN2025-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S3,unit_id,BLATTEN2025-S3
+Coding_S1-S5,BLATTEN2025-S3,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S3,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S3,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S3,year,2025
+Coding_S1-S5,BLATTEN2025-S3,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S3,stage,S3
+Coding_S1-S5,BLATTEN2025-S3,stage_name,Institutional activation
+Coding_S1-S5,BLATTEN2025-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S4,unit_id,BLATTEN2025-S4
+Coding_S1-S5,BLATTEN2025-S4,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S4,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S4,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S4,year,2025
+Coding_S1-S5,BLATTEN2025-S4,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S4,stage,S4
+Coding_S1-S5,BLATTEN2025-S4,stage_name,Protective action
+Coding_S1-S5,BLATTEN2025-S5,unit_id,BLATTEN2025-S5
+Coding_S1-S5,BLATTEN2025-S5,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S5,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S5,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S5,year,2025
+Coding_S1-S5,BLATTEN2025-S5,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S5,stage,S5
+Coding_S1-S5,BLATTEN2025-S5,stage_name,Actual human protective action
+Coding_Break,WJAPAN2018-BREAK,unit_id,WJAPAN2018-BREAK
+Coding_Break,WJAPAN2018-BREAK,event_id,WJAPAN2018
+Coding_Break,WJAPAN2018-BREAK,event,West Japan heavy rain 2018
+Coding_Break,WJAPAN2018-BREAK,country,Japan
+Coding_Break,WJAPAN2018-BREAK,year,2018
+Coding_Break,WJAPAN2018-BREAK,hazard,rainfall flood landslide
+Coding_Break,HAGIBIS2019-BREAK,unit_id,HAGIBIS2019-BREAK
+Coding_Break,HAGIBIS2019-BREAK,event_id,HAGIBIS2019
+Coding_Break,HAGIBIS2019-BREAK,event,Typhoon Hagibis 2019
+Coding_Break,HAGIBIS2019-BREAK,country,Japan
+Coding_Break,HAGIBIS2019-BREAK,year,2019
+Coding_Break,HAGIBIS2019-BREAK,hazard,typhoon river flood
+Coding_Break,LEKIMA2019-BREAK,unit_id,LEKIMA2019-BREAK
+Coding_Break,LEKIMA2019-BREAK,event_id,LEKIMA2019
+Coding_Break,LEKIMA2019-BREAK,event,Typhoon Lekima 2019
+Coding_Break,LEKIMA2019-BREAK,country,China
+Coding_Break,LEKIMA2019-BREAK,year,2019
+Coding_Break,LEKIMA2019-BREAK,hazard,typhoon rainfall flood
+Coding_Break,BLACKSUMMER2019-BREAK,unit_id,BLACKSUMMER2019-BREAK
+Coding_Break,BLACKSUMMER2019-BREAK,event_id,BLACKSUMMER2019
+Coding_Break,BLACKSUMMER2019-BREAK,event,Black Summer 2019-20
+Coding_Break,BLACKSUMMER2019-BREAK,country,Australia
+Coding_Break,BLACKSUMMER2019-BREAK,year,2019
+Coding_Break,BLACKSUMMER2019-BREAK,hazard,wildfire
+Coding_Break,ZHENGZHOU2021-BREAK,unit_id,ZHENGZHOU2021-BREAK
+Coding_Break,ZHENGZHOU2021-BREAK,event_id,ZHENGZHOU2021
+Coding_Break,ZHENGZHOU2021-BREAK,event,Zhengzhou 2021
+Coding_Break,ZHENGZHOU2021-BREAK,country,China
+Coding_Break,ZHENGZHOU2021-BREAK,year,2021
+Coding_Break,ZHENGZHOU2021-BREAK,hazard,extreme urban rainfall
+Coding_Break,AHR2021-BREAK,unit_id,AHR2021-BREAK
+Coding_Break,AHR2021-BREAK,event_id,AHR2021
+Coding_Break,AHR2021-BREAK,event,Ahr valley 2021
+Coding_Break,AHR2021-BREAK,country,Germany
+Coding_Break,AHR2021-BREAK,year,2021
+Coding_Break,AHR2021-BREAK,hazard,flash flood
+Coding_Break,BCHEAT2021-BREAK,unit_id,BCHEAT2021-BREAK
+Coding_Break,BCHEAT2021-BREAK,event_id,BCHEAT2021
+Coding_Break,BCHEAT2021-BREAK,event,BC heat dome 2021
+Coding_Break,BCHEAT2021-BREAK,country,Canada
+Coding_Break,BCHEAT2021-BREAK,year,2021
+Coding_Break,BCHEAT2021-BREAK,hazard,extreme heat
+Coding_Break,OSONG2023-BREAK,unit_id,OSONG2023-BREAK
+Coding_Break,OSONG2023-BREAK,event_id,OSONG2023
+Coding_Break,OSONG2023-BREAK,event,Osong underpass 2023
+Coding_Break,OSONG2023-BREAK,country,South Korea
+Coding_Break,OSONG2023-BREAK,year,2023
+Coding_Break,OSONG2023-BREAK,hazard,rainfall underpass inundation
+Coding_Break,MAUI2023-BREAK,unit_id,MAUI2023-BREAK
+Coding_Break,MAUI2023-BREAK,event_id,MAUI2023
+Coding_Break,MAUI2023-BREAK,event,Maui / Lahaina 2023
+Coding_Break,MAUI2023-BREAK,country,United States
+Coding_Break,MAUI2023-BREAK,year,2023
+Coding_Break,MAUI2023-BREAK,hazard,wind-driven wildfire
+Coding_Break,VALENCIA2024-BREAK,unit_id,VALENCIA2024-BREAK
+Coding_Break,VALENCIA2024-BREAK,event_id,VALENCIA2024
+Coding_Break,VALENCIA2024-BREAK,event,Valencia 2024
+Coding_Break,VALENCIA2024-BREAK,country,Spain
+Coding_Break,VALENCIA2024-BREAK,year,2024
+Coding_Break,VALENCIA2024-BREAK,hazard,extreme rainfall flash flood
+Coding_Break,BLATTEN2025-BREAK,unit_id,BLATTEN2025-BREAK
+Coding_Break,BLATTEN2025-BREAK,event_id,BLATTEN2025
+Coding_Break,BLATTEN2025-BREAK,event,Blatten 2025
+Coding_Break,BLATTEN2025-BREAK,country,Switzerland
+Coding_Break,BLATTEN2025-BREAK,year,2025
+Coding_Break,BLATTEN2025-BREAK,hazard,rock-glacier collapse
+Coding_PreImpact,WJAPAN2018-PRE,unit_id,WJAPAN2018-PRE
+Coding_PreImpact,WJAPAN2018-PRE,event_id,WJAPAN2018
+Coding_PreImpact,WJAPAN2018-PRE,event,West Japan heavy rain 2018
+Coding_PreImpact,HAGIBIS2019-PRE,unit_id,HAGIBIS2019-PRE
+Coding_PreImpact,HAGIBIS2019-PRE,event_id,HAGIBIS2019
+Coding_PreImpact,HAGIBIS2019-PRE,event,Typhoon Hagibis 2019
+Coding_PreImpact,LEKIMA2019-PRE,unit_id,LEKIMA2019-PRE
+Coding_PreImpact,LEKIMA2019-PRE,event_id,LEKIMA2019
+Coding_PreImpact,LEKIMA2019-PRE,event,Typhoon Lekima 2019
+Coding_PreImpact,BLACKSUMMER2019-PRE,unit_id,BLACKSUMMER2019-PRE
+Coding_PreImpact,BLACKSUMMER2019-PRE,event_id,BLACKSUMMER2019
+Coding_PreImpact,BLACKSUMMER2019-PRE,event,Black Summer 2019-20
+Coding_PreImpact,ZHENGZHOU2021-PRE,unit_id,ZHENGZHOU2021-PRE
+Coding_PreImpact,ZHENGZHOU2021-PRE,event_id,ZHENGZHOU2021
+Coding_PreImpact,ZHENGZHOU2021-PRE,event,Zhengzhou 2021
+Coding_PreImpact,AHR2021-PRE,unit_id,AHR2021-PRE
+Coding_PreImpact,AHR2021-PRE,event_id,AHR2021
+Coding_PreImpact,AHR2021-PRE,event,Ahr valley 2021
+Coding_PreImpact,BCHEAT2021-PRE,unit_id,BCHEAT2021-PRE
+Coding_PreImpact,BCHEAT2021-PRE,event_id,BCHEAT2021
+Coding_PreImpact,BCHEAT2021-PRE,event,BC heat dome 2021
+Coding_PreImpact,OSONG2023-PRE,unit_id,OSONG2023-PRE
+Coding_PreImpact,OSONG2023-PRE,event_id,OSONG2023
+Coding_PreImpact,OSONG2023-PRE,event,Osong underpass 2023
+Coding_PreImpact,MAUI2023-PRE,unit_id,MAUI2023-PRE
+Coding_PreImpact,MAUI2023-PRE,event_id,MAUI2023
+Coding_PreImpact,MAUI2023-PRE,event,Maui / Lahaina 2023
+Coding_PreImpact,VALENCIA2024-PRE,unit_id,VALENCIA2024-PRE
+Coding_PreImpact,VALENCIA2024-PRE,event_id,VALENCIA2024
+Coding_PreImpact,VALENCIA2024-PRE,event,Valencia 2024
+Coding_PreImpact,BLATTEN2025-PRE,unit_id,BLATTEN2025-PRE
+Coding_PreImpact,BLATTEN2025-PRE,event_id,BLATTEN2025
+Coding_PreImpact,BLATTEN2025-PRE,event,Blatten 2025
+Coding_PreImpact,SUB-01,unit_id,SUB-01
+Coding_PreImpact,SUB-01,event_id,(event_id)
+Coding_PreImpact,SUB-01,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-02,unit_id,SUB-02
+Coding_PreImpact,SUB-02,event_id,(event_id)
+Coding_PreImpact,SUB-02,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-03,unit_id,SUB-03
+Coding_PreImpact,SUB-03,event_id,(event_id)
+Coding_PreImpact,SUB-03,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-04,unit_id,SUB-04
+Coding_PreImpact,SUB-04,event_id,(event_id)
+Coding_PreImpact,SUB-04,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-05,unit_id,SUB-05
+Coding_PreImpact,SUB-05,event_id,(event_id)
+Coding_PreImpact,SUB-05,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-06,unit_id,SUB-06
+Coding_PreImpact,SUB-06,event_id,(event_id)
+Coding_PreImpact,SUB-06,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-07,unit_id,SUB-07
+Coding_PreImpact,SUB-07,event_id,(event_id)
+Coding_PreImpact,SUB-07,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-08,unit_id,SUB-08
+Coding_PreImpact,SUB-08,event_id,(event_id)
+Coding_PreImpact,SUB-08,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-09,unit_id,SUB-09
+Coding_PreImpact,SUB-09,event_id,(event_id)
+Coding_PreImpact,SUB-09,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-10,unit_id,SUB-10
+Coding_PreImpact,SUB-10,event_id,(event_id)
+Coding_PreImpact,SUB-10,event,"(sub-unit row, only if needed)"
+Coding_Mobilisation,MOB-01,unit_id,MOB-01
+Coding_Mobilisation,MOB-01,event_id,WJAPAN2018
+Coding_Mobilisation,MOB-01,event,West Japan heavy rain 2018
+Coding_Mobilisation,MOB-01,locality,"Mabi, Kurashiki"
+Coding_Mobilisation,MOB-02,unit_id,MOB-02
+Coding_Mobilisation,MOB-02,event_id,HAGIBIS2019
+Coding_Mobilisation,MOB-02,event,Typhoon Hagibis 2019
+Coding_Mobilisation,MOB-02,locality,Nationwide
+Coding_Mobilisation,MOB-03,unit_id,MOB-03
+Coding_Mobilisation,MOB-03,event_id,LEKIMA2019
+Coding_Mobilisation,MOB-03,event,Typhoon Lekima 2019
+Coding_Mobilisation,MOB-03,locality,Zhejiang province
+Coding_Mobilisation,MOB-04,unit_id,MOB-04
+Coding_Mobilisation,MOB-04,event_id,BLACKSUMMER2019
+Coding_Mobilisation,MOB-04,event,Black Summer 2019-20
+Coding_Mobilisation,MOB-04,locality,Whole season (no single event-wide reference)
+Coding_Mobilisation,MOB-05,unit_id,MOB-05
+Coding_Mobilisation,MOB-05,event_id,ZHENGZHOU2021
+Coding_Mobilisation,MOB-05,event,Zhengzhou 2021
+Coding_Mobilisation,MOB-05,locality,Mountainous districts
+Coding_Mobilisation,MOB-06,unit_id,MOB-06
+Coding_Mobilisation,MOB-06,event_id,ZHENGZHOU2021
+Coding_Mobilisation,MOB-06,event,Zhengzhou 2021
+Coding_Mobilisation,MOB-06,locality,Urban core
+Coding_Mobilisation,MOB-07,unit_id,MOB-07
+Coding_Mobilisation,MOB-07,event_id,AHR2021
+Coding_Mobilisation,MOB-07,event,Ahr valley 2021
+Coding_Mobilisation,MOB-07,locality,Altenahr
+Coding_Mobilisation,MOB-08,unit_id,MOB-08
+Coding_Mobilisation,MOB-08,event_id,AHR2021
+Coding_Mobilisation,MOB-08,event,Ahr valley 2021
+Coding_Mobilisation,MOB-08,locality,Bad Neuenahr-Ahrweiler
+Coding_Mobilisation,MOB-09,unit_id,MOB-09
+Coding_Mobilisation,MOB-09,event_id,AHR2021
+Coding_Mobilisation,MOB-09,event,Ahr valley 2021
+Coding_Mobilisation,MOB-09,locality,Sinzig
+Coding_Mobilisation,MOB-10,unit_id,MOB-10
+Coding_Mobilisation,MOB-10,event_id,BCHEAT2021
+Coding_Mobilisation,MOB-10,event,BC heat dome 2021
+Coding_Mobilisation,MOB-10,locality,British Columbia
+Coding_Mobilisation,MOB-11,unit_id,MOB-11
+Coding_Mobilisation,MOB-11,event_id,OSONG2023
+Coding_Mobilisation,MOB-11,event,Osong underpass 2023
+Coding_Mobilisation,MOB-11,locality,Gungpyeong 2 underpass
+Coding_Mobilisation,MOB-12,unit_id,MOB-12
+Coding_Mobilisation,MOB-12,event_id,MAUI2023
+Coding_Mobilisation,MOB-12,event,Maui / Lahaina 2023
+Coding_Mobilisation,MOB-12,locality,Lahaina
+Coding_Mobilisation,MOB-13,unit_id,MOB-13
+Coding_Mobilisation,MOB-13,event_id,VALENCIA2024
+Coding_Mobilisation,MOB-13,event,Valencia 2024
+Coding_Mobilisation,MOB-13,locality,Utiel-Requena
+Coding_Mobilisation,MOB-14,unit_id,MOB-14
+Coding_Mobilisation,MOB-14,event_id,VALENCIA2024
+Coding_Mobilisation,MOB-14,event,Valencia 2024
+Coding_Mobilisation,MOB-14,locality,Poyo / L'Horta Sud
+Coding_Mobilisation,MOB-15,unit_id,MOB-15
+Coding_Mobilisation,MOB-15,event_id,BLATTEN2025
+Coding_Mobilisation,MOB-15,event,Blatten 2025
+Coding_Mobilisation,MOB-15,locality,Blatten

@@ -1,0 +1,1650 @@
+sheet,unit_id,column,value
+Coding_S1-S5,WJAPAN2018-S1,unit_id,WJAPAN2018-S1
+Coding_S1-S5,WJAPAN2018-S1,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S1,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S1,country,Japan
+Coding_S1-S5,WJAPAN2018-S1,year,2018
+Coding_S1-S5,WJAPAN2018-S1,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S1,stage,S1
+Coding_S1-S5,WJAPAN2018-S1,stage_name,Hazard knowledge
+Coding_S1-S5,WJAPAN2018-S1,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S1,source_id_used,JP-FDMA-WP-H30-TOPICS1-OVERVIEW
+Coding_S1-S5,WJAPAN2018-S1,page_or_section,WJA18-006; WJA18-012
+Coding_S1-S5,WJAPAN2018-S1,time_information,"6-8 July 2018 (JMA heavy rain special warnings issued on 6 July for Okayama, Hiroshima and other prefectures)"
+Coding_S1-S5,WJAPAN2018-S1,basis (quotation or summary),WJA18-006 / WJA18-012: JMA heavy rain special warning issuance records
+Coding_S1-S5,WJAPAN2018-S1,reason_for_judgement,Pre-impact meteorological monitoring and special warning issuance documented
+Coding_S1-S5,WJAPAN2018-S1,coder_note,judged from the dossier item; source page not seen [WJA18-006: Passage located and read]; judged from the dossier item; source page not seen [WJA18-012: Search-result text read; full page not opened]
+Coding_S1-S5,WJAPAN2018-S2,unit_id,WJAPAN2018-S2
+Coding_S1-S5,WJAPAN2018-S2,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S2,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S2,country,Japan
+Coding_S1-S5,WJAPAN2018-S2,year,2018
+Coding_S1-S5,WJAPAN2018-S2,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S2,stage,S2
+Coding_S1-S5,WJAPAN2018-S2,stage_name,Actionable risk information
+Coding_S1-S5,WJAPAN2018-S2,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S2,source_id_used,JP-FDMA-WP-H30-TOPICS1-OVERVIEW | JP-CAO-WG1 | JP-CAO-WG-H30-SANKO2 | JP-KURASHIKI-KENSHO | JP-FDMA-WP-H30-TOPICS1
+Coding_S1-S5,WJAPAN2018-S2,page_or_section,WJA18-006; WJA18-010; WJA18-015
+Coding_S1-S5,WJAPAN2018-S2,time_information,"6 July special warnings; Mabi evacuation information on 6 July at 22:00, 23:45 and 7 July at 01:30, 04:00"
+Coding_S1-S5,WJAPAN2018-S2,basis (quotation or summary),WJA18-006 / WJA18-015: Special warnings and timed evacuation information records
+Coding_S1-S5,WJAPAN2018-S2,reason_for_judgement,Timed risk/evacuation information with specified target and timestamps documented
+Coding_S1-S5,WJAPAN2018-S2,coder_note,judged from the dossier item; source page not seen [WJA18-006: Passage located and read]; judged from the dossier item; source page not seen [WJA18-010: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-015: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,WJAPAN2018-S3,unit_id,WJAPAN2018-S3
+Coding_S1-S5,WJAPAN2018-S3,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S3,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S3,country,Japan
+Coding_S1-S5,WJAPAN2018-S3,year,2018
+Coding_S1-S5,WJAPAN2018-S3,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S3,stage,S3
+Coding_S1-S5,WJAPAN2018-S3,stage_name,Institutional activation
+Coding_S1-S5,WJAPAN2018-S3,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S3,source_id_used,JP-FDMA-WP-H30-TOPICS1 | JP-CAO-WG1 | JP-CAO-WG-H30-SANKO2 | JP-KURASHIKI-KENSHO
+Coding_S1-S5,WJAPAN2018-S3,page_or_section,WJA18-005; WJA18-007; WJA18-013; WJA18-014
+Coding_S1-S5,WJAPAN2018-S3,time_information,"FDMA 3 July 11:30, 6 July 09:00 and 20:30; Kurashiki SDF request shortly after 7 July 02:00; GoDM 8 July 09:00"
+Coding_S1-S5,WJAPAN2018-S3,basis (quotation or summary),WJA18-005 / WJA18-013 / WJA18-007: Disaster response office/HQ setup and SDF dispatch request records
+Coding_S1-S5,WJAPAN2018-S3,reason_for_judgement,Institutional emergency activation and support request records documented
+Coding_S1-S5,WJAPAN2018-S3,coder_note,judged from the dossier item; source page not seen [WJA18-005: Passage located and read]; judged from the dossier item; source page not seen [WJA18-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-013: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [WJA18-014: Search-result text read]
+Coding_S1-S5,WJAPAN2018-S4,unit_id,WJAPAN2018-S4
+Coding_S1-S5,WJAPAN2018-S4,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S4,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S4,country,Japan
+Coding_S1-S5,WJAPAN2018-S4,year,2018
+Coding_S1-S5,WJAPAN2018-S4,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S4,stage,S4
+Coding_S1-S5,WJAPAN2018-S4,stage_name,Protective action
+Coding_S1-S5,WJAPAN2018-S4,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,WJAPAN2018-S4,source_id_used,JP-CAO-WG-H30-SANKO2 | JP-CAO-WG1 | JP-KURASHIKI-KENSHO | JP-FDMA-WP-H30-TOPICS1
+Coding_S1-S5,WJAPAN2018-S4,page_or_section,WJA18-004; WJA18-010; WJA18-015
+Coding_S1-S5,WJAPAN2018-S4,time_information,"Evacuation advisory 6 July 22:00; evacuation instructions 23:45, 7 July 01:30, 04:00; overtopping ~23:45, branch office 2F flooded 03:40"
+Coding_S1-S5,WJAPAN2018-S4,basis (quotation or summary),WJA18-015 / WJA18-010 / WJA18-004: Evacuation advisories/instructions and overtopping/inundation sequence
+Coding_S1-S5,WJAPAN2018-S4,reason_for_judgement,Protective measures issued but overlapped with nocturnal overtopping and inundation; coded partial
+Coding_S1-S5,WJAPAN2018-S4,coder_note,judged from the dossier item; source page not seen [WJA18-004: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [WJA18-010: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-015: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,WJAPAN2018-S5,unit_id,WJAPAN2018-S5
+Coding_S1-S5,WJAPAN2018-S5,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S5,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S5,country,Japan
+Coding_S1-S5,WJAPAN2018-S5,year,2018
+Coding_S1-S5,WJAPAN2018-S5,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S5,stage,S5
+Coding_S1-S5,WJAPAN2018-S5,stage_name,Actual human protective action
+Coding_S1-S5,WJAPAN2018-S5,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,WJAPAN2018-S5,source_id_used,JP-CAO-WG-H30-SANKO1 | JP-CAO-HINANJO-R01 | JP-CAO-WG1 | JP-CAO-WG-H30-SANKO2 | JP-KURASHIKI-KENSHO | JP-FDMA-WP-H30-TOPICS1
+Coding_S1-S5,WJAPAN2018-S5,page_or_section,"WJA18-001 (p.3 (copy read); a second reading cites p.4); WJA18-002 (p.9, section 1.1 (5)); WJA18-009; WJA18-011"
+Coding_S1-S5,WJAPAN2018-S5,time_information,"Shelter population ~42,000 (reported as of 7 July and peak on 8 July)"
+Coding_S1-S5,WJAPAN2018-S5,basis (quotation or summary),WJA18-001 / WJA18-002 / WJA18-011: Overall shelter count (Mabi pre-inundation completion not separated)
+Coding_S1-S5,WJAPAN2018-S5,reason_for_judgement,Shelter movement recorded but pre-impact completion in Mabi is unresolved in dossier items
+Coding_S1-S5,WJAPAN2018-S5,coder_note,judged from the dossier item; source page not seen [WJA18-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-011: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,HAGIBIS2019-S1,unit_id,HAGIBIS2019-S1
+Coding_S1-S5,HAGIBIS2019-S1,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S1,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S1,country,Japan
+Coding_S1-S5,HAGIBIS2019-S1,year,2019
+Coding_S1-S5,HAGIBIS2019-S1,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S1,stage,S1
+Coding_S1-S5,HAGIBIS2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,HAGIBIS2019-S1,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S1,source_id_used,JP-CAO-BOUSAI-R02
+Coding_S1-S5,HAGIBIS2019-S1,page_or_section,HAG19-010; HAG19-011
+Coding_S1-S5,HAGIBIS2019-S1,time_information,Formed 6 Oct; landfall on Izu Peninsula before 19:00 on 12 Oct; JMA heavy rain special warnings from 12 Oct 15:30
+Coding_S1-S5,HAGIBIS2019-S1,basis (quotation or summary),HAG19-010 / HAG19-011: Typhoon tracking and heavy rain special warnings across 13 prefectures
+Coding_S1-S5,HAGIBIS2019-S1,reason_for_judgement,Pre-landfall meteorological monitoring and special warning issuance documented
+Coding_S1-S5,HAGIBIS2019-S1,coder_note,judged from the dossier item; source page not seen [HAG19-010: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [HAG19-011: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,HAGIBIS2019-S2,unit_id,HAGIBIS2019-S2
+Coding_S1-S5,HAGIBIS2019-S2,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S2,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S2,country,Japan
+Coding_S1-S5,HAGIBIS2019-S2,year,2019
+Coding_S1-S5,HAGIBIS2019-S2,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S2,stage,S2
+Coding_S1-S5,HAGIBIS2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,HAGIBIS2019-S2,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S2,source_id_used,JP-CAO-BOUSAI-R02
+Coding_S1-S5,HAGIBIS2019-S2,page_or_section,HAG19-011; HAG19-014
+Coding_S1-S5,HAGIBIS2019-S2,time_information,12 Oct from 15:30 until lifted before 13 Oct 08:40; evacuation advisories and instructions across many municipalities
+Coding_S1-S5,HAGIBIS2019-S2,basis (quotation or summary),HAG19-011 / HAG19-014: Special warnings and municipal evacuation advisories/instructions
+Coding_S1-S5,HAGIBIS2019-S2,reason_for_judgement,Risk warnings and municipal evacuation notices documented
+Coding_S1-S5,HAGIBIS2019-S2,coder_note,judged from the dossier item; source page not seen [HAG19-011: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [HAG19-014: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,HAGIBIS2019-S3,unit_id,HAGIBIS2019-S3
+Coding_S1-S5,HAGIBIS2019-S3,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S3,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S3,country,Japan
+Coding_S1-S5,HAGIBIS2019-S3,year,2019
+Coding_S1-S5,HAGIBIS2019-S3,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S3,stage,S3
+Coding_S1-S5,HAGIBIS2019-S3,stage_name,Institutional activation
+Coding_S1-S5,HAGIBIS2019-S3,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S3,source_id_used,JP-CAO-BOUSAI-R02 | JP-FDMA-WP-R01-TOPICS1 | JP-CAO-WG-TY19-R0203
+Coding_S1-S5,HAGIBIS2019-S3,page_or_section,HAG19-003; HAG19-012; HAG19-013
+Coding_S1-S5,HAGIBIS2019-S3,time_information,Inter-agency meetings 8 and 11 Oct; FDMA Disaster Countermeasures HQ 12 Oct 15:30; Major Disaster HQ 13 Oct
+Coding_S1-S5,HAGIBIS2019-S3,basis (quotation or summary),HAG19-003 / HAG19-012 / HAG19-013: Pre-event coordination meetings and emergency HQ activations
+Coding_S1-S5,HAGIBIS2019-S3,reason_for_judgement,Institutional emergency activation and escalation documented
+Coding_S1-S5,HAGIBIS2019-S3,coder_note,judged from the dossier item; source page not seen [HAG19-003: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-012: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [HAG19-013: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,HAGIBIS2019-S4,unit_id,HAGIBIS2019-S4
+Coding_S1-S5,HAGIBIS2019-S4,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S4,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S4,country,Japan
+Coding_S1-S5,HAGIBIS2019-S4,year,2019
+Coding_S1-S5,HAGIBIS2019-S4,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S4,stage,S4
+Coding_S1-S5,HAGIBIS2019-S4,stage_name,Protective action
+Coding_S1-S5,HAGIBIS2019-S4,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,HAGIBIS2019-S4,source_id_used,JP-CAO-BOUSAI-R02
+Coding_S1-S5,HAGIBIS2019-S4,page_or_section,HAG19-014
+Coding_S1-S5,HAGIBIS2019-S4,time_information,Evacuation advisories and instructions issued in many municipalities (exact timestamps not stated in HAG19-014)
+Coding_S1-S5,HAGIBIS2019-S4,basis (quotation or summary),HAG19-014: Municipal evacuation advisories and instructions documented
+Coding_S1-S5,HAGIBIS2019-S4,reason_for_judgement,Protective measures issued but scope and timing details are partial in dossier items
+Coding_S1-S5,HAGIBIS2019-S4,coder_note,judged from the dossier item; source page not seen [HAG19-014: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,HAGIBIS2019-S5,unit_id,HAGIBIS2019-S5
+Coding_S1-S5,HAGIBIS2019-S5,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S5,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S5,country,Japan
+Coding_S1-S5,HAGIBIS2019-S5,year,2019
+Coding_S1-S5,HAGIBIS2019-S5,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S5,stage,S5
+Coding_S1-S5,HAGIBIS2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,HAGIBIS2019-S5,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,HAGIBIS2019-S5,source_id_used,JP-CAO-WG-TY19-R0203 | JP-CAO-BOUSAI-R02
+Coding_S1-S5,HAGIBIS2019-S5,page_or_section,HAG19-001 (p.6 (count); p.2 (landfall)); HAG19-009; HAG19-014
+Coding_S1-S5,HAGIBIS2019-S5,time_information,"Designated shelter count ~237,000 as at 05:00 on 13 Oct (total evacuees stated as unknown)"
+Coding_S1-S5,HAGIBIS2019-S5,basis (quotation or summary),"HAG19-001 / HAG19-009: ~237,000 in shelters at 05:00 on 13 Oct and unknown total evacuee count"
+Coding_S1-S5,HAGIBIS2019-S5,reason_for_judgement,Shelter count post-landfall and unknown total evacuees; overall completion state is unresolved
+Coding_S1-S5,HAGIBIS2019-S5,coder_note,judged from the dossier item; source page not seen [HAG19-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-014: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,LEKIMA2019-S1,unit_id,LEKIMA2019-S1
+Coding_S1-S5,LEKIMA2019-S1,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S1,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S1,country,China
+Coding_S1-S5,LEKIMA2019-S1,year,2019
+Coding_S1-S5,LEKIMA2019-S1,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S1,stage,S1
+Coding_S1-S5,LEKIMA2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,LEKIMA2019-S1,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S1,source_id_used,CN-MEM | CN-ZJ-YJT | CN-MEM-20190809-329659 | CN-MEM-CYOL-20190810-331633 | CN-HZNEWS-20190810
+Coding_S1-S5,LEKIMA2019-S1,page_or_section,LEK19-008; LEK19-011
+Coding_S1-S5,LEKIMA2019-S1,time_information,6-9 Aug 2019 (pre-emptive reservoir/river releases from 6 Aug; Wenling landfall 10 Aug 01:45)
+Coding_S1-S5,LEKIMA2019-S1,basis (quotation or summary),LEK19-011 / LEK19-008: Pre-emptive hydrological/preventive measures and typhoon landfall record
+Coding_S1-S5,LEKIMA2019-S1,reason_for_judgement,Pre-landfall hydrological monitoring and preventive management documented
+Coding_S1-S5,LEKIMA2019-S1,coder_note,judged from the dossier item; source page not seen [LEK19-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-011: Search-result text read]
+Coding_S1-S5,LEKIMA2019-S2,unit_id,LEKIMA2019-S2
+Coding_S1-S5,LEKIMA2019-S2,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S2,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S2,country,China
+Coding_S1-S5,LEKIMA2019-S2,year,2019
+Coding_S1-S5,LEKIMA2019-S2,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S2,stage,S2
+Coding_S1-S5,LEKIMA2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,LEKIMA2019-S2,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S2,source_id_used,CN-ZJOL-20190810 | CN-MEM | CN-ZJ-YJT | CN-MEM-20190809-329659 | CN-MEM-CYOL-20190810-331633 | CN-HZNEWS-20190810
+Coding_S1-S5,LEKIMA2019-S2,page_or_section,LEK19-002; LEK19-005; LEK19-010
+Coding_S1-S5,LEKIMA2019-S2,time_information,9 Aug 2019 (Zhejiang Level I at 11:50; national Level II at 16:00)
+Coding_S1-S5,LEKIMA2019-S2,basis (quotation or summary),LEK19-002 / LEK19-005 / LEK19-010: Pre-landfall response level escalations and advance transfer instructions
+Coding_S1-S5,LEKIMA2019-S2,reason_for_judgement,Pre-landfall official emergency escalations and transfer directives documented
+Coding_S1-S5,LEKIMA2019-S2,coder_note,judged from the dossier item; source page not seen [LEK19-002: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [LEK19-005: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-010: Search-result text read; newspaper report of provincial statistics]
+Coding_S1-S5,LEKIMA2019-S3,unit_id,LEKIMA2019-S3
+Coding_S1-S5,LEKIMA2019-S3,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S3,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S3,country,China
+Coding_S1-S5,LEKIMA2019-S3,year,2019
+Coding_S1-S5,LEKIMA2019-S3,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S3,stage,S3
+Coding_S1-S5,LEKIMA2019-S3,stage_name,Institutional activation
+Coding_S1-S5,LEKIMA2019-S3,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S3,source_id_used,CN-ZJOL-20190810 | CN-MEM-20190809-329659 | CN-MEM | CN-ZJ-YJT | CN-MEM-CYOL-20190810-331633
+Coding_S1-S5,LEKIMA2019-S3,page_or_section,LEK19-002; LEK19-003; LEK19-005
+Coding_S1-S5,LEKIMA2019-S3,time_information,9 Aug 2019 (Zhejiang Level I at 11:50; national Level II at 16:00)
+Coding_S1-S5,LEKIMA2019-S3,basis (quotation or summary),LEK19-002 / LEK19-003 / LEK19-005: Provincial and national emergency response activations
+Coding_S1-S5,LEKIMA2019-S3,reason_for_judgement,Institutional emergency activation documented
+Coding_S1-S5,LEKIMA2019-S3,coder_note,judged from the dossier item; source page not seen [LEK19-002: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [LEK19-003: Passage located and read]; judged from the dossier item; source page not seen [LEK19-005: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,LEKIMA2019-S4,unit_id,LEKIMA2019-S4
+Coding_S1-S5,LEKIMA2019-S4,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S4,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S4,country,China
+Coding_S1-S5,LEKIMA2019-S4,year,2019
+Coding_S1-S5,LEKIMA2019-S4,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S4,stage,S4
+Coding_S1-S5,LEKIMA2019-S4,stage_name,Protective action
+Coding_S1-S5,LEKIMA2019-S4,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S4,execution_state (S4 and S5 only),initiated
+Coding_S1-S5,LEKIMA2019-S4,source_id_used,CN-MEM-CYOL-20190810-331633 | CN-MEM | CN-ZJ-YJT | CN-MEM-20190809-329659 | CN-HZNEWS-20190810
+Coding_S1-S5,LEKIMA2019-S4,page_or_section,LEK19-004; LEK19-005; LEK19-006; LEK19-011
+Coding_S1-S5,LEKIMA2019-S4,time_information,6-9 Aug 2019 (pre-emptive releases from 6 Aug; advance transfer directives and rescue force pre-positioning on 9 Aug)
+Coding_S1-S5,LEKIMA2019-S4,basis (quotation or summary),"LEK19-011 / LEK19-005 / LEK19-006: Pre-emptive releases, advance transfers and rescue deployment"
+Coding_S1-S5,LEKIMA2019-S4,reason_for_judgement,Pre-landfall protective/preparatory measures initiated prior to landfall
+Coding_S1-S5,LEKIMA2019-S4,coder_note,judged from the dossier item; source page not seen [LEK19-004: Passage located and read]; judged from the dossier item; source page not seen [LEK19-005: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-006: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-011: Search-result text read]
+Coding_S1-S5,LEKIMA2019-S5,unit_id,LEKIMA2019-S5
+Coding_S1-S5,LEKIMA2019-S5,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S5,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S5,country,China
+Coding_S1-S5,LEKIMA2019-S5,year,2019
+Coding_S1-S5,LEKIMA2019-S5,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S5,stage,S5
+Coding_S1-S5,LEKIMA2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,LEKIMA2019-S5,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,LEKIMA2019-S5,source_id_used,CN-HZNEWS-20190810 | CN-ZJ-YJT | CN-MEM
+Coding_S1-S5,LEKIMA2019-S5,page_or_section,LEK19-001; LEK19-009; LEK19-010
+Coding_S1-S5,LEKIMA2019-S5,time_information,"As of 9 Aug 21:30: 705,835 transferred and 113,404 sheltered (LEK19-001/009); 12,054 evacuated (LEK19-010)"
+Coding_S1-S5,LEKIMA2019-S5,basis (quotation or summary),LEK19-001 / LEK19-009 / LEK19-010: Transfer/shelter counts as of 9 Aug 21:30 and source access limits
+Coding_S1-S5,LEKIMA2019-S5,reason_for_judgement,Transfer and shelter counts reported but locality-level completion is unresolved in dossier items
+Coding_S1-S5,LEKIMA2019-S5,coder_note,judged from the dossier item; source page not seen [LEK19-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [LEK19-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-010: Search-result text read; newspaper report of provincial statistics]
+Coding_S1-S5,BLACKSUMMER2019-S1,unit_id,BLACKSUMMER2019-S1
+Coding_S1-S5,BLACKSUMMER2019-S1,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S1,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S1,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S1,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S1,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S1,stage,S1
+Coding_S1-S5,BLACKSUMMER2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BLACKSUMMER2019-S1,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S1,source_id_used,AU-RC-NNDA-CH13
+Coding_S1-S5,BLACKSUMMER2019-S1,page_or_section,"BLA19-025 (ch.13, paras 13.51-13.55); BLA19-027 (ch.13, paras 13.89-13.92, 13.111)"
+Coding_S1-S5,BLACKSUMMER2019-S1,time_information,2019-20 bushfire season (seasonal fire danger/warning context and state app/information channels)
+Coding_S1-S5,BLACKSUMMER2019-S1,basis (quotation or summary),BLA19-027 / BLA19-025: Royal Commission Chapter 13 fire warnings and app/information context
+Coding_S1-S5,BLACKSUMMER2019-S1,reason_for_judgement,Seasonal hazard warning and information system context documented
+Coding_S1-S5,BLACKSUMMER2019-S1,coder_note,Dossier item verified
+Coding_S1-S5,BLACKSUMMER2019-S2,unit_id,BLACKSUMMER2019-S2
+Coding_S1-S5,BLACKSUMMER2019-S2,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S2,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S2,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S2,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S2,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S2,stage,S2
+Coding_S1-S5,BLACKSUMMER2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,BLACKSUMMER2019-S2,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S2,source_id_used,AU-RC-NNDA-CH13
+Coding_S1-S5,BLACKSUMMER2019-S2,page_or_section,"BLA19-025 (ch.13, paras 13.51-13.55); BLA19-026 (ch.13, para 13.76); BLA19-027 (ch.13, paras 13.89-13.92, 13.111)"
+Coding_S1-S5,BLACKSUMMER2019-S2,time_information,1 Nov 2019 to 16 Jan 2020 (Emergency Alert SMS/voice messages and seasonal warning records)
+Coding_S1-S5,BLACKSUMMER2019-S2,basis (quotation or summary),BLA19-025 / BLA19-026 / BLA19-027: Emergency Alert issuances and warning consistency/app limitations
+Coding_S1-S5,BLACKSUMMER2019-S2,reason_for_judgement,Warning issuances documented alongside cross-jurisdictional consistency and app limits
+Coding_S1-S5,BLACKSUMMER2019-S2,coder_note,Dossier item verified
+Coding_S1-S5,BLACKSUMMER2019-S3,unit_id,BLACKSUMMER2019-S3
+Coding_S1-S5,BLACKSUMMER2019-S3,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S3,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S3,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S3,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S3,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S3,stage,S3
+Coding_S1-S5,BLACKSUMMER2019-S3,stage_name,Institutional activation
+Coding_S1-S5,BLACKSUMMER2019-S3,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S3,source_id_used,AU-RC-NNDA-CH5 | AU-RC-NNDA-CH7
+Coding_S1-S5,BLACKSUMMER2019-S3,page_or_section,"BLA19-001 (ch.5, para 5.76, printed p.150); BLA19-002 (ch.5, para 5.76, printed p.150); BLA19-003 (ch.5, para 5.76, printed p.150 (also para 5.75, p.149)); BLA19-004 (ch.5, para 5.76, printed p.150); BLA19-011 (ch.7, para 7.25, printed p.190)"
+Coding_S1-S5,BLACKSUMMER2019-S3,time_information,"Nov 2019 to Feb 2020 (QLD 11/9; NSW 11/11, 12/19, 1/2; VIC 1/2; ACT 1/2, 1/31; ADF reserve call-out 1/4)"
+Coding_S1-S5,BLACKSUMMER2019-S3,basis (quotation or summary),BLA19-001~004 / BLA19-011: State/territory emergency/disaster declarations and federal ADF reserve mobilisation
+Coding_S1-S5,BLACKSUMMER2019-S3,reason_for_judgement,Institutional emergency declarations and mobilisation authority documented
+Coding_S1-S5,BLACKSUMMER2019-S3,coder_note,Dossier item verified
+Coding_S1-S5,BLACKSUMMER2019-S4,unit_id,BLACKSUMMER2019-S4
+Coding_S1-S5,BLACKSUMMER2019-S4,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S4,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S4,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S4,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S4,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S4,stage,S4
+Coding_S1-S5,BLACKSUMMER2019-S4,stage_name,Protective action
+Coding_S1-S5,BLACKSUMMER2019-S4,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,BLACKSUMMER2019-S4,source_id_used,AU-RC-NNDA-CH12
+Coding_S1-S5,BLACKSUMMER2019-S4,page_or_section,"BLA19-021 (ch.12, paras 12.22-12.24, 12.33); BLA19-023 (ch.12, Box 12.2 (Corryong))"
+Coding_S1-S5,BLACKSUMMER2019-S4,time_information,31 Dec 2019 to 2 Jan 2020 (Corryong road controls and relief centre guidance) and seasonal road closures
+Coding_S1-S5,BLACKSUMMER2019-S4,basis (quotation or summary),BLA19-023 / BLA19-021: Police road controls/relief centre guidance and arterial road closures
+Coding_S1-S5,BLACKSUMMER2019-S4,reason_for_judgement,Targeted road controls and guidance documented but partial across the multi-region season
+Coding_S1-S5,BLACKSUMMER2019-S4,coder_note,Dossier item verified
+Coding_S1-S5,BLACKSUMMER2019-S5,unit_id,BLACKSUMMER2019-S5
+Coding_S1-S5,BLACKSUMMER2019-S5,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S5,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S5,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S5,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S5,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S5,stage,S5
+Coding_S1-S5,BLACKSUMMER2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,BLACKSUMMER2019-S5,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,BLACKSUMMER2019-S5,source_id_used,AU-RC-NNDA-CH7 | AU-VIC-BRV-RECOVERY-PLAN | AU-RC-NNDA-CH12
+Coding_S1-S5,BLACKSUMMER2019-S5,page_or_section,"BLA19-014 (ch.7, Box 7.1, printed p.191); BLA19-016; BLA19-020 (ch.12, Box 12.1 (Mallacoota)); BLA19-022 (ch.12, Box 12.1 (Lake Conjola)); BLA19-023 (ch.12, Box 12.2 (Corryong))"
+Coding_S1-S5,BLACKSUMMER2019-S5,time_information,"31 Dec 2019 to early Jan 2020 (~4,000 on Mallacoota beach and >1,100 evacuated by sea/air; ~5,000 at Lake Conjola)"
+Coding_S1-S5,BLACKSUMMER2019-S5,basis (quotation or summary),BLA19-014 / BLA19-016 / BLA19-020 / BLA19-022 / BLA19-023: Beach/relief centre movement and sea/air evacuations
+Coding_S1-S5,BLACKSUMMER2019-S5,reason_for_judgement,Evacuation/movement documented but completion prior to local fire arrival is unresolved across sites
+Coding_S1-S5,BLACKSUMMER2019-S5,coder_note,judged from the dossier item; source page not seen [BLA19-016: Passage reported; document not opened in preparing this dossier]
+Coding_S1-S5,ZHENGZHOU2021-S1,unit_id,ZHENGZHOU2021-S1
+Coding_S1-S5,ZHENGZHOU2021-S1,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S1,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S1,country,China
+Coding_S1-S5,ZHENGZHOU2021-S1,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S1,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S1,stage,S1
+Coding_S1-S5,ZHENGZHOU2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,ZHENGZHOU2021-S1,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S1,source_id_used,CN-STATECOUNCIL-20220121
+Coding_S1-S5,ZHENGZHOU2021-S1,page_or_section,ZHE21-010; ZHE21-011; ZHE21-012; ZHE21-013
+Coding_S1-S5,ZHENGZHOU2021-S1,time_information,Flood-season deployment 13 & 16 July; pre-rain forecasts; 5 heavy rain red warnings from 19 July 21:59 to 20 July 16:01
+Coding_S1-S5,ZHENGZHOU2021-S1,basis (quotation or summary),ZHE21-010~013: Pre-rain forecasts and five heavy rain red warnings issued
+Coding_S1-S5,ZHENGZHOU2021-S1,reason_for_judgement,Pre-impact meteorological forecasts and red warning issuances documented
+Coding_S1-S5,ZHENGZHOU2021-S1,coder_note,judged from the dossier item; source page not seen [ZHE21-010: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-011: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-012: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-013: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,ZHENGZHOU2021-S2,unit_id,ZHENGZHOU2021-S2
+Coding_S1-S5,ZHENGZHOU2021-S2,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S2,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S2,country,China
+Coding_S1-S5,ZHENGZHOU2021-S2,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S2,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S2,stage,S2
+Coding_S1-S5,ZHENGZHOU2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,ZHENGZHOU2021-S2,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S2,source_id_used,CN-MEM-QA-20220121 | CN-STATECOUNCIL-20220121
+Coding_S1-S5,ZHENGZHOU2021-S2,page_or_section,ZHE21-001; ZHE21-012; ZHE21-014; ZHE21-015; ZHE21-016
+Coding_S1-S5,ZHENGZHOU2021-S2,time_information,"Red warning telecom push 19 July; ~08:00 stay-indoors notice on 20 July, 16:01 5th red warning, 18:58 broadcast notice"
+Coding_S1-S5,ZHENGZHOU2021-S2,basis (quotation or summary),ZHE21-012 / ZHE21-014~016: Red warning telecom push and broadcast/flood-control notices
+Coding_S1-S5,ZHENGZHOU2021-S2,reason_for_judgement,Timed risk warnings and public advisories documented
+Coding_S1-S5,ZHENGZHOU2021-S2,coder_note,judged from the dossier item; source page not seen [ZHE21-001: Passage located and read]; judged from the dossier item; source page not seen [ZHE21-012: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-014: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-015: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-016: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,ZHENGZHOU2021-S3,unit_id,ZHENGZHOU2021-S3
+Coding_S1-S5,ZHENGZHOU2021-S3,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S3,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S3,country,China
+Coding_S1-S5,ZHENGZHOU2021-S3,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S3,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S3,stage,S3
+Coding_S1-S5,ZHENGZHOU2021-S3,stage_name,Institutional activation
+Coding_S1-S5,ZHENGZHOU2021-S3,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S3,source_id_used,CN-MEM-QA-20220121 | CN-STATECOUNCIL-20220121
+Coding_S1-S5,ZHENGZHOU2021-S3,page_or_section,ZHE21-001; ZHE21-018; ZHE21-019; ZHE21-021; ZHE21-022
+Coding_S1-S5,ZHENGZHOU2021-S3,time_information,Dengfeng 19 July 20:00 (Level IV) and 23:30 (Level I); Zhengzhou 20 July 08:30 dispatch meeting and 16:30 Level I; Xingyang 21 July 04:00 (Level I)
+Coding_S1-S5,ZHENGZHOU2021-S3,basis (quotation or summary),ZHE21-018 / ZHE21-019 / ZHE21-021 / ZHE21-022: Emergency dispatch meetings and response level escalations
+Coding_S1-S5,ZHENGZHOU2021-S3,reason_for_judgement,Institutional emergency activation timestamps documented
+Coding_S1-S5,ZHENGZHOU2021-S3,coder_note,judged from the dossier item; source page not seen [ZHE21-001: Passage located and read]; judged from the dossier item; source page not seen [ZHE21-018: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-019: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-021: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-022: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,ZHENGZHOU2021-S4,unit_id,ZHENGZHOU2021-S4
+Coding_S1-S5,ZHENGZHOU2021-S4,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S4,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S4,country,China
+Coding_S1-S5,ZHENGZHOU2021-S4,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S4,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S4,stage,S4
+Coding_S1-S5,ZHENGZHOU2021-S4,stage_name,Protective action
+Coding_S1-S5,ZHENGZHOU2021-S4,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,ZHENGZHOU2021-S4,source_id_used,CN-STATECOUNCIL-20220121
+Coding_S1-S5,ZHENGZHOU2021-S4,page_or_section,ZHE21-017; ZHE21-024; ZHE21-025
+Coding_S1-S5,ZHENGZHOU2021-S4,time_information,20 July 08:00 suspension of outdoor work/field trips; metro suspension order 18:04 (power cut 18:37); north tunnel control 16:16
+Coding_S1-S5,ZHENGZHOU2021-S4,basis (quotation or summary),"ZHE21-017 / ZHE21-024 / ZHE21-025: 08:00 suspension notice, 16:16 tunnel control (flooded ~17:30), 18:04 metro suspension order"
+Coding_S1-S5,ZHENGZHOU2021-S4,reason_for_judgement,Some suspensions preceded flooding but tunnel/metro actions overlapped inundation; coded partial
+Coding_S1-S5,ZHENGZHOU2021-S4,coder_note,judged from the dossier item; source page not seen [ZHE21-017: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-024: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-025: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,ZHENGZHOU2021-S5,unit_id,ZHENGZHOU2021-S5
+Coding_S1-S5,ZHENGZHOU2021-S5,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S5,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S5,country,China
+Coding_S1-S5,ZHENGZHOU2021-S5,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S5,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S5,stage,S5
+Coding_S1-S5,ZHENGZHOU2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,ZHENGZHOU2021-S5,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,ZHENGZHOU2021-S5,source_id_used,CN-STATECOUNCIL-20220121 | CN-MEM-20210721-392454 | CN-ERQI-20210722 | CN-MEM-QA-20220121
+Coding_S1-S5,ZHENGZHOU2021-S5,page_or_section,ZHE21-007; ZHE21-009; ZHE21-028; ZHE21-029
+Coding_S1-S5,ZHENGZHOU2021-S5,time_information,"Guojiazui reservoir overtopping 21 July 00:40 (~98,000 at-risk people transferred; completion time before overtopping not stated)"
+Coding_S1-S5,ZHENGZHOU2021-S5,basis (quotation or summary),"ZHE21-007 / ZHE21-009 / ZHE21-029: ~98,000 transferred near Guojiazui (pre-overtopping completion time not stated)"
+Coding_S1-S5,ZHENGZHOU2021-S5,reason_for_judgement,"~98,000 transfers recorded but completion before 00:40 overtopping is unresolved"
+Coding_S1-S5,ZHENGZHOU2021-S5,coder_note,judged from the dossier item; source page not seen [ZHE21-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-028: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-029: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,AHR2021-S1,unit_id,AHR2021-S1
+Coding_S1-S5,AHR2021-S1,event_id,AHR2021
+Coding_S1-S5,AHR2021-S1,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S1,country,Germany
+Coding_S1-S5,AHR2021-S1,year,2021
+Coding_S1-S5,AHR2021-S1,hazard,flash flood
+Coding_S1-S5,AHR2021-S1,stage,S1
+Coding_S1-S5,AHR2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,AHR2021-S1,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S1,source_id_used,DE-GSTA-20251027 | DE-LT-RLP-UA18-1
+Coding_S1-S5,AHR2021-S1,page_or_section,"AHR21-077 (III|V); AHR21-078 (III|IV.4.b|UA PDF pp.431-432, Rn.1211); AHR21-079 (III|IV.1)"
+Coding_S1-S5,AHR2021-S1,time_information,"13-14 July 2021 (DWD heavy rain forecast, 14:34 KATWARN alert, 2016 flood memory and flood hazard maps)"
+Coding_S1-S5,AHR2021-S1,basis (quotation or summary),"AHR21-077 / AHR21-078 / DE-GSTA-20251027 (III, V): Flood hazard maps, prior flood experience and pre-event DWD forecasts"
+Coding_S1-S5,AHR2021-S1,reason_for_judgement,"Pre-impact forecasts, hazard maps and historical flood awareness documented"
+Coding_S1-S5,AHR2021-S1,coder_note,Dossier item verified
+Coding_S1-S5,AHR2021-S2,unit_id,AHR2021-S2
+Coding_S1-S5,AHR2021-S2,event_id,AHR2021
+Coding_S1-S5,AHR2021-S2,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S2,country,Germany
+Coding_S1-S5,AHR2021-S2,year,2021
+Coding_S1-S5,AHR2021-S2,hazard,flash flood
+Coding_S1-S5,AHR2021-S2,stage,S2
+Coding_S1-S5,AHR2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,AHR2021-S2,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S2,source_id_used,DE-GSTA-20251027
+Coding_S1-S5,AHR2021-S2,page_or_section,AHR21-027 (IV.4.b); AHR21-028 (IV.4.b); AHR21-033 (IV.4.b); AHR21-062 (V)
+Coding_S1-S5,AHR2021-S2,time_information,"14 July: 14:34 district KATWARN, 17:17 Stufe 5 KATWARN, 21:05 BNA KATWARN, 22:00/22:15 loudspeakers, Sinzig 21:34 door-to-door"
+Coding_S1-S5,AHR2021-S2,basis (quotation or summary),"AHR21-027 / AHR21-028 / AHR21-033 / DE-GSTA-20251027 (IV.4.b, V): KATWARN, loudspeakers, door-to-door warning and NINA/22:04 KATWARN delay (23:09)"
+Coding_S1-S5,AHR2021-S2,reason_for_judgement,Multi-channel warning and risk information delivery documented
+Coding_S1-S5,AHR2021-S2,coder_note,Dossier item verified
+Coding_S1-S5,AHR2021-S3,unit_id,AHR2021-S3
+Coding_S1-S5,AHR2021-S3,event_id,AHR2021
+Coding_S1-S5,AHR2021-S3,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S3,country,Germany
+Coding_S1-S5,AHR2021-S3,year,2021
+Coding_S1-S5,AHR2021-S3,hazard,flash flood
+Coding_S1-S5,AHR2021-S3,stage,S3
+Coding_S1-S5,AHR2021-S3,stage_name,Institutional activation
+Coding_S1-S5,AHR2021-S3,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S3,source_id_used,DE-GSTA-20251027 | DE-LT-RLP-UA18-1
+Coding_S1-S5,AHR2021-S3,page_or_section,AHR21-001 (IV.4.b); AHR21-004 (IV.4.b|PDF p.1162 fn.5686); AHR21-019 (PDF p.1525 Rn.5714)
+Coding_S1-S5,AHR2021-S3,time_information,14 July: 17:40 TEL command handover and RAEP Alarmstufe 4; 22:04 Alarmstufe 5 / Katastrophenfall (Verwaltungsstab not activated)
+Coding_S1-S5,AHR2021-S3,basis (quotation or summary),AHR21-001 / AHR21-004 / AHR21-019 / DE-GSTA-20251027 (IV.4.b): TEL command start (17:40) and Alarmstufe 5 escalation (22:04)
+Coding_S1-S5,AHR2021-S3,reason_for_judgement,Institutional emergency command activation and escalation documented
+Coding_S1-S5,AHR2021-S3,coder_note,Dossier item verified
+Coding_S1-S5,AHR2021-S4,unit_id,AHR2021-S4
+Coding_S1-S5,AHR2021-S4,event_id,AHR2021
+Coding_S1-S5,AHR2021-S4,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S4,country,Germany
+Coding_S1-S5,AHR2021-S4,year,2021
+Coding_S1-S5,AHR2021-S4,hazard,flash flood
+Coding_S1-S5,AHR2021-S4,stage,S4
+Coding_S1-S5,AHR2021-S4,stage_name,Protective action
+Coding_S1-S5,AHR2021-S4,evidence_status,UNRESOLVED
+Coding_S1-S5,AHR2021-S4,execution_state (S4 and S5 only),UNRESOLVED
+Coding_S1-S5,AHR2021-S4,source_id_used,UNRESOLVED
+Coding_S1-S5,AHR2021-S4,page_or_section,UNRESOLVED
+Coding_S1-S5,AHR2021-S4,time_information,UNRESOLVED
+Coding_S1-S5,AHR2021-S4,basis (quotation or summary),UNRESOLVED
+Coding_S1-S5,AHR2021-S4,reason_for_judgement,UNRESOLVED
+Coding_S1-S5,AHR2021-S4,coder_note,UNRESOLVED
+Coding_S1-S5,AHR2021-S5,unit_id,AHR2021-S5
+Coding_S1-S5,AHR2021-S5,event_id,AHR2021
+Coding_S1-S5,AHR2021-S5,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S5,country,Germany
+Coding_S1-S5,AHR2021-S5,year,2021
+Coding_S1-S5,AHR2021-S5,hazard,flash flood
+Coding_S1-S5,AHR2021-S5,stage,S5
+Coding_S1-S5,AHR2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,AHR2021-S5,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,AHR2021-S5,source_id_used,DE-GSTA-20251027 | DE-LT-RLP-UA18-1
+Coding_S1-S5,AHR2021-S5,page_or_section,AHR21-030; AHR21-038 (IV.4.b); AHR21-040 (PDF p.1198); AHR21-050 (IV.4.b); AHR21-051 (IV.4.b); AHR21-070 (V)
+Coding_S1-S5,AHR2021-S5,time_information,14-15 July: Sinzig 00:00-02:11 ~500 evacuated; Bad Bodendorf from ~00:07/00:18/00:30; Lebenshilfe partial upper-floor movement
+Coding_S1-S5,AHR2021-S5,basis (quotation or summary),"AHR21-038 / AHR21-050 / AHR21-051 / AHR21-070 / DE-GSTA-20251027 (IV.4.b, V): Municipal and facility evacuation/upper-floor records"
+Coding_S1-S5,AHR2021-S5,reason_for_judgement,Evacuation/movement recorded in places but pre-inundation completion across localities is unresolved
+Coding_S1-S5,AHR2021-S5,coder_note,judged from the dossier item; source page not seen [AHR21-030: Taken from an earlier extraction; original passage not re-read]
+Coding_S1-S5,BCHEAT2021-S1,unit_id,BCHEAT2021-S1
+Coding_S1-S5,BCHEAT2021-S1,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S1,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S1,country,Canada
+Coding_S1-S5,BCHEAT2021-S1,year,2021
+Coding_S1-S5,BCHEAT2021-S1,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S1,stage,S1
+Coding_S1-S5,BCHEAT2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BCHEAT2021-S1,evidence_status,UNRESOLVED
+Coding_S1-S5,BCHEAT2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S1,source_id_used,BCCS-DRP-20220607
+Coding_S1-S5,BCHEAT2021-S1,page_or_section,BCH21-005; BCH21-006
+Coding_S1-S5,BCHEAT2021-S1,time_information,"25 June - 1 July 2021 heat dome (temperatures rising 24 June, peak 28-29 June; warning issuance dates not stated in report)"
+Coding_S1-S5,BCHEAT2021-S1,basis (quotation or summary),BCH21-005 / BCH21-006 / Limitations: ECCC warning role and delays mentioned but specific issuance dates not confirmed in report
+Coding_S1-S5,BCHEAT2021-S1,reason_for_judgement,Pre-impact forecast/warning dates and monitoring records not established in dossier
+Coding_S1-S5,BCHEAT2021-S1,coder_note,judged from the dossier item; source page not seen [BCH21-005: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [BCH21-006: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,BCHEAT2021-S2,unit_id,BCHEAT2021-S2
+Coding_S1-S5,BCHEAT2021-S2,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S2,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S2,country,Canada
+Coding_S1-S5,BCHEAT2021-S2,year,2021
+Coding_S1-S5,BCHEAT2021-S2,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S2,stage,S2
+Coding_S1-S5,BCHEAT2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,BCHEAT2021-S2,evidence_status,UNRESOLVED
+Coding_S1-S5,BCHEAT2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S2,source_id_used,BCCS-DRP-20220607
+Coding_S1-S5,BCHEAT2021-S2,page_or_section,BCH21-006; BCH21-007
+Coding_S1-S5,BCHEAT2021-S2,time_information,25 June - 1 July 2021 heat dome (heat warning dates not confirmed in report)
+Coding_S1-S5,BCHEAT2021-S2,basis (quotation or summary),BCH21-006 / BCH21-007 / Limitations: Heat warning issuance dates not confirmed in report; 2017 audit noted planning gaps
+Coding_S1-S5,BCHEAT2021-S2,reason_for_judgement,Actionable risk warning issuance/delivery dates not confirmed in dossier
+Coding_S1-S5,BCHEAT2021-S2,coder_note,judged from the dossier item; source page not seen [BCH21-006: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [BCH21-007: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,BCHEAT2021-S3,unit_id,BCHEAT2021-S3
+Coding_S1-S5,BCHEAT2021-S3,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S3,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S3,country,Canada
+Coding_S1-S5,BCHEAT2021-S3,year,2021
+Coding_S1-S5,BCHEAT2021-S3,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S3,stage,S3
+Coding_S1-S5,BCHEAT2021-S3,stage_name,Institutional activation
+Coding_S1-S5,BCHEAT2021-S3,evidence_status,OBSERVED
+Coding_S1-S5,BCHEAT2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S3,source_id_used,CA-BC-FOI-HTH-2021-13060
+Coding_S1-S5,BCHEAT2021-S3,page_or_section,BCH21-001; BCH21-002
+Coding_S1-S5,BCHEAT2021-S3,time_information,Recorded in 29 June 2021 status update (initial activation time within 25 June - 1 July not stated)
+Coding_S1-S5,BCHEAT2021-S3,basis (quotation or summary),BCH21-001 / BCH21-002: PHSA 24/7 Emergency Coordination Centre and BCEHS field/dispatch support
+Coding_S1-S5,BCHEAT2021-S3,reason_for_judgement,Health authority emergency coordination activation documented
+Coding_S1-S5,BCHEAT2021-S3,coder_note,judged from the dossier item; source page not seen [BCH21-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BCH21-002: Passage reported; document not opened in preparing this dossier (no machine-readable text)]
+Coding_S1-S5,BCHEAT2021-S4,unit_id,BCHEAT2021-S4
+Coding_S1-S5,BCHEAT2021-S4,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S4,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S4,country,Canada
+Coding_S1-S5,BCHEAT2021-S4,year,2021
+Coding_S1-S5,BCHEAT2021-S4,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S4,stage,S4
+Coding_S1-S5,BCHEAT2021-S4,stage_name,Protective action
+Coding_S1-S5,BCHEAT2021-S4,evidence_status,UNRESOLVED
+Coding_S1-S5,BCHEAT2021-S4,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,BCHEAT2021-S4,source_id_used,BCCS-DRP-20220607
+Coding_S1-S5,BCHEAT2021-S4,page_or_section,BCH21-011
+Coding_S1-S5,BCHEAT2021-S4,time_information,25 June - 1 July 2021 heat dome (cooling centre opening dates not confirmed in report)
+Coding_S1-S5,BCHEAT2021-S4,basis (quotation or summary),BCH21-011 / Limitations: Cooling centre opening dates not confirmed in report; transport/pandemic access barriers noted
+Coding_S1-S5,BCHEAT2021-S4,reason_for_judgement,Cooling centre protective action timing and coverage unresolved in dossier
+Coding_S1-S5,BCHEAT2021-S4,coder_note,judged from the dossier item; source page not seen [BCH21-011: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,BCHEAT2021-S5,unit_id,BCHEAT2021-S5
+Coding_S1-S5,BCHEAT2021-S5,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S5,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S5,country,Canada
+Coding_S1-S5,BCHEAT2021-S5,year,2021
+Coding_S1-S5,BCHEAT2021-S5,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S5,stage,S5
+Coding_S1-S5,BCHEAT2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,BCHEAT2021-S5,evidence_status,UNRESOLVED
+Coding_S1-S5,BCHEAT2021-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,BCHEAT2021-S5,source_id_used,BCCS-DRP-20220607
+Coding_S1-S5,BCHEAT2021-S5,page_or_section,BCH21-004; BCH21-010
+Coding_S1-S5,BCHEAT2021-S5,time_information,25 June - 1 July 2021 (308 welfare checks confirmed among 619 heat-related deaths; 98% indoors)
+Coding_S1-S5,BCHEAT2021-S5,basis (quotation or summary),BCH21-004 / BCH21-010: Welfare checks and indoor death share recorded; pre-impact protective movement not stated
+Coding_S1-S5,BCHEAT2021-S5,reason_for_judgement,Pre-impact protective movement by exposed population not documented
+Coding_S1-S5,BCHEAT2021-S5,coder_note,judged from the dossier item; source page not seen [BCH21-004: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BCH21-010: Passage located by text extraction; page numbers not visually checked]
+Coding_S1-S5,OSONG2023-S1,unit_id,OSONG2023-S1
+Coding_S1-S5,OSONG2023-S1,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S1,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S1,country,South Korea
+Coding_S1-S5,OSONG2023-S1,year,2023
+Coding_S1-S5,OSONG2023-S1,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S1,stage,S1
+Coding_S1-S5,OSONG2023-S1,stage_name,Hazard knowledge
+Coding_S1-S5,OSONG2023-S1,evidence_status,OBSERVED
+Coding_S1-S5,OSONG2023-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S1,source_id_used,KR-OPM-PR-20230728
+Coding_S1-S5,OSONG2023-S1,page_or_section,"OSO23-001 (printed p.1, section ""facts before and after the accident""); OSO23-002 (printed p.1, section ""facts before and after the accident""; also p.5 annex); OSO23-003 (printed p.1, section ""facts before and after the accident""; also p.5 annex); OSO23-004 (printed p.1, section ""facts before and after the accident""; also p.5 annex); OSO23-005 (printed pp.1-2; also p.5 annex)"
+Coding_S1-S5,OSONG2023-S1,time_information,"Rain from 13 July; 14 July 12:10 heavy rain warning, 17:20 flood advisory; 15 July 04:10 flood warning, 06:40 Miho River 29.02m control level"
+Coding_S1-S5,OSONG2023-S1,basis (quotation or summary),OSO23-001~005: Meteorological/flood warnings and Miho River 29.02m control threshold reach
+Coding_S1-S5,OSONG2023-S1,reason_for_judgement,Pre-inundation meteorological/flood warnings and river control-level monitoring documented
+Coding_S1-S5,OSONG2023-S1,coder_note,Dossier item verified
+Coding_S1-S5,OSONG2023-S2,unit_id,OSONG2023-S2
+Coding_S1-S5,OSONG2023-S2,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S2,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S2,country,South Korea
+Coding_S1-S5,OSONG2023-S2,year,2023
+Coding_S1-S5,OSONG2023-S2,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S2,stage,S2
+Coding_S1-S5,OSONG2023-S2,stage_name,Actionable risk information
+Coding_S1-S5,OSONG2023-S2,evidence_status,OBSERVED
+Coding_S1-S5,OSONG2023-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S2,source_id_used,KR-OPM-PR-20230728 | KR-OPM-NOTICE-20230717
+Coding_S1-S5,OSONG2023-S2,page_or_section,"OSO23-002 (printed p.1, section ""facts before and after the accident""; also p.5 annex); OSO23-003 (printed p.1, section ""facts before and after the accident""; also p.5 annex); OSO23-004 (printed p.1, section ""facts before and after the accident""; also p.5 annex); OSO23-020 (printed p.5, annex chronology, entry (06:34)); OSO23-021 (issuing-office PDF, printed p.1 (1-page notice); portal mirror: HTML body)"
+Coding_S1-S5,OSONG2023-S2,time_information,"14 July 12:10 heavy rain warning, 17:20 flood advisory; 15 July 04:10 flood warning, 06:34 inter-agency water-level notice, 07:02/07:04 & 07:51/07:58 calls"
+Coding_S1-S5,OSONG2023-S2,basis (quotation or summary),"OSO23-002~004 / OSO23-020 / OSO23-021: Warnings, inter-agency water-level notice and 112/119 emergency calls"
+Coding_S1-S5,OSONG2023-S2,reason_for_judgement,"Pre-inundation risk information, inter-agency notice and emergency call records documented"
+Coding_S1-S5,OSONG2023-S2,coder_note,Dossier item verified
+Coding_S1-S5,OSONG2023-S3,unit_id,OSONG2023-S3
+Coding_S1-S5,OSONG2023-S3,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S3,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S3,country,South Korea
+Coding_S1-S5,OSONG2023-S3,year,2023
+Coding_S1-S5,OSONG2023-S3,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S3,stage,S3
+Coding_S1-S5,OSONG2023-S3,stage_name,Institutional activation
+Coding_S1-S5,OSONG2023-S3,evidence_status,OBSERVED
+Coding_S1-S5,OSONG2023-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S3,source_id_used,KR-OPM-PR-20230728
+Coding_S1-S5,OSONG2023-S3,page_or_section,"OSO23-018 (printed p.5, annex chronology, entry (16:40)); OSO23-019 (printed p.5, annex chronology, entry (02:15))"
+Coding_S1-S5,OSONG2023-S3,time_information,14 July 16:40 provincial emergency duty Stage 3; 15 July 02:15 city emergency duty Stage 3
+Coding_S1-S5,OSONG2023-S3,basis (quotation or summary),OSO23-018 / OSO23-019: Provincial and city emergency duty Stage 3 activations
+Coding_S1-S5,OSONG2023-S3,reason_for_judgement,Institutional emergency duty Stage 3 activation timestamps documented
+Coding_S1-S5,OSONG2023-S3,coder_note,Dossier item verified
+Coding_S1-S5,OSONG2023-S4,unit_id,OSONG2023-S4
+Coding_S1-S5,OSONG2023-S4,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S4,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S4,country,South Korea
+Coding_S1-S5,OSONG2023-S4,year,2023
+Coding_S1-S5,OSONG2023-S4,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S4,stage,S4
+Coding_S1-S5,OSONG2023-S4,stage_name,Protective action
+Coding_S1-S5,OSONG2023-S4,evidence_status,VERIFIED_0
+Coding_S1-S5,OSONG2023-S4,execution_state (S4 and S5 only),not executed
+Coding_S1-S5,OSONG2023-S4,source_id_used,KR-OPM-PR-20230728 | KR-OPM-NOTICE-20230717
+Coding_S1-S5,OSONG2023-S4,page_or_section,"OSO23-005 (printed pp.1-2; also p.5 annex); OSO23-013 (printed p.3, findings by agency, item (2)); OSO23-014 (printed p.3, findings by agency, item (3)); OSO23-015 (printed p.3, findings by agency, item (4)); OSO23-021 (issuing-office PDF, printed p.1 (1-page notice); portal mirror: HTML body)"
+Coding_S1-S5,OSONG2023-S4,time_information,"15 July 06:40 control level reached; overtopping ~07:50, embankment breach ~08:09, inflow ~08:27, inundation ~08:35-08:40; underpass not closed"
+Coding_S1-S5,OSONG2023-S4,basis (quotation or summary),OSO23-005 / OSO23-013~015: Investigation findings of inadequate road-manager monitoring/closure and no police dispatch after 112 calls
+Coding_S1-S5,OSONG2023-S4,reason_for_judgement,Investigation establishes that underpass road closure was not executed within the observation window; coded VERIFIED_0 / not executed
+Coding_S1-S5,OSONG2023-S4,coder_note,Dossier item verified
+Coding_S1-S5,OSONG2023-S5,unit_id,OSONG2023-S5
+Coding_S1-S5,OSONG2023-S5,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S5,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S5,country,South Korea
+Coding_S1-S5,OSONG2023-S5,year,2023
+Coding_S1-S5,OSONG2023-S5,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S5,stage,S5
+Coding_S1-S5,OSONG2023-S5,stage_name,Actual human protective action
+Coding_S1-S5,OSONG2023-S5,evidence_status,UNRESOLVED
+Coding_S1-S5,OSONG2023-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,OSONG2023-S5,source_id_used,KR-OPM-PR-20230728 | KR-KTV-20230716-681213
+Coding_S1-S5,OSONG2023-S5,page_or_section,OSO23-017 (search scope: printed pp.1-5 (whole document)); OSO23-022
+Coding_S1-S5,OSONG2023-S5,time_information,15 July 2023 (inundation ~08:27-08:40; OSO23-022 records 9 rescued immediately after accident; pre-inundation evacuation not stated)
+Coding_S1-S5,OSONG2023-S5,basis (quotation or summary),OSO23-017 / OSO23-022: Absence of pre-inundation evacuation record and post-accident rescue of 9 people
+Coding_S1-S5,OSONG2023-S5,reason_for_judgement,Pre-inundation human protective action in/around the underpass is unresolved in dossier items
+Coding_S1-S5,OSONG2023-S5,coder_note,judged from the dossier item; source page not seen [OSO23-022: Passage located and read]
+Coding_S1-S5,MAUI2023-S1,unit_id,MAUI2023-S1
+Coding_S1-S5,MAUI2023-S1,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S1,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S1,country,United States
+Coding_S1-S5,MAUI2023-S1,year,2023
+Coding_S1-S5,MAUI2023-S1,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S1,stage,S1
+Coding_S1-S5,MAUI2023-S1,stage_name,Hazard knowledge
+Coding_S1-S5,MAUI2023-S1,evidence_status,UNRESOLVED
+Coding_S1-S5,MAUI2023-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S1,source_id_used,US-MAUI-MEMA-AAR | US-HI-GOV-PROC-20230808 | US-HI-GOV-NR-20230808 | US-DOD-DVIDS-893511 | US-USCG-3490399
+Coding_S1-S5,MAUI2023-S1,page_or_section,MAU23-001; MAU23-011
+Coding_S1-S5,MAUI2023-S1,time_information,"6-8 Aug 2023 (8 Aug 06:35 ignition, 14:55 re-ignition; pre-ignition forecast/monitoring items not included in dossier)"
+Coding_S1-S5,MAUI2023-S1,basis (quotation or summary),"MAU23-001 / Limitations: Forecast, warning and evacuation order items not included in dossier; reports not read"
+Coding_S1-S5,MAUI2023-S1,reason_for_judgement,Pre-impact hazard knowledge/forecast items not included in supplied dossier
+Coding_S1-S5,MAUI2023-S1,coder_note,judged from the dossier item; source page not seen [MAU23-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-011: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,MAUI2023-S2,unit_id,MAUI2023-S2
+Coding_S1-S5,MAUI2023-S2,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S2,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S2,country,United States
+Coding_S1-S5,MAUI2023-S2,year,2023
+Coding_S1-S5,MAUI2023-S2,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S2,stage,S2
+Coding_S1-S5,MAUI2023-S2,stage_name,Actionable risk information
+Coding_S1-S5,MAUI2023-S2,evidence_status,UNRESOLVED
+Coding_S1-S5,MAUI2023-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S2,source_id_used,US-HIAG-FSRI-PHASE2
+Coding_S1-S5,MAUI2023-S2,page_or_section,MAU23-012
+Coding_S1-S5,MAUI2023-S2,time_information,8 Aug 2023 (public alert and alert timestamp items not included in dossier)
+Coding_S1-S5,MAUI2023-S2,basis (quotation or summary),MAU23-012 / Limitations: Alert and evacuation order items not included in dossier; source text not read
+Coding_S1-S5,MAUI2023-S2,reason_for_judgement,Actionable risk information issuance/delivery items not confirmed in dossier
+Coding_S1-S5,MAUI2023-S2,coder_note,judged from the dossier item; source page not seen [MAU23-012: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,MAUI2023-S3,unit_id,MAUI2023-S3
+Coding_S1-S5,MAUI2023-S3,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S3,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S3,country,United States
+Coding_S1-S5,MAUI2023-S3,year,2023
+Coding_S1-S5,MAUI2023-S3,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S3,stage,S3
+Coding_S1-S5,MAUI2023-S3,stage_name,Institutional activation
+Coding_S1-S5,MAUI2023-S3,evidence_status,OBSERVED
+Coding_S1-S5,MAUI2023-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S3,source_id_used,US-MAUI-MEMA-AAR | US-HI-GOV-NR-20230808 | US-HI-GOV-PROC-20230808 | US-DOD-DVIDS-893511 | US-USCG-3490399
+Coding_S1-S5,MAUI2023-S3,page_or_section,MAU23-001; MAU23-002; MAU23-005; MAU23-008
+Coding_S1-S5,MAUI2023-S3,time_information,"Maui EOC partial activation 6 Aug, full activation 8 Aug 16:30; 8 Aug emergency proclamation (authorising National Guard call-up)"
+Coding_S1-S5,MAUI2023-S3,basis (quotation or summary),MAU23-001 / MAU23-002 / MAU23-008: EOC activation and state emergency proclamation
+Coding_S1-S5,MAUI2023-S3,reason_for_judgement,EOC activation and emergency proclamation recorded in dossier items
+Coding_S1-S5,MAUI2023-S3,coder_note,judged from the dossier item; source page not seen [MAU23-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-002: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-005: Access not recorded; read the source document directly]; judged from the dossier item; source page not seen [MAU23-008: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,MAUI2023-S4,unit_id,MAUI2023-S4
+Coding_S1-S5,MAUI2023-S4,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S4,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S4,country,United States
+Coding_S1-S5,MAUI2023-S4,year,2023
+Coding_S1-S5,MAUI2023-S4,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S4,stage,S4
+Coding_S1-S5,MAUI2023-S4,stage_name,Protective action
+Coding_S1-S5,MAUI2023-S4,evidence_status,UNRESOLVED
+Coding_S1-S5,MAUI2023-S4,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,MAUI2023-S4,source_id_used,US-HIAG-FSRI-PHASE2
+Coding_S1-S5,MAUI2023-S4,page_or_section,MAU23-012
+Coding_S1-S5,MAUI2023-S4,time_information,8-9 Aug 2023 (evacuation order item not included; evacuation completion relative to fire arrival not confirmed)
+Coding_S1-S5,MAUI2023-S4,basis (quotation or summary),MAU23-012 / Limitations: Evacuation order item not included; completion relative to local fire arrival unresolved
+Coding_S1-S5,MAUI2023-S4,reason_for_judgement,Protective action order and execution timing unresolved in supplied dossier items
+Coding_S1-S5,MAUI2023-S4,coder_note,judged from the dossier item; source page not seen [MAU23-012: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,MAUI2023-S5,unit_id,MAUI2023-S5
+Coding_S1-S5,MAUI2023-S5,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S5,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S5,country,United States
+Coding_S1-S5,MAUI2023-S5,year,2023
+Coding_S1-S5,MAUI2023-S5,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S5,stage,S5
+Coding_S1-S5,MAUI2023-S5,stage_name,Actual human protective action
+Coding_S1-S5,MAUI2023-S5,evidence_status,UNRESOLVED
+Coding_S1-S5,MAUI2023-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,MAUI2023-S5,source_id_used,US-USCG-3490399 | US-HIAG-FSRI-PHASE2
+Coding_S1-S5,MAUI2023-S5,page_or_section,MAU23-004; MAU23-012
+Coding_S1-S5,MAUI2023-S5,time_information,8-9 Aug 2023 (MAU23-004 notes 17 rescued at sea and 40 found alive on shore; completion relative to fire arrival unresolved)
+Coding_S1-S5,MAUI2023-S5,basis (quotation or summary),MAU23-004 / MAU23-012 / Limitations: Evacuation completion prior to local fire arrival unresolved
+Coding_S1-S5,MAUI2023-S5,reason_for_judgement,Completion of human protective action prior to local fire front arrival is unresolved
+Coding_S1-S5,MAUI2023-S5,coder_note,judged from the dossier item; source page not seen [MAU23-004: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-012: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,VALENCIA2024-S1,unit_id,VALENCIA2024-S1
+Coding_S1-S5,VALENCIA2024-S1,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S1,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S1,country,Spain
+Coding_S1-S5,VALENCIA2024-S1,year,2024
+Coding_S1-S5,VALENCIA2024-S1,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S1,stage,S1
+Coding_S1-S5,VALENCIA2024-S1,stage_name,Hazard knowledge
+Coding_S1-S5,VALENCIA2024-S1,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S1,source_id_used,ES-AEMET-INFORME-DANA-20241029 | ES-CHJ-NDP-20241104
+Coding_S1-S5,VALENCIA2024-S1,page_or_section,VAL24-020; VAL24-021; VAL24-022; VAL24-023; VAL24-027
+Coding_S1-S5,VALENCIA2024-S1,time_information,"Pre-alerts 27-28 Oct; 29 Oct 06:36 orange, 07:36/09:41/16:24 red warnings; Rambla del Poyo water-level/flow monitoring from 12:07"
+Coding_S1-S5,VALENCIA2024-S1,basis (quotation or summary),VAL24-020~023 / VAL24-027: AEMET heavy rain warnings and CHJ hydrological monitoring records
+Coding_S1-S5,VALENCIA2024-S1,reason_for_judgement,Pre-flash-flood meteorological warnings and hydrological monitoring documented
+Coding_S1-S5,VALENCIA2024-S1,coder_note,judged from the dossier item; source page not seen [VAL24-020: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [VAL24-021: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [VAL24-022: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [VAL24-023: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [VAL24-027: Passage reported; document not opened in preparing this dossier]
+Coding_S1-S5,VALENCIA2024-S2,unit_id,VALENCIA2024-S2
+Coding_S1-S5,VALENCIA2024-S2,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S2,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S2,country,Spain
+Coding_S1-S5,VALENCIA2024-S2,year,2024
+Coding_S1-S5,VALENCIA2024-S2,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S2,stage,S2
+Coding_S1-S5,VALENCIA2024-S2,stage_name,Actionable risk information
+Coding_S1-S5,VALENCIA2024-S2,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S2,source_id_used,ES-CONGRESO-AT-20241113 | ES-AEMET-INFORME-DANA-20241029 | ES-MEDIA-ESALERT-20241029
+Coding_S1-S5,VALENCIA2024-S2,page_or_section,VAL24-018 (minister statement); VAL24-022; VAL24-034 (HTML); VAL24-035 (minister statement)
+Coding_S1-S5,VALENCIA2024-S2,time_information,"29 Oct 2024: AEMET red warnings (07:36, 09:41, 16:24); ES-Alert public mobile alert ~20:10-20:11 (retrospective mention 20:00)"
+Coding_S1-S5,VALENCIA2024-S2,basis (quotation or summary),VAL24-018 / VAL24-034 / VAL24-035: Red warnings and Valencian ES-Alert dispatch
+Coding_S1-S5,VALENCIA2024-S2,reason_for_judgement,Risk warnings and public mobile alert dispatch documented
+Coding_S1-S5,VALENCIA2024-S2,coder_note,judged from the dossier item; source page not seen [VAL24-022: Passage reported; document not opened in preparing this dossier]
+Coding_S1-S5,VALENCIA2024-S3,unit_id,VALENCIA2024-S3
+Coding_S1-S5,VALENCIA2024-S3,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S3,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S3,country,Spain
+Coding_S1-S5,VALENCIA2024-S3,year,2024
+Coding_S1-S5,VALENCIA2024-S3,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S3,stage,S3
+Coding_S1-S5,VALENCIA2024-S3,stage_name,Institutional activation
+Coding_S1-S5,VALENCIA2024-S3,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S3,source_id_used,ES-LAMONCLOA-20241127 | ES-SENADO-DS-56-20241113 | ES-CONGRESO-AT-20241113
+Coding_S1-S5,VALENCIA2024-S3,page_or_section,VAL24-003 (HTML); VAL24-004 (p.191); VAL24-005 (p.191); VAL24-006 (minister statement); VAL24-012 (p.191); VAL24-018 (minister statement)
+Coding_S1-S5,VALENCIA2024-S3,time_information,"29 Oct 2024: MoD readiness 09:00; Phase 1 at 14:00, Phase 2 at 14:50; Utiel-Requena UME activation 15:59; province-wide Phase 2 at 19:17"
+Coding_S1-S5,VALENCIA2024-S3,basis (quotation or summary),VAL24-003~006 / VAL24-012 / VAL24-018: Emergency plan phase escalations and UME activation
+Coding_S1-S5,VALENCIA2024-S3,reason_for_judgement,Institutional emergency escalations and UME activation timestamps documented
+Coding_S1-S5,VALENCIA2024-S3,coder_note,Dossier item verified
+Coding_S1-S5,VALENCIA2024-S4,unit_id,VALENCIA2024-S4
+Coding_S1-S5,VALENCIA2024-S4,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S4,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S4,country,Spain
+Coding_S1-S5,VALENCIA2024-S4,year,2024
+Coding_S1-S5,VALENCIA2024-S4,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S4,stage,S4
+Coding_S1-S5,VALENCIA2024-S4,stage_name,Protective action
+Coding_S1-S5,VALENCIA2024-S4,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S4,execution_state (S4 and S5 only),initiated
+Coding_S1-S5,VALENCIA2024-S4,source_id_used,ES-SENADO-DS-56-20241113 | ES-LAMONCLOA-20241127 | ES-MEDIA-ESALERT-20241029
+Coding_S1-S5,VALENCIA2024-S4,page_or_section,VAL24-008 (p.191); VAL24-009 (p.191); VAL24-013 (p.191); VAL24-014 (p.191); VAL24-015 (HTML); VAL24-034 (HTML)
+Coding_S1-S5,VALENCIA2024-S4,time_information,"29 Oct 2024: UME reconnaissance departure 15:41, main unit departure 16:36, arrival 17:35, first rescue 17:55; ES-Alert ~20:10-20:11"
+Coding_S1-S5,VALENCIA2024-S4,basis (quotation or summary),VAL24-008 / VAL24-013~015 / VAL24-034: UME dispatch/arrival/rescue and ES-Alert; local evacuation orders not included
+Coding_S1-S5,VALENCIA2024-S4,reason_for_judgement,Rescue mobilisation and mobile alert documented while local evacuation execution is not included; coded initiated
+Coding_S1-S5,VALENCIA2024-S4,coder_note,Dossier item verified
+Coding_S1-S5,VALENCIA2024-S5,unit_id,VALENCIA2024-S5
+Coding_S1-S5,VALENCIA2024-S5,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S5,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S5,country,Spain
+Coding_S1-S5,VALENCIA2024-S5,year,2024
+Coding_S1-S5,VALENCIA2024-S5,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S5,stage,S5
+Coding_S1-S5,VALENCIA2024-S5,stage_name,Actual human protective action
+Coding_S1-S5,VALENCIA2024-S5,evidence_status,UNRESOLVED
+Coding_S1-S5,VALENCIA2024-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,VALENCIA2024-S5,source_id_used,ES-MEDIA-ESALERT-20241029
+Coding_S1-S5,VALENCIA2024-S5,page_or_section,VAL24-034 (HTML)
+Coding_S1-S5,VALENCIA2024-S5,time_information,29 Oct 2024 (ES-Alert ~20:10-20:11; population movement and local evacuation items not included)
+Coding_S1-S5,VALENCIA2024-S5,basis (quotation or summary),VAL24-034 / Limitations: Population movement and local evacuation items not included in dossier
+Coding_S1-S5,VALENCIA2024-S5,reason_for_judgement,Population movement and evacuation records not included in dossier; coded UNRESOLVED / unresolved
+Coding_S1-S5,VALENCIA2024-S5,coder_note,Dossier item verified
+Coding_S1-S5,BLATTEN2025-S1,unit_id,BLATTEN2025-S1
+Coding_S1-S5,BLATTEN2025-S1,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S1,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S1,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S1,year,2025
+Coding_S1-S5,BLATTEN2025-S1,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S1,stage,S1
+Coding_S1-S5,BLATTEN2025-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BLATTEN2025-S1,evidence_status,UNRESOLVED
+Coding_S1-S5,BLATTEN2025-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S1,source_id_used,CH-VS-COMM-40190823 | CH-VS-COMM-40208599
+Coding_S1-S5,BLATTEN2025-S1,page_or_section,BLA25-001; BLA25-007
+Coding_S1-S5,BLATTEN2025-S1,time_information,19 May preventive evacuation order; collapse 2025-05-28T15:24 (pre-19 May monitoring/warning items not included)
+Coding_S1-S5,BLATTEN2025-S1,basis (quotation or summary),"BLA25-001 / Limitations: Pre-19 May monitoring, warning and activation items not included in dossier"
+Coding_S1-S5,BLATTEN2025-S1,reason_for_judgement,Pre-19 May monitoring/hazard knowledge items not included in dossier
+Coding_S1-S5,BLATTEN2025-S1,coder_note,judged from the dossier item; source page not seen [BLA25-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA25-007: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,BLATTEN2025-S2,unit_id,BLATTEN2025-S2
+Coding_S1-S5,BLATTEN2025-S2,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S2,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S2,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S2,year,2025
+Coding_S1-S5,BLATTEN2025-S2,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S2,stage,S2
+Coding_S1-S5,BLATTEN2025-S2,stage_name,Actionable risk information
+Coding_S1-S5,BLATTEN2025-S2,evidence_status,UNRESOLVED
+Coding_S1-S5,BLATTEN2025-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S2,source_id_used,CH-VS-COMM-40190823 | CH-VS-FAHRPLAN-20250903 | CH-VS-LAGEBERICHT-20250530 | CH-VS-COMM-40208599
+Coding_S1-S5,BLATTEN2025-S2,page_or_section,BLA25-001; BLA25-008
+Coding_S1-S5,BLATTEN2025-S2,time_information,19 May 2025 full preventive evacuation order (pre-19 May warning items not included)
+Coding_S1-S5,BLATTEN2025-S2,basis (quotation or summary),BLA25-001 / Limitations: Pre-19 May warning items not included in dossier
+Coding_S1-S5,BLATTEN2025-S2,reason_for_judgement,Pre-19 May warning issuance items not included in dossier
+Coding_S1-S5,BLATTEN2025-S2,coder_note,judged from the dossier item; source page not seen [BLA25-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA25-008: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,BLATTEN2025-S3,unit_id,BLATTEN2025-S3
+Coding_S1-S5,BLATTEN2025-S3,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S3,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S3,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S3,year,2025
+Coding_S1-S5,BLATTEN2025-S3,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S3,stage,S3
+Coding_S1-S5,BLATTEN2025-S3,stage_name,Institutional activation
+Coding_S1-S5,BLATTEN2025-S3,evidence_status,OBSERVED
+Coding_S1-S5,BLATTEN2025-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S3,source_id_used,CH-VS-COMM-40208599 | CH-VS-COMM-40190823
+Coding_S1-S5,BLATTEN2025-S3,page_or_section,BLA25-002; BLA25-003
+Coding_S1-S5,BLATTEN2025-S3,time_information,Early morning 28 May 2025 (Valais cantonal besondere Lage / special situation declared)
+Coding_S1-S5,BLATTEN2025-S3,basis (quotation or summary),BLA25-002 / BLA25-003: Valais cantonal besondere Lage declaration
+Coding_S1-S5,BLATTEN2025-S3,reason_for_judgement,Cantonal special situation activation documented
+Coding_S1-S5,BLATTEN2025-S3,coder_note,judged from the dossier item; source page not seen [BLA25-002: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA25-003: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,BLATTEN2025-S4,unit_id,BLATTEN2025-S4
+Coding_S1-S5,BLATTEN2025-S4,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S4,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S4,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S4,year,2025
+Coding_S1-S5,BLATTEN2025-S4,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S4,stage,S4
+Coding_S1-S5,BLATTEN2025-S4,stage_name,Protective action
+Coding_S1-S5,BLATTEN2025-S4,evidence_status,OBSERVED
+Coding_S1-S5,BLATTEN2025-S4,execution_state (S4 and S5 only),completed
+Coding_S1-S5,BLATTEN2025-S4,source_id_used,CH-VS-COMM-40190823 | CH-VS-FAHRPLAN-20250903 | CH-VS-LAGEBERICHT-20250530 | CH-VS-COMM-40208599
+Coding_S1-S5,BLATTEN2025-S4,page_or_section,BLA25-001; BLA25-008
+Coding_S1-S5,BLATTEN2025-S4,time_information,19 May 2025 (full preventive evacuation order for Blatten and Ried; ~300 residents evacuated before 28 May 15:24 collapse)
+Coding_S1-S5,BLATTEN2025-S4,basis (quotation or summary),BLA25-001 / BLA25-008: 19 May preventive evacuation order and ~300 residents evacuated before 28 May collapse
+Coding_S1-S5,BLATTEN2025-S4,reason_for_judgement,Preventive evacuation ordered and completed before the 28 May collapse; coded completed
+Coding_S1-S5,BLATTEN2025-S4,coder_note,judged from the dossier item; source page not seen [BLA25-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA25-008: Summary compiled from the listed sources; read the passages directly]
+Coding_S1-S5,BLATTEN2025-S5,unit_id,BLATTEN2025-S5
+Coding_S1-S5,BLATTEN2025-S5,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S5,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S5,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S5,year,2025
+Coding_S1-S5,BLATTEN2025-S5,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S5,stage,S5
+Coding_S1-S5,BLATTEN2025-S5,stage_name,Actual human protective action
+Coding_S1-S5,BLATTEN2025-S5,evidence_status,OBSERVED
+Coding_S1-S5,BLATTEN2025-S5,execution_state (S4 and S5 only),completed
+Coding_S1-S5,BLATTEN2025-S5,source_id_used,CH-VS-COMM-40190823 | CH-VS-FAHRPLAN-20250903 | CH-VS-LAGEBERICHT-20250530 | CH-VS-COMM-40208599
+Coding_S1-S5,BLATTEN2025-S5,page_or_section,BLA25-001; BLA25-008
+Coding_S1-S5,BLATTEN2025-S5,time_information,19 May 2025 preventive evacuation (~300 residents evacuated before 2025-05-28T15:24 collapse)
+Coding_S1-S5,BLATTEN2025-S5,basis (quotation or summary),BLA25-001 / BLA25-008: ~300 residents evacuated prior to 2025-05-28T15:24 collapse
+Coding_S1-S5,BLATTEN2025-S5,reason_for_judgement,Actual human evacuation (~300 residents) prior to collapse documented; coded completed
+Coding_S1-S5,BLATTEN2025-S5,coder_note,judged from the dossier item; source page not seen [BLA25-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA25-008: Summary compiled from the listed sources; read the passages directly]
+Coding_Break,WJAPAN2018-BREAK,unit_id,WJAPAN2018-BREAK
+Coding_Break,WJAPAN2018-BREAK,event_id,WJAPAN2018
+Coding_Break,WJAPAN2018-BREAK,event,West Japan heavy rain 2018
+Coding_Break,WJAPAN2018-BREAK,country,Japan
+Coding_Break,WJAPAN2018-BREAK,year,2018
+Coding_Break,WJAPAN2018-BREAK,hazard,rainfall flood landslide
+Coding_Break,WJAPAN2018-BREAK,primary_discontinuity,PROTECTIVE_ACTION_EXECUTION
+Coding_Break,WJAPAN2018-BREAK,secondary_discontinuity (only if applicable),CONVERSION_TO_HUMAN_ACTION
+Coding_Break,WJAPAN2018-BREAK,source_id_used,JP-CAO-WG-H30-SANKO2 | JP-CAO-WG1 | JP-KURASHIKI-KENSHO | JP-FDMA-WP-H30-TOPICS1
+Coding_Break,WJAPAN2018-BREAK,page_or_section,WJA18-004; WJA18-009; WJA18-010; WJA18-015
+Coding_Break,WJAPAN2018-BREAK,time_information,"6-7 July 2018 (evacuation info 22:00, 23:45, 01:30, 04:00; overtopping ~23:45, branch office 2F flooded 03:40)"
+Coding_Break,WJAPAN2018-BREAK,basis (quotation or summary),WJA18-004 / WJA18-010 / WJA18-015: Sequential evacuation instructions alongside ~23:45 overtopping/03:40 inundation and Mabi local evacuation limits
+Coding_Break,WJAPAN2018-BREAK,reason_for_judgement,Reflects execution and conversion constraints around nocturnal overtopping and inundation
+Coding_Break,WJAPAN2018-BREAK,coder_note,judged from the dossier item; source page not seen [WJA18-004: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [WJA18-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-010: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-015: Passage located by text extraction; page numbers not visually checked]
+Coding_Break,HAGIBIS2019-BREAK,unit_id,HAGIBIS2019-BREAK
+Coding_Break,HAGIBIS2019-BREAK,event_id,HAGIBIS2019
+Coding_Break,HAGIBIS2019-BREAK,event,Typhoon Hagibis 2019
+Coding_Break,HAGIBIS2019-BREAK,country,Japan
+Coding_Break,HAGIBIS2019-BREAK,year,2019
+Coding_Break,HAGIBIS2019-BREAK,hazard,typhoon river flood
+Coding_Break,HAGIBIS2019-BREAK,primary_discontinuity,CONVERSION_TO_HUMAN_ACTION
+Coding_Break,HAGIBIS2019-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,HAGIBIS2019-BREAK,source_id_used,JP-CAO-WG-TY19-R0203 | JP-CAO-BOUSAI-R02
+Coding_Break,HAGIBIS2019-BREAK,page_or_section,HAG19-001 (p.6 (count); p.2 (landfall)); HAG19-009; HAG19-014
+Coding_Break,HAGIBIS2019-BREAK,time_information,"12-13 Oct 2019 (landfall before 19:00 on 12 Oct; shelter count ~237,000 as at 05:00 on 13 Oct)"
+Coding_Break,HAGIBIS2019-BREAK,basis (quotation or summary),HAG19-001 / HAG19-009 / HAG19-014: Municipal advisories/instructions issued with post-landfall shelter count timing and unknown total evacuees
+Coding_Break,HAGIBIS2019-BREAK,reason_for_judgement,Reflects post-landfall shelter count timing and unknown total evacuee count in dossier
+Coding_Break,HAGIBIS2019-BREAK,coder_note,judged from the dossier item; source page not seen [HAG19-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-014: Passage located by text extraction; page numbers not visually checked]
+Coding_Break,LEKIMA2019-BREAK,unit_id,LEKIMA2019-BREAK
+Coding_Break,LEKIMA2019-BREAK,event_id,LEKIMA2019
+Coding_Break,LEKIMA2019-BREAK,event,Typhoon Lekima 2019
+Coding_Break,LEKIMA2019-BREAK,country,China
+Coding_Break,LEKIMA2019-BREAK,year,2019
+Coding_Break,LEKIMA2019-BREAK,hazard,typhoon rainfall flood
+Coding_Break,LEKIMA2019-BREAK,primary_discontinuity,NO_ASSIGNMENT
+Coding_Break,LEKIMA2019-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,LEKIMA2019-BREAK,source_id_used,CN-HZNEWS-20190810 | CN-MEM | CN-ZJ-YJT | CN-MEM-20190809-329659 | CN-MEM-CYOL-20190810-331633
+Coding_Break,LEKIMA2019-BREAK,page_or_section,LEK19-001; LEK19-008; LEK19-009
+Coding_Break,LEKIMA2019-BREAK,time_information,9-10 Aug 2019 (transfers reported by 9 Aug 21:30; Wenling landfall 10 Aug 01:45)
+Coding_Break,LEKIMA2019-BREAK,basis (quotation or summary),LEK19-001 / LEK19-009 / Limitations: Pre-landfall transfer/shelter counts reported but locality impact timing and unopened original bulletins limit localisation
+Coding_Break,LEKIMA2019-BREAK,reason_for_judgement,Insufficient direct evidence to localise a specific break; coded NO_ASSIGNMENT
+Coding_Break,LEKIMA2019-BREAK,coder_note,judged from the dossier item; source page not seen [LEK19-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [LEK19-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-009: Summary compiled from the listed sources; read the passages directly]
+Coding_Break,BLACKSUMMER2019-BREAK,unit_id,BLACKSUMMER2019-BREAK
+Coding_Break,BLACKSUMMER2019-BREAK,event_id,BLACKSUMMER2019
+Coding_Break,BLACKSUMMER2019-BREAK,event,Black Summer 2019-20
+Coding_Break,BLACKSUMMER2019-BREAK,country,Australia
+Coding_Break,BLACKSUMMER2019-BREAK,year,2019
+Coding_Break,BLACKSUMMER2019-BREAK,hazard,wildfire
+Coding_Break,BLACKSUMMER2019-BREAK,primary_discontinuity,PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+Coding_Break,BLACKSUMMER2019-BREAK,secondary_discontinuity (only if applicable),PROTECTIVE_ACTION_EXECUTION
+Coding_Break,BLACKSUMMER2019-BREAK,source_id_used,AU-RC-NNDA-CH12 | AU-RC-NNDA-CH13
+Coding_Break,BLACKSUMMER2019-BREAK,page_or_section,"BLA19-024 (ch.12, paras 12.16, 12.61-12.62); BLA19-025 (ch.13, paras 13.51-13.55); BLA19-027 (ch.13, paras 13.89-13.92, 13.111)"
+Coding_Break,BLACKSUMMER2019-BREAK,time_information,Nov 2019 - Jan 2020 (Emergency Alert 11/1-1/16; seasonal warning/app and relief-centre capacity constraints)
+Coding_Break,BLACKSUMMER2019-BREAK,basis (quotation or summary),"BLA19-025 / BLA19-027 / BLA19-024: Cross-jurisdictional warning consistency, app wind/arrival-time limits and relief-centre strain"
+Coding_Break,BLACKSUMMER2019-BREAK,reason_for_judgement,Reflects warning/information delivery constraints and field execution/capacity limits
+Coding_Break,BLACKSUMMER2019-BREAK,coder_note,Dossier item verified
+Coding_Break,ZHENGZHOU2021-BREAK,unit_id,ZHENGZHOU2021-BREAK
+Coding_Break,ZHENGZHOU2021-BREAK,event_id,ZHENGZHOU2021
+Coding_Break,ZHENGZHOU2021-BREAK,event,Zhengzhou 2021
+Coding_Break,ZHENGZHOU2021-BREAK,country,China
+Coding_Break,ZHENGZHOU2021-BREAK,year,2021
+Coding_Break,ZHENGZHOU2021-BREAK,hazard,extreme urban rainfall
+Coding_Break,ZHENGZHOU2021-BREAK,primary_discontinuity,PROTECTIVE_ACTION_EXECUTION
+Coding_Break,ZHENGZHOU2021-BREAK,secondary_discontinuity (only if applicable),PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+Coding_Break,ZHENGZHOU2021-BREAK,source_id_used,CN-STATECOUNCIL-20220121
+Coding_Break,ZHENGZHOU2021-BREAK,page_or_section,ZHE21-015; ZHE21-023; ZHE21-024; ZHE21-025
+Coding_Break,ZHENGZHOU2021-BREAK,time_information,20 July afternoon-evening (tunnel control 16:16 vs inundation ~17:30; metro suspension order 18:04 vs track flooding)
+Coding_Break,ZHENGZHOU2021-BREAK,basis (quotation or summary),ZHE21-023 / ZHE21-024 / ZHE21-025: Line 5 flooding prior to 18:04 suspension order and 16:16 tunnel control vs ~17:30 flooding
+Coding_Break,ZHENGZHOU2021-BREAK,reason_for_judgement,Reflects facility/transit closure execution timing and public information delivery constraints
+Coding_Break,ZHENGZHOU2021-BREAK,coder_note,judged from the dossier item; source page not seen [ZHE21-015: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-023: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-024: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-025: Passage located by text extraction; page numbers not visually checked]
+Coding_Break,AHR2021-BREAK,unit_id,AHR2021-BREAK
+Coding_Break,AHR2021-BREAK,event_id,AHR2021
+Coding_Break,AHR2021-BREAK,event,Ahr valley 2021
+Coding_Break,AHR2021-BREAK,country,Germany
+Coding_Break,AHR2021-BREAK,year,2021
+Coding_Break,AHR2021-BREAK,hazard,flash flood
+Coding_Break,AHR2021-BREAK,primary_discontinuity,PROTECTIVE_ACTION_SPECIFICATION
+Coding_Break,AHR2021-BREAK,secondary_discontinuity (only if applicable),PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+Coding_Break,AHR2021-BREAK,source_id_used,DE-GSTA-20251027 | DE-LT-RLP-UA18-1
+Coding_Break,AHR2021-BREAK,page_or_section,AHR21-005 (IV.4.b); AHR21-015 (IV.4.b); AHR21-016 (IV.4.b); AHR21-021 (PDF p.1096 Rn.3910-3912); AHR21-023 (IV.4.c)
+Coding_Break,AHR2021-BREAK,time_information,"14-15 July 2021 (14:34 KATWARN; 22:04 50m corridor order, 23:09 KATWARN dispatch, NINA not shown, flood wave ~20:30/23:00)"
+Coding_Break,AHR2021-BREAK,basis (quotation or summary),"AHR21-005 / AHR21-021 / AHR21-023 / AHR21-015 / AHR21-016: Narrow 50m corridor scope, 22:04 order KATWARN delay (23:09) and NINA non-display"
+Coding_Break,AHR2021-BREAK,reason_for_judgement,Based on DE-GSTA-20251027 and dossier items capturing specification scope and warning delay
+Coding_Break,AHR2021-BREAK,coder_note,Dossier item verified
+Coding_Break,BCHEAT2021-BREAK,unit_id,BCHEAT2021-BREAK
+Coding_Break,BCHEAT2021-BREAK,event_id,BCHEAT2021
+Coding_Break,BCHEAT2021-BREAK,event,BC heat dome 2021
+Coding_Break,BCHEAT2021-BREAK,country,Canada
+Coding_Break,BCHEAT2021-BREAK,year,2021
+Coding_Break,BCHEAT2021-BREAK,hazard,extreme heat
+Coding_Break,BCHEAT2021-BREAK,primary_discontinuity,NO_ASSIGNMENT
+Coding_Break,BCHEAT2021-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,BCHEAT2021-BREAK,source_id_used,BCCS-DRP-20220607
+Coding_Break,BCHEAT2021-BREAK,page_or_section,BCH21-006; BCH21-007; BCH21-011
+Coding_Break,BCHEAT2021-BREAK,time_information,25 June - 1 July 2021 (mortality peak 28-29 June; warning and cooling-centre opening dates not confirmed in report)
+Coding_Break,BCHEAT2021-BREAK,basis (quotation or summary),BCH21-006 / BCH21-007 / Limitations: Heat warning issuance dates and cooling-centre opening dates not confirmed in report
+Coding_Break,BCHEAT2021-BREAK,reason_for_judgement,Unconfirmed/unstated items are not automatically converted into a break; coded NO_ASSIGNMENT
+Coding_Break,BCHEAT2021-BREAK,coder_note,judged from the dossier item; source page not seen [BCH21-006: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [BCH21-007: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [BCH21-011: Passage located by text extraction; page numbers not visually checked]
+Coding_Break,OSONG2023-BREAK,unit_id,OSONG2023-BREAK
+Coding_Break,OSONG2023-BREAK,event_id,OSONG2023
+Coding_Break,OSONG2023-BREAK,event,Osong underpass 2023
+Coding_Break,OSONG2023-BREAK,country,South Korea
+Coding_Break,OSONG2023-BREAK,year,2023
+Coding_Break,OSONG2023-BREAK,hazard,rainfall underpass inundation
+Coding_Break,OSONG2023-BREAK,primary_discontinuity,PROTECTIVE_ACTION_EXECUTION
+Coding_Break,OSONG2023-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,OSONG2023-BREAK,source_id_used,KR-OPM-PR-20230728
+Coding_Break,OSONG2023-BREAK,page_or_section,"OSO23-005 (printed pp.1-2; also p.5 annex); OSO23-010 (printed p.2, section ""facts before and after the accident""; also p.5 annex); OSO23-011 (printed p.2, section ""facts before and after the accident""; p.5 annex for 08:40); OSO23-013 (printed p.3, findings by agency, item (2)); OSO23-014 (printed p.3, findings by agency, item (3)); OSO23-015 (printed p.3, findings by agency, item (4))"
+Coding_Break,OSONG2023-BREAK,time_information,"15 July 2023 (06:40 control level reached; overtopping ~07:50, breach ~08:09, inflow ~08:27, inundation ~08:35-08:40)"
+Coding_Break,OSONG2023-BREAK,basis (quotation or summary),OSO23-005 / OSO23-013~015: Investigation findings of no underpass traffic control/monitoring after control level and no police dispatch after 112 calls
+Coding_Break,OSONG2023-BREAK,reason_for_judgement,Non-execution of pre-inundation control is directly supported by investigation findings; coded PROTECTIVE_ACTION_EXECUTION
+Coding_Break,OSONG2023-BREAK,coder_note,Dossier item verified
+Coding_Break,MAUI2023-BREAK,unit_id,MAUI2023-BREAK
+Coding_Break,MAUI2023-BREAK,event_id,MAUI2023
+Coding_Break,MAUI2023-BREAK,event,Maui / Lahaina 2023
+Coding_Break,MAUI2023-BREAK,country,United States
+Coding_Break,MAUI2023-BREAK,year,2023
+Coding_Break,MAUI2023-BREAK,hazard,wind-driven wildfire
+Coding_Break,MAUI2023-BREAK,primary_discontinuity,NO_ASSIGNMENT
+Coding_Break,MAUI2023-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,MAUI2023-BREAK,source_id_used,US-MAUI-MEMA-AAR | US-HI-GOV-PROC-20230808 | US-HI-GOV-NR-20230808 | US-DOD-DVIDS-893511 | US-USCG-3490399 | US-HIAG-FSRI-PHASE2
+Coding_Break,MAUI2023-BREAK,page_or_section,MAU23-001; MAU23-011; MAU23-012
+Coding_Break,MAUI2023-BREAK,time_information,"6-9 Aug 2023 (8 Aug 06:35 ignition, 14:55 re-ignition; key reports not read)"
+Coding_Break,MAUI2023-BREAK,basis (quotation or summary),"MAU23-012 / Limitations: Forecast, warning and evacuation order items not included in dossier; source reports not read"
+Coding_Break,MAUI2023-BREAK,reason_for_judgement,Insufficient evidence in dossier to localise a break; coded NO_ASSIGNMENT
+Coding_Break,MAUI2023-BREAK,coder_note,judged from the dossier item; source page not seen [MAU23-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-011: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [MAU23-012: Summary compiled from the listed sources; read the passages directly]
+Coding_Break,VALENCIA2024-BREAK,unit_id,VALENCIA2024-BREAK
+Coding_Break,VALENCIA2024-BREAK,event_id,VALENCIA2024
+Coding_Break,VALENCIA2024-BREAK,event,Valencia 2024
+Coding_Break,VALENCIA2024-BREAK,country,Spain
+Coding_Break,VALENCIA2024-BREAK,year,2024
+Coding_Break,VALENCIA2024-BREAK,hazard,extreme rainfall flash flood
+Coding_Break,VALENCIA2024-BREAK,primary_discontinuity,PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+Coding_Break,VALENCIA2024-BREAK,secondary_discontinuity (only if applicable),PROTECTIVE_ACTION_EXECUTION
+Coding_Break,VALENCIA2024-BREAK,source_id_used,ES-AEMET-INFORME-DANA-20241029 | ES-MEDIA-ESALERT-20241029 | ES-CONGRESO-AT-20241113
+Coding_Break,VALENCIA2024-BREAK,page_or_section,VAL24-022; VAL24-034 (HTML); VAL24-035 (minister statement)
+Coding_Break,VALENCIA2024-BREAK,time_information,29 Oct 2024 (red warnings; ES-Alert ~20:10-20:11; local evacuation sequence not included)
+Coding_Break,VALENCIA2024-BREAK,basis (quotation or summary),VAL24-034 / Limitations: ES-Alert ~20:10-20:11 during evening flooding; local inundation and evacuation items not included
+Coding_Break,VALENCIA2024-BREAK,reason_for_judgement,Reflects warning timing and absence of local evacuation records in dossier
+Coding_Break,VALENCIA2024-BREAK,coder_note,judged from the dossier item; source page not seen [VAL24-022: Passage reported; document not opened in preparing this dossier]
+Coding_Break,BLATTEN2025-BREAK,unit_id,BLATTEN2025-BREAK
+Coding_Break,BLATTEN2025-BREAK,event_id,BLATTEN2025
+Coding_Break,BLATTEN2025-BREAK,event,Blatten 2025
+Coding_Break,BLATTEN2025-BREAK,country,Switzerland
+Coding_Break,BLATTEN2025-BREAK,year,2025
+Coding_Break,BLATTEN2025-BREAK,hazard,rock-glacier collapse
+Coding_Break,BLATTEN2025-BREAK,primary_discontinuity,CONNECTED_CHAIN
+Coding_Break,BLATTEN2025-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,BLATTEN2025-BREAK,source_id_used,CH-VS-COMM-40190823 | CH-VS-COMM-40208599 | CH-VS-FAHRPLAN-20250903 | CH-VS-LAGEBERICHT-20250530
+Coding_Break,BLATTEN2025-BREAK,page_or_section,BLA25-001; BLA25-003; BLA25-007; BLA25-008
+Coding_Break,BLATTEN2025-BREAK,time_information,19 May preventive evacuation (~300 evacuated); early morning 28 May special situation and 15:24 collapse
+Coding_Break,BLATTEN2025-BREAK,basis (quotation or summary),BLA25-001 / BLA25-003 / BLA25-008: 19 May full preventive evacuation order and ~300 residents evacuated prior to 28 May collapse
+Coding_Break,BLATTEN2025-BREAK,reason_for_judgement,Reflects documented preventive evacuation prior to the 28 May collapse; coded CONNECTED_CHAIN
+Coding_Break,BLATTEN2025-BREAK,coder_note,judged from the dossier item; source page not seen [BLA25-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA25-003: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BLA25-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BLA25-008: Summary compiled from the listed sources; read the passages directly]
+Coding_PreImpact,WJAPAN2018-PRE,unit_id,WJAPAN2018-PRE
+Coding_PreImpact,WJAPAN2018-PRE,event_id,WJAPAN2018
+Coding_PreImpact,WJAPAN2018-PRE,event,West Japan heavy rain 2018
+Coding_PreImpact,WJAPAN2018-PRE,focal locality or sub-unit (state it),"Mabi district, Kurashiki (distinct from overall shelter count)"
+Coding_PreImpact,WJAPAN2018-PRE,actual_human_protective_action,OBSERVED
+Coding_PreImpact,WJAPAN2018-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,WJAPAN2018-PRE,local_impact_reference (what and when),Oda River levee overtopping/breach ~6 July 23:45; Mabi branch office 2F flooded 7 July 03:40
+Coding_PreImpact,WJAPAN2018-PRE,protective_action_timing (as stated in the source),"Evacuation info 6 July 22:00, 23:45 and 7 July 01:30, 04:00; overall shelter peak ~42,000 (7-8 July)"
+Coding_PreImpact,WJAPAN2018-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,WJAPAN2018-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,WJAPAN2018-PRE,source_id_used,JP-CAO-WG-H30-SANKO1 | JP-CAO-WG-H30-SANKO2 | JP-CAO-WG1 | JP-KURASHIKI-KENSHO | JP-FDMA-WP-H30-TOPICS1
+Coding_PreImpact,WJAPAN2018-PRE,page_or_section,WJA18-001 (p.3 (copy read); a second reading cites p.4); WJA18-004; WJA18-010; WJA18-015
+Coding_PreImpact,WJAPAN2018-PRE,basis (quotation or summary),WJA18-004 / WJA18-010 / WJA18-001: Shelter count is event-wide; casualty-independent pre-inundation exposure reduction in Mabi is not established
+Coding_PreImpact,WJAPAN2018-PRE,reason_for_judgement,"Under the strict gate, overall shelter count does not establish pre-inundation exposure reduction in Mabi; coded UNRESOLVED"
+Coding_PreImpact,WJAPAN2018-PRE,coder_note,judged from the dossier item; source page not seen [WJA18-004: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [WJA18-010: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-015: Passage located by text extraction; page numbers not visually checked]
+Coding_PreImpact,HAGIBIS2019-PRE,unit_id,HAGIBIS2019-PRE
+Coding_PreImpact,HAGIBIS2019-PRE,event_id,HAGIBIS2019
+Coding_PreImpact,HAGIBIS2019-PRE,event,Typhoon Hagibis 2019
+Coding_PreImpact,HAGIBIS2019-PRE,focal locality or sub-unit (state it),Affected river basins / broad area (event level)
+Coding_PreImpact,HAGIBIS2019-PRE,actual_human_protective_action,OBSERVED
+Coding_PreImpact,HAGIBIS2019-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,HAGIBIS2019-PRE,local_impact_reference (what and when),Landfall on Izu Peninsula before 19:00 on 12 Oct and subsequent river flooding
+Coding_PreImpact,HAGIBIS2019-PRE,protective_action_timing (as stated in the source),"~237,000 in designated shelters as at 05:00 on 13 Oct (total evacuees unknown)"
+Coding_PreImpact,HAGIBIS2019-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,HAGIBIS2019-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,HAGIBIS2019-PRE,source_id_used,JP-CAO-WG-TY19-R0203 | JP-CAO-BOUSAI-R02 | JP-FDMA-WP-R01-TOPICS1
+Coding_PreImpact,HAGIBIS2019-PRE,page_or_section,HAG19-001 (p.6 (count); p.2 (landfall)); HAG19-008; HAG19-009; HAG19-014
+Coding_PreImpact,HAGIBIS2019-PRE,basis (quotation or summary),HAG19-001 / HAG19-008 / Limitations: Shelter count is post-landfall (13 Oct 05:00) and total evacuee count is unknown
+Coding_PreImpact,HAGIBIS2019-PRE,reason_for_judgement,Timing and scale of casualty-independent exposure reduction prior to local flooding are unresolved; coded UNRESOLVED
+Coding_PreImpact,HAGIBIS2019-PRE,coder_note,judged from the dossier item; source page not seen [HAG19-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-014: Passage located by text extraction; page numbers not visually checked]
+Coding_PreImpact,LEKIMA2019-PRE,unit_id,LEKIMA2019-PRE
+Coding_PreImpact,LEKIMA2019-PRE,event_id,LEKIMA2019
+Coding_PreImpact,LEKIMA2019-PRE,event,Typhoon Lekima 2019
+Coding_PreImpact,LEKIMA2019-PRE,focal locality or sub-unit (state it),Zhejiang coastal and river-affected areas
+Coding_PreImpact,LEKIMA2019-PRE,actual_human_protective_action,OBSERVED
+Coding_PreImpact,LEKIMA2019-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,LEKIMA2019-PRE,local_impact_reference (what and when),Wenling landfall 10 Aug 01:45 (individual locality impact times not stated)
+Coding_PreImpact,LEKIMA2019-PRE,protective_action_timing (as stated in the source),"705,835 transferred and 113,404 sheltered as of 9 Aug 21:30 (pre-landfall)"
+Coding_PreImpact,LEKIMA2019-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,LEKIMA2019-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,LEKIMA2019-PRE,source_id_used,CN-HZNEWS-20190810 | CN-MEM | CN-ZJ-YJT | CN-MEM-20190809-329659 | CN-MEM-CYOL-20190810-331633
+Coding_PreImpact,LEKIMA2019-PRE,page_or_section,LEK19-001; LEK19-008; LEK19-009
+Coding_PreImpact,LEKIMA2019-PRE,basis (quotation or summary),LEK19-001 / LEK19-008 / Limitations: Pre-landfall transfer counts reported but individual locality impact timing and casualty-independent exposure reduction are not established
+Coding_PreImpact,LEKIMA2019-PRE,reason_for_judgement,Precedence relative to local impacts and casualty-independent exposure reduction are unresolved; coded UNRESOLVED
+Coding_PreImpact,LEKIMA2019-PRE,coder_note,judged from the dossier item; source page not seen [LEK19-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [LEK19-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-009: Summary compiled from the listed sources; read the passages directly]
+Coding_PreImpact,BLACKSUMMER2019-PRE,unit_id,BLACKSUMMER2019-PRE
+Coding_PreImpact,BLACKSUMMER2019-PRE,event_id,BLACKSUMMER2019
+Coding_PreImpact,BLACKSUMMER2019-PRE,event,Black Summer 2019-20
+Coding_PreImpact,BLACKSUMMER2019-PRE,focal locality or sub-unit (state it),"Multi-region bushfire sites (Mallacoota, Lake Conjola, Corryong, etc. vary)"
+Coding_PreImpact,BLACKSUMMER2019-PRE,actual_human_protective_action,OBSERVED
+Coding_PreImpact,BLACKSUMMER2019-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,BLACKSUMMER2019-PRE,local_impact_reference (what and when),"Multiple fires Nov 2019 - Jan 2020 (e.g., fire arrival at Lake Conjola 31 Dec)"
+Coding_PreImpact,BLACKSUMMER2019-PRE,protective_action_timing (as stated in the source),Beach/relief-centre movement 31 Dec - 2 Jan and sea/air evacuations from 3 Jan
+Coding_PreImpact,BLACKSUMMER2019-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,BLACKSUMMER2019-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,BLACKSUMMER2019-PRE,source_id_used,AU-RC-NNDA-CH7 | AU-VIC-BRV-RECOVERY-PLAN | AU-RC-NNDA-CH12
+Coding_PreImpact,BLACKSUMMER2019-PRE,page_or_section,"BLA19-014 (ch.7, Box 7.1, printed p.191); BLA19-016; BLA19-020 (ch.12, Box 12.1 (Mallacoota)); BLA19-022 (ch.12, Box 12.1 (Lake Conjola)); BLA19-023 (ch.12, Box 12.2 (Corryong))"
+Coding_PreImpact,BLACKSUMMER2019-PRE,basis (quotation or summary),BLA19-014 / BLA19-016 / BLA19-022 / Limitations: Evacuation/movement recorded but casualty-independent exposure reduction prior to fire arrival is not uniformly established
+Coding_PreImpact,BLACKSUMMER2019-PRE,reason_for_judgement,Locality differences noted in SUB-01 and SUB-02; event-level judgement is UNRESOLVED
+Coding_PreImpact,BLACKSUMMER2019-PRE,coder_note,judged from the dossier item; source page not seen [BLA19-016: Passage reported; document not opened in preparing this dossier]
+Coding_PreImpact,ZHENGZHOU2021-PRE,unit_id,ZHENGZHOU2021-PRE
+Coding_PreImpact,ZHENGZHOU2021-PRE,event_id,ZHENGZHOU2021
+Coding_PreImpact,ZHENGZHOU2021-PRE,event,Zhengzhou 2021
+Coding_PreImpact,ZHENGZHOU2021-PRE,focal locality or sub-unit (state it),"Zhengzhou municipality (urban core, downstream of Guojiazui, and mountainous districts vary)"
+Coding_PreImpact,ZHENGZHOU2021-PRE,actual_human_protective_action,OBSERVED
+Coding_PreImpact,ZHENGZHOU2021-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,ZHENGZHOU2021-PRE,local_impact_reference (what and when),"Urban core afternoon-evening 20 July (metro ~17:00, north tunnel ~17:30); mountainous deaths concentrated 13:00-15:00; Guojiazui overtopping 21 July 00:40"
+Coding_PreImpact,ZHENGZHOU2021-PRE,protective_action_timing (as stated in the source),"~98,000 transferred near Guojiazui reservoir (completion time before 00:40 overtopping not stated)"
+Coding_PreImpact,ZHENGZHOU2021-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,ZHENGZHOU2021-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,ZHENGZHOU2021-PRE,source_id_used,CN-STATECOUNCIL-20220121 | CN-MEM-20210721-392454 | CN-ERQI-20210722 | CN-MEM-QA-20220121
+Coding_PreImpact,ZHENGZHOU2021-PRE,page_or_section,ZHE21-006; ZHE21-007; ZHE21-008; ZHE21-009
+Coding_PreImpact,ZHENGZHOU2021-PRE,basis (quotation or summary),"ZHE21-007~009 / Limitations: Completion time of ~98,000 Guojiazui transfers before 00:40 overtopping is not stated; urban/mountain differences exist"
+Coding_PreImpact,ZHENGZHOU2021-PRE,reason_for_judgement,Mountainous sub-unit noted in SUB-03; event-level judgement is UNRESOLVED
+Coding_PreImpact,ZHENGZHOU2021-PRE,coder_note,judged from the dossier item; source page not seen [ZHE21-006: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-009: Summary compiled from the listed sources; read the passages directly]
+Coding_PreImpact,AHR2021-PRE,unit_id,AHR2021-PRE
+Coding_PreImpact,AHR2021-PRE,event_id,AHR2021
+Coding_PreImpact,AHR2021-PRE,event,Ahr valley 2021
+Coding_PreImpact,AHR2021-PRE,focal locality or sub-unit (state it),"Ahr valley localities (Bad Neuenahr-Ahrweiler, Sinzig, Bad Bodendorf, Lebenshilfe vary)"
+Coding_PreImpact,AHR2021-PRE,actual_human_protective_action,OBSERVED
+Coding_PreImpact,AHR2021-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,AHR2021-PRE,local_impact_reference (what and when),Flood wave arrival: BNA ~14 July 23:00; Sinzig from ~15 July 02:00; Lebenshilfe inundation time not stated
+Coding_PreImpact,AHR2021-PRE,protective_action_timing (as stated in the source),Sinzig ~500 evacuated 00:00-02:11; Bad Bodendorf evacuated from ~00:07/00:18/00:30; partial Lebenshilfe upper-floor movement
+Coding_PreImpact,AHR2021-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,AHR2021-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,AHR2021-PRE,source_id_used,DE-LT-RLP-UA18-1 | DE-GSTA-20251027
+Coding_PreImpact,AHR2021-PRE,page_or_section,"AHR21-026 (PDF p.1208); AHR21-038 (IV.4.b); AHR21-042 (PDF pp.431-432, Rn.1211 (expert Roggenkamp); p.1585, Rn.6095 (committee assessment)); AHR21-050 (IV.4.b); AHR21-070 (V); AHR21-075 (V)"
+Coding_PreImpact,AHR2021-PRE,basis (quotation or summary),AHR21-038 / AHR21-042 / AHR21-044 / AHR21-070 / AHR21-076: Evacuations recorded but pre-inundation casualty-independent exposure reduction scale/timing is unresolved
+Coding_PreImpact,AHR2021-PRE,reason_for_judgement,Sinzig and Lebenshilfe sub-units noted in SUB-04 and SUB-05; event-level judgement is UNRESOLVED
+Coding_PreImpact,AHR2021-PRE,coder_note,Dossier item verified
+Coding_PreImpact,BCHEAT2021-PRE,unit_id,BCHEAT2021-PRE
+Coding_PreImpact,BCHEAT2021-PRE,event_id,BCHEAT2021
+Coding_PreImpact,BCHEAT2021-PRE,event,BC heat dome 2021
+Coding_PreImpact,BCHEAT2021-PRE,focal locality or sub-unit (state it),British Columbia (event-level heat dome)
+Coding_PreImpact,BCHEAT2021-PRE,actual_human_protective_action,UNRESOLVED
+Coding_PreImpact,BCHEAT2021-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,BCHEAT2021-PRE,local_impact_reference (what and when),25 June - 1 July 2021 heat dome (mortality peak 28-29 June; 911 call peak 28 June)
+Coding_PreImpact,BCHEAT2021-PRE,protective_action_timing (as stated in the source),Pre-impact protective movement of exposed population not stated (308 welfare checks confirmed)
+Coding_PreImpact,BCHEAT2021-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,BCHEAT2021-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,BCHEAT2021-PRE,source_id_used,CA-BC-FOI-HTH-2021-13060 | BCCS-DRP-20220607
+Coding_PreImpact,BCHEAT2021-PRE,page_or_section,BCH21-003; BCH21-004; BCH21-010
+Coding_PreImpact,BCHEAT2021-PRE,basis (quotation or summary),BCH21-003 / BCH21-004 / BCH21-010: Casualty-independent exposure reduction and pre-impact protective movement not established
+Coding_PreImpact,BCHEAT2021-PRE,reason_for_judgement,Insufficient evidence in dossier; coded UNRESOLVED
+Coding_PreImpact,BCHEAT2021-PRE,coder_note,judged from the dossier item; source page not seen [BCH21-003: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BCH21-004: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BCH21-010: Passage located by text extraction; page numbers not visually checked]
+Coding_PreImpact,OSONG2023-PRE,unit_id,OSONG2023-PRE
+Coding_PreImpact,OSONG2023-PRE,event_id,OSONG2023
+Coding_PreImpact,OSONG2023-PRE,event,Osong underpass 2023
+Coding_PreImpact,OSONG2023-PRE,focal locality or sub-unit (state it),Gungpyeong 2 underpass (focal site)
+Coding_PreImpact,OSONG2023-PRE,actual_human_protective_action,UNRESOLVED
+Coding_PreImpact,OSONG2023-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,OSONG2023-PRE,local_impact_reference (what and when),"15 July 2023 Miho River temporary embankment overtopping ~07:50, breach ~08:09, inflow ~08:27, inundation ~08:35-08:40"
+Coding_PreImpact,OSONG2023-PRE,protective_action_timing (as stated in the source),Pre-inundation evacuation/movement not stated in OSO23-017; OSO23-022 records 9 rescued after accident
+Coding_PreImpact,OSONG2023-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,OSONG2023-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,OSONG2023-PRE,source_id_used,KR-OPM-PR-20230728 | KR-KTV-20230716-681213
+Coding_PreImpact,OSONG2023-PRE,page_or_section,"OSO23-008 (printed p.2, section ""facts before and after the accident""; also p.5 annex); OSO23-009 (printed p.2, section ""facts before and after the accident""; also p.5 annex); OSO23-010 (printed p.2, section ""facts before and after the accident""; also p.5 annex); OSO23-011 (printed p.2, section ""facts before and after the accident""; p.5 annex for 08:40); OSO23-017 (search scope: printed pp.1-5 (whole document)); OSO23-022"
+Coding_PreImpact,OSONG2023-PRE,basis (quotation or summary),OSO23-011 / OSO23-017 / OSO23-022: No pre-inundation casualty-independent exposure reduction or pre-inundation evacuation documented
+Coding_PreImpact,OSONG2023-PRE,reason_for_judgement,Strict gate criteria not met; coded UNRESOLVED
+Coding_PreImpact,OSONG2023-PRE,coder_note,judged from the dossier item; source page not seen [OSO23-022: Passage located and read]
+Coding_PreImpact,MAUI2023-PRE,unit_id,MAUI2023-PRE
+Coding_PreImpact,MAUI2023-PRE,event_id,MAUI2023
+Coding_PreImpact,MAUI2023-PRE,event,Maui / Lahaina 2023
+Coding_PreImpact,MAUI2023-PRE,focal locality or sub-unit (state it),Lahaina (focal site)
+Coding_PreImpact,MAUI2023-PRE,actual_human_protective_action,UNRESOLVED
+Coding_PreImpact,MAUI2023-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,MAUI2023-PRE,local_impact_reference (what and when),8 Aug 2023 14:55 re-ignition and rapid spread (local fire front arrival time unresolved)
+Coding_PreImpact,MAUI2023-PRE,protective_action_timing (as stated in the source),Evacuation completion timing relative to street-level fire arrival unresolved in dossier items
+Coding_PreImpact,MAUI2023-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,MAUI2023-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,MAUI2023-PRE,source_id_used,US-USCG-3490399 | US-HI-GOV-PROC-20230808 | US-HI-GOV-NR-20230808 | US-DOD-DVIDS-893511 | US-MAUI-MEMA-AAR | US-HIAG-FSRI-PHASE2
+Coding_PreImpact,MAUI2023-PRE,page_or_section,MAU23-004; MAU23-011; MAU23-012
+Coding_PreImpact,MAUI2023-PRE,basis (quotation or summary),MAU23-011 / MAU23-012 / Limitations: Evacuation completion relative to fire arrival unresolved; source reports not read
+Coding_PreImpact,MAUI2023-PRE,reason_for_judgement,Evacuation completion timing and casualty-independent exposure reduction unresolved; coded UNRESOLVED
+Coding_PreImpact,MAUI2023-PRE,coder_note,judged from the dossier item; source page not seen [MAU23-004: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-011: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [MAU23-012: Summary compiled from the listed sources; read the passages directly]
+Coding_PreImpact,VALENCIA2024-PRE,unit_id,VALENCIA2024-PRE
+Coding_PreImpact,VALENCIA2024-PRE,event_id,VALENCIA2024
+Coding_PreImpact,VALENCIA2024-PRE,event,Valencia 2024
+Coding_PreImpact,VALENCIA2024-PRE,focal locality or sub-unit (state it),"Valencia province and affected municipalities (Utiel-Requena, Poyo / L'Horta Sud)"
+Coding_PreImpact,VALENCIA2024-PRE,actual_human_protective_action,UNRESOLVED
+Coding_PreImpact,VALENCIA2024-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,VALENCIA2024-PRE,local_impact_reference (what and when),29 Oct 2024 flash flood (individual municipality inundation sequence not included)
+Coding_PreImpact,VALENCIA2024-PRE,protective_action_timing (as stated in the source),Population movement and local evacuation items not included
+Coding_PreImpact,VALENCIA2024-PRE,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,VALENCIA2024-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,VALENCIA2024-PRE,source_id_used,ES-MEDIA-ESALERT-20241029
+Coding_PreImpact,VALENCIA2024-PRE,page_or_section,VAL24-034 (HTML)
+Coding_PreImpact,VALENCIA2024-PRE,basis (quotation or summary),VAL24-034 / Limitations: Population movement/local evacuation items and local inundation sequence not included in dossier
+Coding_PreImpact,VALENCIA2024-PRE,reason_for_judgement,Relevant items not included in dossier; coded UNRESOLVED
+Coding_PreImpact,VALENCIA2024-PRE,coder_note,Dossier item verified
+Coding_PreImpact,BLATTEN2025-PRE,unit_id,BLATTEN2025-PRE
+Coding_PreImpact,BLATTEN2025-PRE,event_id,BLATTEN2025
+Coding_PreImpact,BLATTEN2025-PRE,event,Blatten 2025
+Coding_PreImpact,BLATTEN2025-PRE,focal locality or sub-unit (state it),Blatten (and Ried)
+Coding_PreImpact,BLATTEN2025-PRE,actual_human_protective_action,OBSERVED
+Coding_PreImpact,BLATTEN2025-PRE,casualty_independent_exposure_evidence,OBSERVED
+Coding_PreImpact,BLATTEN2025-PRE,local_impact_reference (what and when),2025-05-28T15:24 rock-glacier collapse (SED)
+Coding_PreImpact,BLATTEN2025-PRE,protective_action_timing (as stated in the source),Full preventive evacuation order on 19 May 2025; ~300 residents evacuated before collapse
+Coding_PreImpact,BLATTEN2025-PRE,timing_relative_to_local_impact,PRE_IMPACT
+Coding_PreImpact,BLATTEN2025-PRE,strict_pre_impact_exposure_judgement,YES
+Coding_PreImpact,BLATTEN2025-PRE,source_id_used,CH-VS-COMM-40190823 | CH-VS-COMM-40208599 | CH-VS-FAHRPLAN-20250903 | CH-VS-LAGEBERICHT-20250530
+Coding_PreImpact,BLATTEN2025-PRE,page_or_section,BLA25-001; BLA25-007; BLA25-008
+Coding_PreImpact,BLATTEN2025-PRE,basis (quotation or summary),BLA25-001 / BLA25-007 / BLA25-008: 19 May preventive evacuation resulted in ~300 residents evacuating prior to 28 May 15:24 collapse
+Coding_PreImpact,BLATTEN2025-PRE,reason_for_judgement,"Documented human evacuation, casualty-independent exposure reduction, and pre-collapse timing all established; coded YES"
+Coding_PreImpact,BLATTEN2025-PRE,coder_note,judged from the dossier item; source page not seen [BLA25-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA25-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BLA25-008: Summary compiled from the listed sources; read the passages directly]
+Coding_PreImpact,SUB-01,unit_id,SUB-01
+Coding_PreImpact,SUB-01,event_id,BLACKSUMMER2019
+Coding_PreImpact,SUB-01,event,Black Summer 2019-20
+Coding_PreImpact,SUB-01,focal locality or sub-unit (state it),"Mallacoota, Victoria (sub-unit)"
+Coding_PreImpact,SUB-01,actual_human_protective_action,OBSERVED
+Coding_PreImpact,SUB-01,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,SUB-01,local_impact_reference (what and when),Mallacoota bushfire threat/isolation (fire arrival time not stated in BLA19-014; sea evacuation 3 Jan 2020)
+Coding_PreImpact,SUB-01,protective_action_timing (as stated in the source),"~4,000 on beach and >1,100 evacuated by HMAS Choules and MV Sycamore"
+Coding_PreImpact,SUB-01,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,SUB-01,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,SUB-01,source_id_used,AU-RC-NNDA-CH7 | AU-VIC-BRV-RECOVERY-PLAN | AU-RAN-OBA-2019-20 | AU-RC-NNDA-CH12
+Coding_PreImpact,SUB-01,page_or_section,"BLA19-014 (ch.7, Box 7.1, printed p.191); BLA19-016; BLA19-017; BLA19-020 (ch.12, Box 12.1 (Mallacoota))"
+Coding_PreImpact,SUB-01,basis (quotation or summary),BLA19-014 / BLA19-020: Beach movement and sea evacuations documented but fire arrival timestamp not stated
+Coding_PreImpact,SUB-01,reason_for_judgement,Mallacoota sub-unit record
+Coding_PreImpact,SUB-01,coder_note,judged from the dossier item; source page not seen [BLA19-016: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA19-017: Passage reported; document not opened in preparing this dossier]
+Coding_PreImpact,SUB-02,unit_id,SUB-02
+Coding_PreImpact,SUB-02,event_id,BLACKSUMMER2019
+Coding_PreImpact,SUB-02,event,Black Summer 2019-20
+Coding_PreImpact,SUB-02,focal locality or sub-unit (state it),"Lake Conjola, NSW (sub-unit)"
+Coding_PreImpact,SUB-02,actual_human_protective_action,OBSERVED
+Coding_PreImpact,SUB-02,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,SUB-02,local_impact_reference (what and when),Bushfire arrival on 31 Dec 2019
+Coding_PreImpact,SUB-02,protective_action_timing (as stated in the source),"~5,000 visitors present; beach movement and small-boat movement on 31 Dec"
+Coding_PreImpact,SUB-02,timing_relative_to_local_impact,IMPACT_OVERLAPPING
+Coding_PreImpact,SUB-02,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,SUB-02,source_id_used,AU-RC-NNDA-CH12
+Coding_PreImpact,SUB-02,page_or_section,"BLA19-022 (ch.12, Box 12.1 (Lake Conjola))"
+Coding_PreImpact,SUB-02,basis (quotation or summary),BLA19-022: 31 Dec movement overlapped fire arrival and pre-impact exposure reduction count is not established
+Coding_PreImpact,SUB-02,reason_for_judgement,Lake Conjola sub-unit record
+Coding_PreImpact,SUB-02,coder_note,Dossier item verified
+Coding_PreImpact,SUB-03,unit_id,SUB-03
+Coding_PreImpact,SUB-03,event_id,ZHENGZHOU2021
+Coding_PreImpact,SUB-03,event,Zhengzhou 2021
+Coding_PreImpact,SUB-03,focal locality or sub-unit (state it),Mountainous districts (sub-unit)
+Coding_PreImpact,SUB-03,actual_human_protective_action,UNRESOLVED
+Coding_PreImpact,SUB-03,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,SUB-03,local_impact_reference (what and when),20 July extreme rainfall/flooding (mountainous deaths concentrated 13:00-15:00)
+Coding_PreImpact,SUB-03,protective_action_timing (as stated in the source),Pre-impact evacuation/exposure reduction in mountainous districts not established apart from Guojiazui transfers
+Coding_PreImpact,SUB-03,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,SUB-03,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,SUB-03,source_id_used,CN-STATECOUNCIL-20220121
+Coding_PreImpact,SUB-03,page_or_section,ZHE21-004; ZHE21-005; ZHE21-006; ZHE21-026
+Coding_PreImpact,SUB-03,basis (quotation or summary),ZHE21-006 / ZHE21-026 / Limitations: No pre-impact evacuation evidence established for 13:00-15:00 mountainous impact window
+Coding_PreImpact,SUB-03,reason_for_judgement,Mountainous districts sub-unit record
+Coding_PreImpact,SUB-03,coder_note,judged from the dossier item; source page not seen [ZHE21-004: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-005: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-006: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-026: Passage located by text extraction; page numbers not visually checked]
+Coding_PreImpact,SUB-04,unit_id,SUB-04
+Coding_PreImpact,SUB-04,event_id,AHR2021
+Coding_PreImpact,SUB-04,event,Ahr valley 2021
+Coding_PreImpact,SUB-04,focal locality or sub-unit (state it),Sinzig (sub-unit)
+Coding_PreImpact,SUB-04,actual_human_protective_action,OBSERVED
+Coding_PreImpact,SUB-04,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,SUB-04,local_impact_reference (what and when),Sinzig inundation beginning ~15 July 02:00
+Coding_PreImpact,SUB-04,protective_action_timing (as stated in the source),"22:39 plan (~2,000); ~500 evacuated 00:00-02:11, additional street evacuations from ~02:25/02:30"
+Coding_PreImpact,SUB-04,timing_relative_to_local_impact,IMPACT_OVERLAPPING
+Coding_PreImpact,SUB-04,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,SUB-04,source_id_used,DE-GSTA-20251027 | DE-LT-RLP-UA18-1
+Coding_PreImpact,SUB-04,page_or_section,"AHR21-034 (IV.4.b); AHR21-038 (IV.4.b); AHR21-041 (IV.4.b); AHR21-042 (PDF pp.431-432, Rn.1211 (expert Roggenkamp); p.1585, Rn.6095 (committee assessment)); AHR21-044"
+Coding_PreImpact,SUB-04,basis (quotation or summary),AHR21-038 / AHR21-042 / AHR21-044: ~500 evacuations 00:00-02:11 overlapped ~02:00 inundation onset; pre-inundation exposure reduction count unresolved
+Coding_PreImpact,SUB-04,reason_for_judgement,Sinzig sub-unit record
+Coding_PreImpact,SUB-04,coder_note,judged from the dossier item; source page not seen [AHR21-044: Taken from an earlier extraction; original passage not re-read]
+Coding_PreImpact,SUB-05,unit_id,SUB-05
+Coding_PreImpact,SUB-05,event_id,AHR2021
+Coding_PreImpact,SUB-05,event,Ahr valley 2021
+Coding_PreImpact,SUB-05,focal locality or sub-unit (state it),"Lebenshilfe facility, Sinzig (sub-unit)"
+Coding_PreImpact,SUB-05,actual_human_protective_action,OBSERVED
+Coding_PreImpact,SUB-05,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,SUB-05,local_impact_reference (what and when),Lebenshilfe flooded overnight 14-15 July (exact inundation time not stated)
+Coding_PreImpact,SUB-05,protective_action_timing (as stated in the source),"Alert ~23:00-23:15; 1F candles/mattresses prepared; Ahrwiesen group isolated during move by flooding, one group moved to upper floor"
+Coding_PreImpact,SUB-05,timing_relative_to_local_impact,UNRESOLVED
+Coding_PreImpact,SUB-05,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,SUB-05,source_id_used,DE-GSTA-20251027
+Coding_PreImpact,SUB-05,page_or_section,AHR21-062 (V); AHR21-068 (V); AHR21-069 (V); AHR21-070 (V); AHR21-073 (V|I.3); AHR21-075 (V)
+Coding_PreImpact,SUB-05,basis (quotation or summary),AHR21-069 / AHR21-070 / AHR21-076: Partial isolation during move and upper-floor shift; inundation time and counts unresolved
+Coding_PreImpact,SUB-05,reason_for_judgement,Lebenshilfe sub-unit record
+Coding_PreImpact,SUB-05,coder_note,Dossier item verified
+Coding_PreImpact,SUB-06,unit_id,SUB-06
+Coding_PreImpact,SUB-06,event_id,(event_id)
+Coding_PreImpact,SUB-06,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-07,unit_id,SUB-07
+Coding_PreImpact,SUB-07,event_id,(event_id)
+Coding_PreImpact,SUB-07,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-08,unit_id,SUB-08
+Coding_PreImpact,SUB-08,event_id,(event_id)
+Coding_PreImpact,SUB-08,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-09,unit_id,SUB-09
+Coding_PreImpact,SUB-09,event_id,(event_id)
+Coding_PreImpact,SUB-09,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-10,unit_id,SUB-10
+Coding_PreImpact,SUB-10,event_id,(event_id)
+Coding_PreImpact,SUB-10,event,"(sub-unit row, only if needed)"
+Coding_Mobilisation,MOB-01,unit_id,MOB-01
+Coding_Mobilisation,MOB-01,event_id,WJAPAN2018
+Coding_Mobilisation,MOB-01,event,West Japan heavy rain 2018
+Coding_Mobilisation,MOB-01,locality,"Mabi, Kurashiki"
+Coding_Mobilisation,MOB-01,authority (institution and what),Prefectural and FDMA disaster response bodies
+Coding_Mobilisation,MOB-01,authority_time,From 6 July (Disaster Office 3 July 11:30; HQ 6 July 09:00 and 20:30)
+Coding_Mobilisation,MOB-01,request (institution and what),Kurashiki request for SDF dispatch; FDMA Disaster Relief Fire Team request
+Coding_Mobilisation,MOB-01,request_time,Shortly after 7 July 02:00 (SDF); from 6 July (FDMA)
+Coding_Mobilisation,MOB-01,dispatch (institution and what),FDMA Minister dispatch request/order for Disaster Relief Fire Teams
+Coding_Mobilisation,MOB-01,dispatch_time,2018-07-06 (date only)
+Coding_Mobilisation,MOB-01,arrival (institution and what),UNRESOLVED (first arrival timestamp in Mabi not confirmed)
+Coding_Mobilisation,MOB-01,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-01,deployment (institution and what),UNRESOLVED (specific deployment record in Mabi not confirmed)
+Coding_Mobilisation,MOB-01,deployment_time,UNRESOLVED
+Coding_Mobilisation,MOB-01,field_action (institution and what),"Shelter operations and emergency response (~42,000 shelter count overall)"
+Coding_Mobilisation,MOB-01,field_action_time,2018-07-07 to 2018-07-08 (date only)
+Coding_Mobilisation,MOB-01,local_impact_reference (what and when),Oda River levee overtopping/breach ~6 July 23:45 and Mabi branch office 2F inundation 7 July 03:40
+Coding_Mobilisation,MOB-01,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-01,time_precision,approximate
+Coding_Mobilisation,MOB-01,source_ids_used,JP-KURASHIKI-KENSHO | JP-CAO-WG-H30-SANKO2 | JP-FDMA-WP-H30-TOPICS1 | JP-CAO-WG1
+Coding_Mobilisation,MOB-01,pages_or_sections,WJA18-003 (PDF pp.19-21; request at PDF p.21 (printed page not yet visually verified)); WJA18-004; WJA18-005; WJA18-007; WJA18-008; WJA18-009
+Coding_Mobilisation,MOB-01,basis (quotation or summary),WJA18-007~009: Kurashiki SDF request shortly after 7 July 02:00 and FDMA dispatch request; Mabi arrival/deployment not isolated
+Coding_Mobilisation,MOB-01,reason_for_judgement,"Authority, request and dispatch recorded but Mabi arrival/deployment is unresolved and response overlaps inundation"
+Coding_Mobilisation,MOB-01,coder_note,judged from the dossier item; source page not seen [WJA18-004: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [WJA18-005: Passage located and read]; judged from the dossier item; source page not seen [WJA18-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [WJA18-009: Summary compiled from the listed sources; read the passages directly]
+Coding_Mobilisation,MOB-02,unit_id,MOB-02
+Coding_Mobilisation,MOB-02,event_id,HAGIBIS2019
+Coding_Mobilisation,MOB-02,event,Typhoon Hagibis 2019
+Coding_Mobilisation,MOB-02,locality,Nationwide
+Coding_Mobilisation,MOB-02,authority (institution and what),FDMA Disaster Countermeasures HQ (3rd setup) and Government Major Disaster HQ
+Coding_Mobilisation,MOB-02,authority_time,2019-10-12T15:30 (FDMA HQ); 2019-10-13 (Government HQ)
+Coding_Mobilisation,MOB-02,request (institution and what),FDMA advance readiness request for Disaster Relief Fire Teams
+Coding_Mobilisation,MOB-02,request_time,Time not stated
+Coding_Mobilisation,MOB-02,dispatch (institution and what),FDMA Minister dispatch request/order for Disaster Relief Fire Teams in 14 prefectures
+Coding_Mobilisation,MOB-02,dispatch_time,2019-10-13 to 2019-10-14 (date only)
+Coding_Mobilisation,MOB-02,arrival (institution and what),UNRESOLVED (first nationwide arrival timestamp not confirmed)
+Coding_Mobilisation,MOB-02,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-02,deployment (institution and what),"Disaster Relief Fire Team operations (cumulative police ~4,400, fire ~3,000, SDF ~79,000 person-days)"
+Coding_Mobilisation,MOB-02,deployment_time,2019-10-13 to 2019-10-18 (date only)
+Coding_Mobilisation,MOB-02,field_action (institution and what),"171 rescued by Disaster Relief Fire Teams (Miyagi 121, Fukushima 15, Nagano 35, cumulative)"
+Coding_Mobilisation,MOB-02,field_action_time,2019-10-13 to 2019-10-18 (cumulative)
+Coding_Mobilisation,MOB-02,local_impact_reference (what and when),Typhoon Hagibis landfall on Izu Peninsula before 19:00 on 12 Oct 2019
+Coding_Mobilisation,MOB-02,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-02,time_precision,approximate
+Coding_Mobilisation,MOB-02,source_ids_used,JP-FDMA-WP-R01-TOPICS1 | JP-CAO-BOUSAI-R02 | JP-CAO-WG-TY19-R0203
+Coding_Mobilisation,MOB-02,pages_or_sections,HAG19-002; HAG19-003; HAG19-004; HAG19-005; HAG19-006; HAG19-007; HAG19-008; HAG19-015
+Coding_Mobilisation,MOB-02,basis (quotation or summary),"HAG19-003~007: FDMA HQ set up 12 Oct 15:30, dispatch orders 13-14 Oct, operations 13-18 Oct and 171 rescues"
+Coding_Mobilisation,MOB-02,reason_for_judgement,"HQ setup, dispatch and rescues documented, mainly overlapping with or following landfall"
+Coding_Mobilisation,MOB-02,coder_note,judged from the dossier item; source page not seen [HAG19-002: Passage located and read]; judged from the dossier item; source page not seen [HAG19-003: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-004: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-005: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-006: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [HAG19-015: Passage located by text extraction; page numbers not visually checked]
+Coding_Mobilisation,MOB-03,unit_id,MOB-03
+Coding_Mobilisation,MOB-03,event_id,LEKIMA2019
+Coding_Mobilisation,MOB-03,event,Typhoon Lekima 2019
+Coding_Mobilisation,MOB-03,locality,Zhejiang province
+Coding_Mobilisation,MOB-03,authority (institution and what),State Flood Control and Drought Relief HQ (Level II) and Zhejiang HQ (Level I)
+Coding_Mobilisation,MOB-03,authority_time,2019-08-09T11:50 (Level I); 2019-08-09T16:00 (Level II)
+Coding_Mobilisation,MOB-03,request (institution and what),UNRESOLVED (separate request timestamp for Zhejiang not confirmed)
+Coding_Mobilisation,MOB-03,request_time,UNRESOLVED
+Coding_Mobilisation,MOB-03,dispatch (institution and what),"Zhejiang fire/rescue personnel, vehicles, vessels and equipment dispatched/pre-positioned"
+Coding_Mobilisation,MOB-03,dispatch_time,2019-08-09 (date only)
+Coding_Mobilisation,MOB-03,arrival (institution and what),UNRESOLVED (specific arrival timestamp in Zhejiang not confirmed)
+Coding_Mobilisation,MOB-03,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-03,deployment (institution and what),Forward/standby rescue forces deployed in Zhejiang and affected areas
+Coding_Mobilisation,MOB-03,deployment_time,2019-08-09 to 2019-08-10
+Coding_Mobilisation,MOB-03,field_action (institution and what),Advance transfers and cumulative Zhejiang fire rescue/transfer operations
+Coding_Mobilisation,MOB-03,field_action_time,As of 2019-08-13T16:00 (cumulative); transfer report 2019-08-09 21:30
+Coding_Mobilisation,MOB-03,local_impact_reference (what and when),Typhoon Lekima landfall at Wenling 2019-08-10T01:45
+Coding_Mobilisation,MOB-03,temporal_relation,PRE_IMPACT
+Coding_Mobilisation,MOB-03,time_precision,approximate
+Coding_Mobilisation,MOB-03,source_ids_used,CN-ZJOL-20190810 | CN-MEM-CYOL-20190810-331633 | CN-MEM | CN-ZJ-YJT | CN-MEM-20190809-329659
+Coding_Mobilisation,MOB-03,pages_or_sections,LEK19-002; LEK19-004; LEK19-005; LEK19-006; LEK19-007; LEK19-008
+Coding_Mobilisation,MOB-03,basis (quotation or summary),"LEK19-002 / LEK19-005 / LEK19-006 / LEK19-008: 9 Aug Level I/II activations, advance transfer orders and rescue force dispatch/deployment"
+Coding_Mobilisation,MOB-03,reason_for_judgement,"9 Aug activations, advance transfers and dispatches precede 10 Aug 01:45 landfall; request and arrival timestamps unresolved"
+Coding_Mobilisation,MOB-03,coder_note,judged from the dossier item; source page not seen [LEK19-002: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [LEK19-004: Passage located and read]; judged from the dossier item; source page not seen [LEK19-005: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-006: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [LEK19-008: Summary compiled from the listed sources; read the passages directly]
+Coding_Mobilisation,MOB-04,unit_id,MOB-04
+Coding_Mobilisation,MOB-04,event_id,BLACKSUMMER2019
+Coding_Mobilisation,MOB-04,event,Black Summer 2019-20
+Coding_Mobilisation,MOB-04,locality,Whole season (no single event-wide reference)
+Coding_Mobilisation,MOB-04,authority (institution and what),State/territory emergency/disaster declarations and Governor-General compulsory ADF reserve call-out
+Coding_Mobilisation,MOB-04,authority_time,Nov 2019 - Feb 2020 (reserve call-out 2020-01-04; Bushfire Assist 2019-09-06 to 2020-03-26)
+Coding_Mobilisation,MOB-04,request (institution and what),Requests for defence assistance from states/territories
+Coding_Mobilisation,MOB-04,request_time,Across season (committee 2019-11-11; varies by state)
+Coding_Mobilisation,MOB-04,dispatch (institution and what),Mobilisation of ADF and emergency resources to affected states
+Coding_Mobilisation,MOB-04,dispatch_time,Across season (Phase 1 to 12/31; Phase 2 12/31-3/26)
+Coding_Mobilisation,MOB-04,arrival (institution and what),UNRESOLVED (single arrival timestamp not applicable)
+Coding_Mobilisation,MOB-04,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-04,deployment (institution and what),"8,236 ADF personnel deployed (including 2,556 reserves); 469 international military personnel"
+Coding_Mobilisation,MOB-04,deployment_time,Operation / full season
+Coding_Mobilisation,MOB-04,field_action (institution and what),"Firefighting, sea/air evacuations (e.g., Mallacoota 3 Jan), relief and shelter support"
+Coding_Mobilisation,MOB-04,field_action_time,"Across season (31 Dec - early Jan, etc.)"
+Coding_Mobilisation,MOB-04,local_impact_reference (what and when),Multi-fire 2019-20 season progression (no single event-wide impact timestamp)
+Coding_Mobilisation,MOB-04,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-04,time_precision,date only
+Coding_Mobilisation,MOB-04,source_ids_used,AU-RC-NNDA-CH5 | AU-RC-NNDA-CH7 | AU-RAN-OBA-2019-20
+Coding_Mobilisation,MOB-04,pages_or_sections,"BLA19-001 (ch.5, para 5.76, printed p.150); BLA19-006 (ch.7, para 7.17, printed p.189); BLA19-007 (ch.7, para 7.19, printed p.190); BLA19-008 (ch.7, para 7.20, printed p.190; para 7.52, p.196); BLA19-010 (ch.7, Table 3, printed p.190); BLA19-011 (ch.7, para 7.25, printed p.190); BLA19-017"
+Coding_Mobilisation,MOB-04,basis (quotation or summary),"BLA19-001 / BLA19-006 / BLA19-008 / BLA19-010 / BLA19-011: Multi-state declarations, ADF assistance phases, requests and total deployments"
+Coding_Mobilisation,MOB-04,reason_for_judgement,Multi-region season-long record; coded IMPACT_OVERLAPPING rather than single pre/post local impact
+Coding_Mobilisation,MOB-04,coder_note,judged from the dossier item; source page not seen [BLA19-017: Passage reported; document not opened in preparing this dossier]
+Coding_Mobilisation,MOB-05,unit_id,MOB-05
+Coding_Mobilisation,MOB-05,event_id,ZHENGZHOU2021
+Coding_Mobilisation,MOB-05,event,Zhengzhou 2021
+Coding_Mobilisation,MOB-05,locality,Mountainous districts
+Coding_Mobilisation,MOB-05,authority (institution and what),Central leadership directive for PLA and Armed Police deployment
+Coding_Mobilisation,MOB-05,authority_time,Time not stated
+Coding_Mobilisation,MOB-05,request (institution and what),UNRESOLVED (request record for mountainous districts not confirmed)
+Coding_Mobilisation,MOB-05,request_time,UNRESOLVED
+Coding_Mobilisation,MOB-05,dispatch (institution and what),UNRESOLVED (dispatch record for mountainous districts not confirmed)
+Coding_Mobilisation,MOB-05,dispatch_time,UNRESOLVED
+Coding_Mobilisation,MOB-05,arrival (institution and what),UNRESOLVED (arrival record for mountainous districts not confirmed)
+Coding_Mobilisation,MOB-05,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-05,deployment (institution and what),PLA and Armed Police deployed
+Coding_Mobilisation,MOB-05,deployment_time,Time not stated
+Coding_Mobilisation,MOB-05,field_action (institution and what),Emergency response and transfers (mountainous deaths concentrated 20 July 13:00-15:00)
+Coding_Mobilisation,MOB-05,field_action_time,2021-07-20 to 2021-07-21 (specific time not stated)
+Coding_Mobilisation,MOB-05,local_impact_reference (what and when),20 July 2021 extreme rain/flooding in mountainous districts (deaths concentrated 13:00-15:00)
+Coding_Mobilisation,MOB-05,temporal_relation,UNRESOLVED
+Coding_Mobilisation,MOB-05,time_precision,unknown
+Coding_Mobilisation,MOB-05,source_ids_used,CN-STATECOUNCIL-20220121
+Coding_Mobilisation,MOB-05,pages_or_sections,ZHE21-004; ZHE21-005; ZHE21-006; ZHE21-026
+Coding_Mobilisation,MOB-05,basis (quotation or summary),ZHE21-004~006 / Limitations: PLA/Armed Police deployment noted without timestamps or mountainous request/dispatch/arrival times
+Coding_Mobilisation,MOB-05,reason_for_judgement,Deployment timing relative to local mountainous impact is not established; coded UNRESOLVED
+Coding_Mobilisation,MOB-05,coder_note,judged from the dossier item; source page not seen [ZHE21-004: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-005: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-006: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-026: Passage located by text extraction; page numbers not visually checked]
+Coding_Mobilisation,MOB-06,unit_id,MOB-06
+Coding_Mobilisation,MOB-06,event_id,ZHENGZHOU2021
+Coding_Mobilisation,MOB-06,event,Zhengzhou 2021
+Coding_Mobilisation,MOB-06,locality,Urban core
+Coding_Mobilisation,MOB-06,authority (institution and what),Zhengzhou Flood Control HQ Level I declaration and national Level II
+Coding_Mobilisation,MOB-06,authority_time,2021-07-20T16:30 (Zhengzhou Level I); 2021-07-21T03:00 (national Level II)
+Coding_Mobilisation,MOB-06,request (institution and what),UNRESOLVED (separate urban-core mobilisation request timestamp not confirmed)
+Coding_Mobilisation,MOB-06,request_time,UNRESOLVED
+Coding_Mobilisation,MOB-06,dispatch (institution and what),Zhengzhou and Guojiazui emergency dispatch and transfer mobilisation
+Coding_Mobilisation,MOB-06,dispatch_time,2021-07-20 to 2021-07-21 (dispatch time not stated)
+Coding_Mobilisation,MOB-06,arrival (institution and what),UNRESOLVED (specific arrival timestamp in urban core not confirmed)
+Coding_Mobilisation,MOB-06,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-06,deployment (institution and what),Comprehensive mobilisation ordered at 20 July 08:30 emergency dispatch videoconference
+Coding_Mobilisation,MOB-06,deployment_time,2021-07-20T08:30
+Coding_Mobilisation,MOB-06,field_action (institution and what),"Transfer of ~98,000 at-risk people around Guojiazui overtopping (21 July 00:40) and rescue operations"
+Coding_Mobilisation,MOB-06,field_action_time,2021-07-20 to 2021-07-21 (overtopping 00:40; transfer completion time not stated)
+Coding_Mobilisation,MOB-06,local_impact_reference (what and when),"20 July afternoon-evening urban flooding (metro ~17:00, north tunnel ~17:30) and 21 July 00:40 Guojiazui overtopping"
+Coding_Mobilisation,MOB-06,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-06,time_precision,approximate
+Coding_Mobilisation,MOB-06,source_ids_used,CN-MEM-20210721-392454 | CN-STATECOUNCIL-20220121 | CN-ERQI-20210722 | CN-MEM-QA-20220121
+Coding_Mobilisation,MOB-06,pages_or_sections,ZHE21-002; ZHE21-007; ZHE21-008; ZHE21-009; ZHE21-018; ZHE21-021
+Coding_Mobilisation,MOB-06,basis (quotation or summary),"ZHE21-007 / ZHE21-008 / ZHE21-018 / ZHE21-021: 08:30 dispatch meeting, 16:30 Level I, ~98,000 transfers"
+Coding_Mobilisation,MOB-06,reason_for_judgement,Mobilisation and transfers overlapped urban flooding and 00:40 overtopping; transfer completion time not stated
+Coding_Mobilisation,MOB-06,coder_note,judged from the dossier item; source page not seen [ZHE21-002: Passage located and read]; judged from the dossier item; source page not seen [ZHE21-007: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [ZHE21-018: Passage located by text extraction; page numbers not visually checked]; judged from the dossier item; source page not seen [ZHE21-021: Passage located by text extraction; page numbers not visually checked]
+Coding_Mobilisation,MOB-07,unit_id,MOB-07
+Coding_Mobilisation,MOB-07,event_id,AHR2021
+Coding_Mobilisation,MOB-07,event,Ahr valley 2021
+Coding_Mobilisation,MOB-07,locality,Altenahr
+Coding_Mobilisation,MOB-07,authority (institution and what),Ahrweiler district TEL command handover and RAEP Alarmstufe 4; local fire brigades on standby
+Coding_Mobilisation,MOB-07,authority_time,2021-07-14T17:40 (TEL command / Stufe 4)
+Coding_Mobilisation,MOB-07,request (institution and what),District crisis team / TEL coordination for external and military support
+Coding_Mobilisation,MOB-07,request_time,2021-07-14 evening (approximate/window)
+Coding_Mobilisation,MOB-07,dispatch (institution and what),Altenahr and VG Altenahr local fire and rescue operations
+Coding_Mobilisation,MOB-07,dispatch_time,2021-07-14 afternoon-evening
+Coding_Mobilisation,MOB-07,arrival (institution and what),UNRESOLVED (arrival timestamp of external support in Altenahr not confirmed)
+Coding_Mobilisation,MOB-07,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-07,deployment (institution and what),Altenahr and VG Altenahr local fire brigades and emergency personnel deployed
+Coding_Mobilisation,MOB-07,deployment_time,2021-07-14 afternoon-evening
+Coding_Mobilisation,MOB-07,field_action (institution and what),Youth hostel (~noon) and campsite evacuations and loudspeaker warnings from 16:00
+Coding_Mobilisation,MOB-07,field_action_time,2021-07-14 ~noon and from 16:00
+Coding_Mobilisation,MOB-07,local_impact_reference (what and when),Evening 14 July 2021 flooding in Altenahr and upper/middle Ahr (local telecom outages ~18:00-20:00)
+Coding_Mobilisation,MOB-07,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-07,time_precision,approximate
+Coding_Mobilisation,MOB-07,source_ids_used,DE-GSTA-20251027
+Coding_Mobilisation,MOB-07,pages_or_sections,AHR21-001 (IV.4.b); AHR21-002 (IV.4.a)
+Coding_Mobilisation,MOB-07,basis (quotation or summary),"DE-GSTA-20251027 (III, IV.1, IV.2, IV.4.b) / AHR21-001: Local fire brigade warning/rescue and 17:40 TEL command handover"
+Coding_Mobilisation,MOB-07,reason_for_judgement,Based on DE-GSTA-20251027 and dossier items; afternoon/evening actions overlapped flood progression
+Coding_Mobilisation,MOB-07,coder_note,Dossier item verified
+Coding_Mobilisation,MOB-08,unit_id,MOB-08
+Coding_Mobilisation,MOB-08,event_id,AHR2021
+Coding_Mobilisation,MOB-08,event,Ahr valley 2021
+Coding_Mobilisation,MOB-08,locality,Bad Neuenahr-Ahrweiler
+Coding_Mobilisation,MOB-08,authority (institution and what),Ahrweiler district TEL command / Stufe 4 (17:40); Stufe 5 / Katastrophenfall (22:04)
+Coding_Mobilisation,MOB-08,authority_time,2021-07-14T17:40 (Stufe 4); 2021-07-14T22:04 (Stufe 5)
+Coding_Mobilisation,MOB-08,request (institution and what),District crisis team / TEL coordination for Bundeswehr and US military support
+Coding_Mobilisation,MOB-08,request_time,2021-07-14 between 17:40 and 22:04 (KVK alert ~20:40-22:00)
+Coding_Mobilisation,MOB-08,dispatch (institution and what),"Bundeswehr / emergency support requested/dispatched (first forces arrived 15 July 02:00, location unstated)"
+Coding_Mobilisation,MOB-08,dispatch_time,2021-07-14 evening to 2021-07-15
+Coding_Mobilisation,MOB-08,arrival (institution and what),"First external support forces arrived (Trinkaus account, location unstated)"
+Coding_Mobilisation,MOB-08,arrival_time,2021-07-15T02:00
+Coding_Mobilisation,MOB-08,deployment (institution and what),"Bad Neuenahr-Ahrweiler local fire brigades, Ordnungsamt and TEL personnel deployed"
+Coding_Mobilisation,MOB-08,deployment_time,2021-07-14 afternoon-night
+Coding_Mobilisation,MOB-08,field_action (institution and what),"Loudspeaker warnings, 22:04 50m evacuation order & bridge closures, street/building warnings and rescues"
+Coding_Mobilisation,MOB-08,field_action_time,2021-07-14 afternoon/evening to 2021-07-15
+Coding_Mobilisation,MOB-08,local_impact_reference (what and when),Flood wave arrival in Bad Neuenahr-Ahrweiler ~14 July 2021 23:00 (sighted flood wave from ~20:30-21:00)
+Coding_Mobilisation,MOB-08,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-08,time_precision,exact
+Coding_Mobilisation,MOB-08,source_ids_used,DE-GSTA-20251027 | DE-LT-RLP-UA18-1
+Coding_Mobilisation,MOB-08,pages_or_sections,"AHR21-001 (IV.4.b); AHR21-003 (PDF pp.1030-1032, Rn.3637-3643); AHR21-004 (IV.4.b|PDF p.1162 fn.5686); AHR21-005 (IV.4.b); AHR21-006 (IV.4.b); AHR21-017 (PDF pp.991-992, Rn.3458-3465; p.1031, Rn.3638; p.1589, Rn.6120); AHR21-026 (PDF p.1208)"
+Coding_Mobilisation,MOB-08,basis (quotation or summary),"AHR21-001 / AHR21-004~006 / AHR21-017 / AHR21-026 / DE-GSTA-20251027 (IV.4.b): 17:40 TEL, 22:04 Stufe 5/50m order, ~23:00 wave, 02:00 arrival"
+Coding_Mobilisation,MOB-08,reason_for_judgement,17:40 and 22:04 actions overlapped ~23:00 flood wave arrival; external force arrival (02:00) was after arrival
+Coding_Mobilisation,MOB-08,coder_note,Dossier item verified
+Coding_Mobilisation,MOB-09,unit_id,MOB-09
+Coding_Mobilisation,MOB-09,event_id,AHR2021
+Coding_Mobilisation,MOB-09,event,Ahr valley 2021
+Coding_Mobilisation,MOB-09,locality,Sinzig
+Coding_Mobilisation,MOB-09,authority (institution and what),"Ahrweiler district TEL Stufe 4 (17:40), Stufe 5 (22:04); Sinzig fire/local command"
+Coding_Mobilisation,MOB-09,authority_time,2021-07-14T17:40 (Stufe 4); 2021-07-14T22:04 (Stufe 5)
+Coding_Mobilisation,MOB-09,request (institution and what),"Remagen police resident list request; Bad Bodendorf DRK/police request (23:20); support for ~2,000 evacuation plan (22:39)"
+Coding_Mobilisation,MOB-09,request_time,From 2021-07-14 22:39 (Bad Bodendorf 23:20)
+Coding_Mobilisation,MOB-09,dispatch (institution and what),Sinzig and Bad Bodendorf local fire/rescue units dispatched/operating
+Coding_Mobilisation,MOB-09,dispatch_time,2021-07-14 evening to 2021-07-15
+Coding_Mobilisation,MOB-09,arrival (institution and what),UNRESOLVED (specific arrival timestamp in Sinzig not confirmed)
+Coding_Mobilisation,MOB-09,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-09,deployment (institution and what),"Sinzig fire brigades, police and DRK deployed for door-to-door warnings and street/building evacuations"
+Coding_Mobilisation,MOB-09,deployment_time,2021-07-14 night to 2021-07-15 early morning
+Coding_Mobilisation,MOB-09,field_action (institution and what),"Sinzig ~500 evacuated 00:00-02:11, further street evacuations from ~02:25/02:30; Bad Bodendorf from ~00:07/00:18/00:30; Lebenshilfe alert ~23:00-23:15"
+Coding_Mobilisation,MOB-09,field_action_time,2021-07-14 23:00 to 2021-07-15 02:30
+Coding_Mobilisation,MOB-09,local_impact_reference (what and when),Sinzig inundation starting ~15 July 2021 02:00 (Bad Bodendorf gauge exceeded ~22:00)
+Coding_Mobilisation,MOB-09,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-09,time_precision,window
+Coding_Mobilisation,MOB-09,source_ids_used,DE-GSTA-20251027 | DE-LT-RLP-UA18-1
+Coding_Mobilisation,MOB-09,pages_or_sections,"AHR21-034 (IV.4.b); AHR21-038 (IV.4.b); AHR21-041 (IV.4.b); AHR21-042 (PDF pp.431-432, Rn.1211 (expert Roggenkamp); p.1585, Rn.6095 (committee assessment)); AHR21-046 (IV.4.b); AHR21-050 (IV.4.b)"
+Coding_Mobilisation,MOB-09,basis (quotation or summary),"AHR21-034 / AHR21-038 / AHR21-042 / AHR21-046 / AHR21-050 / DE-GSTA-20251027 (IV.4.b, V): 22:39 plan, 23:20 request, 00:00-02:11 evacuations"
+Coding_Mobilisation,MOB-09,reason_for_judgement,Evacuation planning and execution spanned before and after ~02:00 Sinzig inundation onset
+Coding_Mobilisation,MOB-09,coder_note,Dossier item verified
+Coding_Mobilisation,MOB-10,unit_id,MOB-10
+Coding_Mobilisation,MOB-10,event_id,BCHEAT2021
+Coding_Mobilisation,MOB-10,event,BC heat dome 2021
+Coding_Mobilisation,MOB-10,locality,British Columbia
+Coding_Mobilisation,MOB-10,authority (institution and what),UNRESOLVED (province-wide mobilisation authority/escalation not confirmed)
+Coding_Mobilisation,MOB-10,authority_time,UNRESOLVED
+Coding_Mobilisation,MOB-10,request (institution and what),UNRESOLVED (province-wide mobilisation request not confirmed)
+Coding_Mobilisation,MOB-10,request_time,UNRESOLVED
+Coding_Mobilisation,MOB-10,dispatch (institution and what),UNRESOLVED (dispatch record not confirmed in dossier items)
+Coding_Mobilisation,MOB-10,dispatch_time,UNRESOLVED
+Coding_Mobilisation,MOB-10,arrival (institution and what),UNRESOLVED (arrival record not confirmed in dossier items)
+Coding_Mobilisation,MOB-10,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-10,deployment (institution and what),PHSA 24/7 Emergency Coordination Centre active; BCEHS managers field support and dispatch staffing reallocation
+Coding_Mobilisation,MOB-10,deployment_time,Recorded in 2021-06-29 status update (initial start time not stated; heat dome 2021-06-25 to 07-01)
+Coding_Mobilisation,MOB-10,field_action (institution and what),"Health emergency coordination, BCEHS field support and welfare checks (308 of 619 deaths checked)"
+Coding_Mobilisation,MOB-10,field_action_time,2021-06-25 to 2021-07-01 (recorded 2021-06-29)
+Coding_Mobilisation,MOB-10,local_impact_reference (what and when),British Columbia heat dome 2021-06-25 to 2021-07-01 (mortality peak 06-28 to 06-29; 911 call peak 06-28)
+Coding_Mobilisation,MOB-10,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-10,time_precision,date only
+Coding_Mobilisation,MOB-10,source_ids_used,CA-BC-FOI-HTH-2021-13060 | BCCS-DRP-20220607
+Coding_Mobilisation,MOB-10,pages_or_sections,BCH21-001; BCH21-002; BCH21-003; BCH21-004
+Coding_Mobilisation,MOB-10,basis (quotation or summary),BCH21-001 / BCH21-002 / Limitations: 29 June update records ECC and BCEHS support; initial time and authority/request not confirmed
+Coding_Mobilisation,MOB-10,reason_for_judgement,Health coordination/support recorded during the heat dome; initial timestamp and authority/request are unresolved
+Coding_Mobilisation,MOB-10,coder_note,judged from the dossier item; source page not seen [BCH21-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BCH21-002: Passage reported; document not opened in preparing this dossier (no machine-readable text)]; judged from the dossier item; source page not seen [BCH21-003: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BCH21-004: Summary compiled from the listed sources; read the passages directly]
+Coding_Mobilisation,MOB-11,unit_id,MOB-11
+Coding_Mobilisation,MOB-11,event_id,OSONG2023
+Coding_Mobilisation,MOB-11,event,Osong underpass 2023
+Coding_Mobilisation,MOB-11,locality,Gungpyeong 2 underpass
+Coding_Mobilisation,MOB-11,authority (institution and what),Provincial emergency duty Stage 3 (14 July 16:40); City emergency duty Stage 3 (15 July 02:15)
+Coding_Mobilisation,MOB-11,authority_time,2023-07-14T16:40 (province); 2023-07-15T02:15 (city)
+Coding_Mobilisation,MOB-11,request (institution and what),"Two 112 calls (07:04, 07:58; notifications 07:02, 07:58 including underpass closure request) and one 119 call (07:51)"
+Coding_Mobilisation,MOB-11,request_time,2023-07-15 07:02-07:58
+Coding_Mobilisation,MOB-11,dispatch (institution and what),Investigation found no police dispatch after 112 calls; fire dispatched after 17:21 overtopping report
+Coding_Mobilisation,MOB-11,dispatch_time,2023-07-15 (pre-inundation underpass dispatch not confirmed)
+Coding_Mobilisation,MOB-11,arrival (institution and what),UNRESOLVED (pre-inundation underpass arrival not confirmed; 9 rescued on site after accident)
+Coding_Mobilisation,MOB-11,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-11,deployment (institution and what),UNRESOLVED (pre-inundation underpass deployment record not confirmed)
+Coding_Mobilisation,MOB-11,deployment_time,UNRESOLVED
+Coding_Mobilisation,MOB-11,field_action (institution and what),"9 people rescued on site immediately after accident (OSO23-022, time not stated); underpass not closed before inundation"
+Coding_Mobilisation,MOB-11,field_action_time,"2023-07-15 (post-accident rescue, time not stated)"
+Coding_Mobilisation,MOB-11,local_impact_reference (what and when),"15 July 2023 Miho River temporary embankment overtopping ~07:50, breach ~08:09, inflow ~08:27, inundation ~08:35-08:40"
+Coding_Mobilisation,MOB-11,temporal_relation,POST_IMPACT
+Coding_Mobilisation,MOB-11,time_precision,approximate
+Coding_Mobilisation,MOB-11,source_ids_used,KR-OPM-PR-20230728 | KR-OPM-NOTICE-20230717 | KR-KTV-20230716-681213
+Coding_Mobilisation,MOB-11,pages_or_sections,"OSO23-008 (printed p.2, section ""facts before and after the accident""; also p.5 annex); OSO23-010 (printed p.2, section ""facts before and after the accident""; also p.5 annex); OSO23-011 (printed p.2, section ""facts before and after the accident""; p.5 annex for 08:40); OSO23-014 (printed p.3, findings by agency, item (3)); OSO23-021 (issuing-office PDF, printed p.1 (1-page notice); portal mirror: HTML body); OSO23-022"
+Coding_Mobilisation,MOB-11,basis (quotation or summary),OSO23-014 / OSO23-021 / OSO23-022: No pre-inundation closure and 9 rescued immediately after accident
+Coding_Mobilisation,MOB-11,reason_for_judgement,Recorded on-site rescue occurred after ~08:27-08:40 inundation; coded POST_IMPACT
+Coding_Mobilisation,MOB-11,coder_note,judged from the dossier item; source page not seen [OSO23-022: Passage located and read]
+Coding_Mobilisation,MOB-12,unit_id,MOB-12
+Coding_Mobilisation,MOB-12,event_id,MAUI2023
+Coding_Mobilisation,MOB-12,event,Maui / Lahaina 2023
+Coding_Mobilisation,MOB-12,locality,Lahaina
+Coding_Mobilisation,MOB-12,authority (institution and what),"Maui EOC partial activation 6 Aug, full activation 8 Aug 16:30; 8 Aug acting governor emergency proclamation (National Guard authority)"
+Coding_Mobilisation,MOB-12,authority_time,"2023-08-08 (date only; 15:21 in MAU23-008 is secondary extraction timestamp, not source timestamp)"
+Coding_Mobilisation,MOB-12,request (institution and what),UNRESOLVED (Lahaina mobilisation request record not confirmed)
+Coding_Mobilisation,MOB-12,request_time,UNRESOLVED
+Coding_Mobilisation,MOB-12,dispatch (institution and what),UNRESOLVED (dispatch record not confirmed in dossier items)
+Coding_Mobilisation,MOB-12,dispatch_time,UNRESOLVED
+Coding_Mobilisation,MOB-12,arrival (institution and what),UNRESOLVED (arrival record not confirmed in dossier items)
+Coding_Mobilisation,MOB-12,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-12,deployment (institution and what),~50 Hawaii National Guard personnel mobilised
+Coding_Mobilisation,MOB-12,deployment_time,2023-08-09 (date only)
+Coding_Mobilisation,MOB-12,field_action (institution and what),National Guard search support (10 Aug); US Coast Guard rescued 17 at sea and found 40 on Lahaina shore
+Coding_Mobilisation,MOB-12,field_action_time,"2023-08-10 (National Guard, date only); Coast Guard time not stated"
+Coding_Mobilisation,MOB-12,local_impact_reference (what and when),8 Aug 2023 14:55 re-ignition and spread into populated area (local arrival time unresolved)
+Coding_Mobilisation,MOB-12,temporal_relation,POST_IMPACT
+Coding_Mobilisation,MOB-12,time_precision,date only
+Coding_Mobilisation,MOB-12,source_ids_used,US-MAUI-MEMA-AAR | US-HI-GOV-NR-20230808 | US-DOD-DVIDS-893511 | US-USCG-3490399 | US-HI-GOV-PROC-20230808
+Coding_Mobilisation,MOB-12,pages_or_sections,MAU23-001; MAU23-002; MAU23-003; MAU23-004; MAU23-008; MAU23-009; MAU23-010; MAU23-011
+Coding_Mobilisation,MOB-12,basis (quotation or summary),"MAU23-008~010 / MAU23-004: 8 Aug proclamation, 9 Aug ~50 National Guard mobilised, 10 Aug search support and Coast Guard rescues"
+Coding_Mobilisation,MOB-12,reason_for_judgement,Recorded National Guard mobilisation/search (9-10 Aug) and rescues followed the 8 Aug afternoon fire spread
+Coding_Mobilisation,MOB-12,coder_note,judged from the dossier item; source page not seen [MAU23-001: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-002: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-003: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-004: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [MAU23-008: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [MAU23-009: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [MAU23-010: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [MAU23-011: Summary compiled from the listed sources; read the passages directly]
+Coding_Mobilisation,MOB-13,unit_id,MOB-13
+Coding_Mobilisation,MOB-13,event_id,VALENCIA2024
+Coding_Mobilisation,MOB-13,event,Valencia 2024
+Coding_Mobilisation,MOB-13,locality,Utiel-Requena
+Coding_Mobilisation,MOB-13,authority (institution and what),"Operational situation Phase 1 (14:00), Phase 2 (14:50); UME activation for Utiel-Requena on regional request (15:59)"
+Coding_Mobilisation,MOB-13,authority_time,2024-10-29 14:00 / 14:50 / 15:59
+Coding_Mobilisation,MOB-13,request (institution and what),Regional president request for UME deployment (15:41; received by Interior Ministry 15:45)
+Coding_Mobilisation,MOB-13,request_time,2024-10-29 15:41 (received 15:45)
+Coding_Mobilisation,MOB-13,dispatch (institution and what),"Reconnaissance unit departure order (15:28), departure (15:41); 1st & 2nd intervention units departure (55 personnel, 23 vehicles, 16:36)"
+Coding_Mobilisation,MOB-13,dispatch_time,2024-10-29 15:28 / 15:41 / 16:36
+Coding_Mobilisation,MOB-13,arrival (institution and what),UME units entered/arrived in Utiel-Requena area
+Coding_Mobilisation,MOB-13,arrival_time,2024-10-29 17:35
+Coding_Mobilisation,MOB-13,deployment (institution and what),96 personnel and 44 vehicles deployed/assigned to Utiel-Requena (20:36; 56 reached Utiel)
+Coding_Mobilisation,MOB-13,deployment_time,2024-10-29 (17:35 arrival; 20:36 status)
+Coding_Mobilisation,MOB-13,field_action (institution and what),First rescue conducted
+Coding_Mobilisation,MOB-13,field_action_time,2024-10-29 17:55
+Coding_Mobilisation,MOB-13,local_impact_reference (what and when),29 Oct 2024 Utiel-Requena flash flood (Rambla del Poyo monitoring and local flood progression)
+Coding_Mobilisation,MOB-13,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-13,time_precision,exact
+Coding_Mobilisation,MOB-13,source_ids_used,ES-SENADO-DS-56-20241113 | ES-LAMONCLOA-20241127 | ES-MIR-CTBG-2025-0423 | ES-CONGRESO-AT-20241113
+Coding_Mobilisation,MOB-13,pages_or_sections,VAL24-004 (p.191); VAL24-008 (p.191); VAL24-009 (p.191); VAL24-010 (HTML); VAL24-011; VAL24-012 (p.191); VAL24-013 (p.191); VAL24-014 (p.191); VAL24-015 (HTML); VAL24-019
+Coding_Mobilisation,MOB-13,basis (quotation or summary),"VAL24-008~015: 15:28 dispatch order, 15:41 request, 16:36 departure, 17:35 arrival, 17:55 first rescue"
+Coding_Mobilisation,MOB-13,reason_for_judgement,Detailed mobilisation timestamps documented and overlapping with evening flood progression
+Coding_Mobilisation,MOB-13,coder_note,judged from the dossier item; source page not seen [VAL24-011: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [VAL24-019: Access not recorded; read the source document directly]
+Coding_Mobilisation,MOB-14,unit_id,MOB-14
+Coding_Mobilisation,MOB-14,event_id,VALENCIA2024
+Coding_Mobilisation,MOB-14,event,Valencia 2024
+Coding_Mobilisation,MOB-14,locality,Poyo / L'Horta Sud
+Coding_Mobilisation,MOB-14,authority (institution and what),Regional Phase 2 (14:50); province-wide emergency Phase 2 (19:17); province-wide UME activation request (20:36)
+Coding_Mobilisation,MOB-14,authority_time,2024-10-29 14:50 / 19:17 / 20:36
+Coding_Mobilisation,MOB-14,request (institution and what),Province-wide UME activation request for Valencia
+Coding_Mobilisation,MOB-14,request_time,2024-10-29 20:36
+Coding_Mobilisation,MOB-14,dispatch (institution and what),Coordination with 112 centre for movement to Paiporta (from initial 96)
+Coding_Mobilisation,MOB-14,dispatch_time,2024-10-29 (separate departure time for Poyo/Paiporta not stated)
+Coding_Mobilisation,MOB-14,arrival (institution and what),UNRESOLVED (specific arrival timestamp in Poyo / L'Horta Sud not confirmed)
+Coding_Mobilisation,MOB-14,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-14,deployment (institution and what),Movement coordination to Paiporta for part of initial 96 personnel
+Coding_Mobilisation,MOB-14,deployment_time,2024-10-29 (timestamp not stated in VAL24-016)
+Coding_Mobilisation,MOB-14,field_action (institution and what),Valencian ES-Alert sent (~20:10-20:11; retrospective mention 20:00) and emergency response/rescues
+Coding_Mobilisation,MOB-14,field_action_time,2024-10-29 ~20:10-20:11 (ES-Alert)
+Coding_Mobilisation,MOB-14,local_impact_reference (what and when),"29 Oct 2024 Poyo / L'Horta Sud flash flood (Rambla del Poyo surge after 17:00, 2,282 m3/s at 18:55; local flood time not included)"
+Coding_Mobilisation,MOB-14,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-14,time_precision,approximate
+Coding_Mobilisation,MOB-14,source_ids_used,ES-MDEF-NP-20241116 | ES-CONGRESO-AT-20241113 | ES-SENADO-DS-56-20241113 | ES-MIR-CTBG-2025-0423 | ES-CHJ-NDP-20241104 | ES-MEDIA-ESALERT-20241029
+Coding_Mobilisation,MOB-14,pages_or_sections,VAL24-016 (HTML); VAL24-018 (minister statement); VAL24-019; VAL24-031; VAL24-032; VAL24-034 (HTML)
+Coding_Mobilisation,MOB-14,basis (quotation or summary),"VAL24-016 / VAL24-018 / VAL24-019 / VAL24-032 / VAL24-034: 19:17 Phase 2, ~20:10-20:11 ES-Alert, 20:36 request and Paiporta coordination"
+Coding_Mobilisation,MOB-14,reason_for_judgement,"Escalation, alert and coordination overlapped evening flood surge; specific arrival time in Poyo is unresolved"
+Coding_Mobilisation,MOB-14,coder_note,judged from the dossier item; source page not seen [VAL24-019: Access not recorded; read the source document directly]; judged from the dossier item; source page not seen [VAL24-031: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [VAL24-032: Passage reported; document not opened in preparing this dossier]
+Coding_Mobilisation,MOB-15,unit_id,MOB-15
+Coding_Mobilisation,MOB-15,event_id,BLATTEN2025
+Coding_Mobilisation,MOB-15,event,Blatten 2025
+Coding_Mobilisation,MOB-15,locality,Blatten
+Coding_Mobilisation,MOB-15,authority (institution and what),Valais cantonal besondere Lage (special situation) declared
+Coding_Mobilisation,MOB-15,authority_time,2025-05-28 early morning (approximate)
+Coding_Mobilisation,MOB-15,request (institution and what),"Cantonal authorities requested military support (pumps, debris clearing, lighting, air transport) after collapse"
+Coding_Mobilisation,MOB-15,request_time,"2025-05-28, post-collapse (date only)"
+Coding_Mobilisation,MOB-15,dispatch (institution and what),UNRESOLVED (military dispatch record not confirmed)
+Coding_Mobilisation,MOB-15,dispatch_time,UNRESOLVED
+Coding_Mobilisation,MOB-15,arrival (institution and what),UNRESOLVED (military arrival not confirmed)
+Coding_Mobilisation,MOB-15,arrival_time,UNRESOLVED
+Coding_Mobilisation,MOB-15,deployment (institution and what),Civil protection personnel deployed (cantonal announcement)
+Coding_Mobilisation,MOB-15,deployment_time,2025-05-28 (date only)
+Coding_Mobilisation,MOB-15,field_action (institution and what),Cantonal command situation analysis; police-led search operations (following ~300 preventive evacuation on 19 May)
+Coding_Mobilisation,MOB-15,field_action_time,2025-05-28 (time not stated)
+Coding_Mobilisation,MOB-15,local_impact_reference (what and when),Blatten rock-glacier collapse 2025-05-28T15:24 (SED)
+Coding_Mobilisation,MOB-15,temporal_relation,POST_IMPACT
+Coding_Mobilisation,MOB-15,time_precision,date only
+Coding_Mobilisation,MOB-15,source_ids_used,CH-VS-COMM-40208599 | CH-VS-COMM-40190823
+Coding_Mobilisation,MOB-15,pages_or_sections,BLA25-002; BLA25-003; BLA25-004; BLA25-005; BLA25-006; BLA25-007
+Coding_Mobilisation,MOB-15,basis (quotation or summary),"BLA25-003~007: 28 May early-morning besondere Lage, civil protection deployment, 15:24 collapse and post-collapse military request"
+Coding_Mobilisation,MOB-15,reason_for_judgement,Post-collapse military request and 28 May civil protection deployment documented; military dispatch/arrival unresolved
+Coding_Mobilisation,MOB-15,coder_note,judged from the dossier item; source page not seen [BLA25-002: Passage reported; document not opened in preparing this dossier]; judged from the dossier item; source page not seen [BLA25-003: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BLA25-004: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BLA25-005: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BLA25-006: Summary compiled from the listed sources; read the passages directly]; judged from the dossier item; source page not seen [BLA25-007: Summary compiled from the listed sources; read the passages directly]

@@ -1,0 +1,23 @@
+COMMSENV-26-5776 - Crosswalk from the frozen original classification (repository v1.0) to the option lists of the coder workbook, version 1.0
+Written 2026-12-04 after the mapping rule for the first return (v1.0, SHA-256 ff5d043f54e8e253daf03f8076569258cce223b2636d898deb8ac6ff6c63d46e) was fixed. Draft for confirmation by the Principal Investigator and the independent audit.
+
+Sources (frozen, not modified)
+04_protection_chain_matrix.csv  f68dc64310f7b7b22aba60048e0c7b53cb76bc29f0702b4ba865da0d44d56f05
+02_human_protection_audit.csv   a838a650c8f2db9c76c474f68b12242ff20b315623e8472a7eb6cd9d0e618631
+01_mobilisation_matrix.csv      b20b9598e834f658856bef12c6a0d7c39738aae516a8c62425d92e4f9785029b
+
+C1 Evidence status S1-S5: S1_status ... S5_status, as recorded (OBSERVED / VERIFIED_0 / UNRESOLVED).
+C2 Execution state S4, S5: S4_execution_state, S5_execution_state as recorded. A blank cell is ORIGINAL_NOT_RECORDED; it is not imputed.
+C3 Primary discontinuity, from break_stage (first label, or the label after "primary="):
+   UNRESOLVED -> NO_ASSIGNMENT
+   none (chain connected) -> CONNECTED_CHAIN
+   S2/T_public_authoritative_warning_inadequacy -> PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+   S3_institutional_activation_delay -> INSTITUTIONAL_ACTIVATION
+   S4_protective_action_specification_deficit -> PROTECTIVE_ACTION_SPECIFICATION
+   S4_protective_action_execution -> PROTECTIVE_ACTION_EXECUTION
+   S4_to_S5_incomplete_protection_conversion -> CONVERSION_TO_HUMAN_ACTION
+   S4_to_S5_evacuation_coordination_conversion -> CONVERSION_TO_HUMAN_ACTION
+C4 Secondary discontinuity: the label after "secondary=" by the same table; NONE where break_stage names no secondary label.
+C5 Strict pre-impact sheet, from 02: the same string rules as for the coder (R1, R2; N1-N4), with PRE = PRE_IMPACT, POST = POST_IMPACT, IMPACT_OVERLAP = IMPACT_OVERLAPPING, and with the original notation "VALUE - explanation" read as VALUE. An entry limited to a locality or sub-unit, or naming two values, or not in the list (LOCALITY_DEPENDENT), is ORIGINAL_NOT_SINGLE and is not compared at event level. A parenthetical remark containing "only" is a scope limitation.
+C6 Mobilisation, from 01, matched by event and locality (MOB-01 ... MOB-15): P2_temporal_relation by the vocabulary of C5, a parenthetical "(relative to ...)" being a remark (R2); time_precision as recorded.
+Units whose original value is ORIGINAL_NOT_RECORDED or ORIGINAL_NOT_SINGLE are outside every agreement figure and are counted separately.

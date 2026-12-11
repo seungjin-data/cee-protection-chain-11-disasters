@@ -1,0 +1,250 @@
+sheet,row,column,value
+README,1,A,START HERE — independent coding
+README,1,B,COMMSENV-26-5776 | instrument v2.0 | Coder C
+README,2,A,1. Before starting
+README,2,B,"Confirm you have not seen the original classifications, manuscript results, other coder returns or agreement statistics. If you have, tell the PI before coding. Do not consult them during work."
+README,3,A,2. Documents
+README,3,B,"Open the matching event dossier. Review its event sheet, Limitations and Sources. Open linked sources where accessible. The supplied PDF is split into original pages 1–18 and 19–31. Read only relevant passages, not every document in full."
+README,4,A,3. Record evidence honestly
+README,4,B,"For each unit, use source ID and page/section actually read. If using only a dossier summary, enter its item ID (e.g., training example EX-001) in page_or_section and note “dossier only; source page not seen”. If inaccessible, record source ID and access limitation. Do not invent a locator."
+README,5,A,4. Decision vs access
+README,5,B,"Not seeing the source page does not automatically mean UNRESOLVED. Decide whether the available evidence supports the specific judgement, and distinguish dossier-only evidence from directly read evidence. If evidence is insufficient, use UNRESOLVED (or NO_ASSIGNMENT for primary break)."
+README,6,A,5. Work order
+README,6,B,"For each event: complete S1–S5, then primary/secondary break, then PreImpact, then its mobilisation rows. Work at your own pace. Complete all 92 required units; optional sub-unit rows only when localities differ."
+README,7,A,6. Input
+README,7,B,"Yellow cells are input fields. Grey identifiers are fixed. Use one exact dropdown option, never a sentence or a combination. Put qualifications in the reason or note. Do not overwrite fixed sheets."
+README,8,A,7. Evidence statuses
+README,8,B,OBSERVED = affirmative evidence supports the focal state/action; VERIFIED_0 = closed observation window plus affirmative evidence of non-execution; UNRESOLVED = evidence cannot establish a determination. Missing record alone is not VERIFIED_0.
+README,9,A,8. Execution state
+README,9,B,S4/S5 only. PLANNED = specified but start not established; INITIATED = start documented; PARTIAL = some but not all focal scope executed; COMPLETED = execution documented for the stated scope; NOT_EXECUTED = affirmative non-execution; UNRESOLVED = cannot determine execution state. Do not infer completion from orders.
+README,10,A,9. Breaks
+README,10,B,"Use the Operational_manual definitions. Assign primary only when evidence localises a break; CONNECTED_CHAIN means documented continuity, not disaster-wide success; NO_ASSIGNMENT means unable to localise. Secondary NONE unless a distinct second break is supported."
+README,11,A,10. PreImpact
+README,11,B,"E/F use OBSERVED / VERIFIED_0 / UNRESOLVED, never YES/NO. I uses PRE_IMPACT / IMPACT_OVERLAPPING / POST_IMPACT / UNRESOLVED. J uses YES / NO / UNRESOLVED. YES requires all three evidence gates; NO only affirmative evidence documented action did not precede local impact; otherwise UNRESOLVED."
+README,12,A,11. Local variation
+README,12,B,"For event-level judgement, explain differing localities in reason. Use SUB-01 through SUB-10 only for additional distinct locality judgements; enter event ID, event name and explicit locality. Leave unused sub-unit rows entirely blank except fixed SUB identifier. Never transfer local evidence to other locations."
+README,13,A,12. Mobilisation
+README,13,B,"Match both locality AND institution in fixed column Y. Record six stages independently (authority, request, dispatch, arrival, deployment, field action), with institution/action/time. Missing record: UNRESOLVED, not invented. Do not substitute population movement for institutional mobilisation."
+README,14,A,13. Time
+README,14,B,"Use local time as documented. Compare the focal mobilisation episode with local impact, not generic hazard onset; if stage times straddle impact or timing is uncertain explain in reason and select supported relation. EXACT minute stated; WINDOW bounds; APPROXIMATE approximate time; DATE_ONLY date; ORDER_ONLY sequence only; UNKNOWN no usable time."
+README,15,A,14. Independence
+README,15,B,"Make all decisions personally. Translation/dictionary and mechanical checks of blank cells or formatting only are permitted; no automated classification, evidence interpretation or suggested answers. Disclose tools and how used. Do not discuss judgements before return."
+README,16,A,15. Final return
+README,16,B,"Check required rows for one allowed value and source/locator/basis/reason. Complete attestation with actual time, tools, full name and typed signature. Return ONE workbook only. No separate declaration is needed. If unclear or access fails, record it; do not guess."
+README,17,A,Example (fictional only)
+README,17,B,"An invented town: a closure order exists but implementation is unknown. Record the order and its locator, distinguish the execution state, and explain uncertainty. No real study event is used as an example."
+Coder_Instructions,1,A,section
+Coder_Instructions,1,B,instruction
+Coder_Instructions,1,C,status
+Coder_Instructions,2,A,1. Before starting
+Coder_Instructions,2,B,"Confirm you have not seen the original classifications, manuscript results, other coder returns or agreement statistics. If you have, tell the PI before coding. Do not consult them during work."
+Coder_Instructions,2,C,FIXED
+Coder_Instructions,3,A,2. Documents
+Coder_Instructions,3,B,"Open the matching event dossier. Review its event sheet, Limitations and Sources. Open linked sources where accessible. The supplied PDF is split into original pages 1–18 and 19–31. Read only relevant passages, not every document in full."
+Coder_Instructions,3,C,FIXED
+Coder_Instructions,4,A,3. Record evidence honestly
+Coder_Instructions,4,B,"For each unit, use source ID and page/section actually read. If using only a dossier summary, enter its item ID (e.g., training example EX-001) in page_or_section and note “dossier only; source page not seen”. If inaccessible, record source ID and access limitation. Do not invent a locator."
+Coder_Instructions,4,C,FIXED
+Coder_Instructions,5,A,4. Decision vs access
+Coder_Instructions,5,B,"Not seeing the source page does not automatically mean UNRESOLVED. Decide whether the available evidence supports the specific judgement, and distinguish dossier-only evidence from directly read evidence. If evidence is insufficient, use UNRESOLVED (or NO_ASSIGNMENT for primary break)."
+Coder_Instructions,5,C,FIXED
+Coder_Instructions,6,A,5. Work order
+Coder_Instructions,6,B,"For each event: complete S1–S5, then primary/secondary break, then PreImpact, then its mobilisation rows. Work at your own pace. Complete all 92 required units; optional sub-unit rows only when localities differ."
+Coder_Instructions,6,C,FIXED
+Coder_Instructions,7,A,6. Input
+Coder_Instructions,7,B,"Yellow cells are input fields. Grey identifiers are fixed. Use one exact dropdown option, never a sentence or a combination. Put qualifications in the reason or note. Do not overwrite fixed sheets."
+Coder_Instructions,7,C,FIXED
+Coder_Instructions,8,A,7. Evidence statuses
+Coder_Instructions,8,B,OBSERVED = affirmative evidence supports the focal state/action; VERIFIED_0 = closed observation window plus affirmative evidence of non-execution; UNRESOLVED = evidence cannot establish a determination. Missing record alone is not VERIFIED_0.
+Coder_Instructions,8,C,FIXED
+Coder_Instructions,9,A,8. Execution state
+Coder_Instructions,9,B,S4/S5 only. PLANNED = specified but start not established; INITIATED = start documented; PARTIAL = some but not all focal scope executed; COMPLETED = execution documented for the stated scope; NOT_EXECUTED = affirmative non-execution; UNRESOLVED = cannot determine execution state. Do not infer completion from orders.
+Coder_Instructions,9,C,FIXED
+Coder_Instructions,10,A,9. Breaks
+Coder_Instructions,10,B,"Use the Operational_manual definitions. Assign primary only when evidence localises a break; CONNECTED_CHAIN means documented continuity, not disaster-wide success; NO_ASSIGNMENT means unable to localise. Secondary NONE unless a distinct second break is supported."
+Coder_Instructions,10,C,FIXED
+Coder_Instructions,11,A,10. PreImpact
+Coder_Instructions,11,B,"E/F use OBSERVED / VERIFIED_0 / UNRESOLVED, never YES/NO. I uses PRE_IMPACT / IMPACT_OVERLAPPING / POST_IMPACT / UNRESOLVED. J uses YES / NO / UNRESOLVED. YES requires all three evidence gates; NO only affirmative evidence documented action did not precede local impact; otherwise UNRESOLVED."
+Coder_Instructions,11,C,FIXED
+Coder_Instructions,12,A,11. Local variation
+Coder_Instructions,12,B,"For event-level judgement, explain differing localities in reason. Use SUB-01 through SUB-10 only for additional distinct locality judgements; enter event ID, event name and explicit locality. Leave unused sub-unit rows entirely blank except fixed SUB identifier. Never transfer local evidence to other locations."
+Coder_Instructions,12,C,FIXED
+Coder_Instructions,13,A,12. Mobilisation
+Coder_Instructions,13,B,"Match both locality AND institution in fixed column Y. Record six stages independently (authority, request, dispatch, arrival, deployment, field action), with institution/action/time. Missing record: UNRESOLVED, not invented. Do not substitute population movement for institutional mobilisation."
+Coder_Instructions,13,C,FIXED
+Coder_Instructions,14,A,13. Time
+Coder_Instructions,14,B,"Use local time as documented. Compare the focal mobilisation episode with local impact, not generic hazard onset; if stage times straddle impact or timing is uncertain explain in reason and select supported relation. EXACT minute stated; WINDOW bounds; APPROXIMATE approximate time; DATE_ONLY date; ORDER_ONLY sequence only; UNKNOWN no usable time."
+Coder_Instructions,14,C,FIXED
+Coder_Instructions,15,A,14. Independence
+Coder_Instructions,15,B,"Make all decisions personally. Translation/dictionary and mechanical checks of blank cells or formatting only are permitted; no automated classification, evidence interpretation or suggested answers. Disclose tools and how used. Do not discuss judgements before return."
+Coder_Instructions,15,C,FIXED
+Coder_Instructions,16,A,15. Final return
+Coder_Instructions,16,B,"Check required rows for one allowed value and source/locator/basis/reason. Complete attestation with actual time, tools, full name and typed signature. Return ONE workbook only. No separate declaration is needed. If unclear or access fails, record it; do not guess."
+Coder_Instructions,16,C,FIXED
+Coder_Instructions,17,A,Example (fictional only)
+Coder_Instructions,17,B,"An invented town: a closure order exists but implementation is unknown. Record the order and its locator, distinguish the execution state, and explain uncertainty. No real study event is used as an example."
+Coder_Instructions,17,C,FIXED
+Definitions,1,A,term
+Definitions,1,B,wording
+Definitions,1,C,source of wording
+Definitions,1,D,status
+Definitions,2,A,evidence_status: OBSERVED
+Definitions,2,B,The focal action or state is affirmatively supported by the documentary record.
+Definitions,2,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,2,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,3,A,evidence_status: VERIFIED_0
+Definitions,3,B,Documented non-execution: used only when the relevant observation window can be closed and affirmative evidence establishes that the focal action was not executed.
+Definitions,3,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,3,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,4,A,evidence_status: UNRESOLVED
+Definitions,4,B,The available evidence does not permit a determination. Failure to locate an action record is not sufficient to code documented non-execution.
+Definitions,4,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,4,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,5,A,execution_state
+Definitions,5,B,"Coded independently from evidence status as planned, initiated, partial, completed, not executed or unresolved."
+Definitions,5,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,5,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,6,A,Protective action (S4)
+Definitions,6,B,"Institutional measures intended to alter exposure before impact, including evacuation orders, road or facility closure, access control and resource pre-positioning."
+Definitions,6,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,6,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,7,A,Human protective action (S5)
+Definitions,7,B,"Documented movement or protective behaviour by exposed people, including evacuation, facility exit and vertical relocation."
+Definitions,7,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,7,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,8,A,Use of casualties
+Definitions,8,B,"Casualties and damage are not used to infer the presence or absence of protective action, human action or exposure reduction."
+Definitions,8,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,8,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,9,A,Operational discontinuity
+Definitions,9,B,"Assigned only where the documentary record supports localisation of a break within the five-stage sequence. Potential locations: public delivery of actionable information, institutional activation, protective-action specification, protective-action execution, conversion from protective action into actual human action."
+Definitions,9,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,9,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,10,A,Primary / secondary
+Definitions,10,B,Distinguished where the record supports more than one operational problem but one clearly precedes or dominates the other.
+Definitions,10,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,10,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,11,A,Connected chain
+Definitions,11,B,The available evidence supports continuity across S1-S5 under the same coding rules; not an event-wide success classification.
+Definitions,11,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,11,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,12,A,No assignment
+Definitions,12,B,Events for which the record does not support localisation retain no break assignment. No missing stage is automatically converted into a break.
+Definitions,12,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,12,D,"As worded in the submitted Methods; consistent with codebook v1.0 s.3, s.6, s.9"
+Definitions,13,A,"S1, S2, S3 stage criteria"
+Definitions,13,B,"See sheet ""Operational_manual"", rows S1 to S3."
+Definitions,13,C,Operational manual v0.1
+Definitions,13,D,Operationalisation written for the revision
+Definitions,14,A,Applicability of execution_state by stage
+Definitions,14,B,Execution state is recorded for protective action (S4) and human protective action (S5) only.
+Definitions,14,C,Codebook v1.0 s.6
+Definitions,14,D,Fixed for this exercise
+Definitions,15,A,Sub-unit handling
+Definitions,15,B,"All 66 judgements (55 stage judgements and 11 event judgements) are judged at event level. Where the documents describe different situations in different localities or population groups, judge the event from the whole record and describe the difference in reason_for_judgement; do not transfer evidence from one locality to another."
+Definitions,15,C,Submitted Methods (sub-unit rule); operational manual v0.1
+Definitions,15,D,Operationalisation written for the revision
+Definitions,16,A,Strict pre-impact evidence gate
+Definitions,16,B,"Claims of pre-impact human protection require three conditions: documented actual human action, casualty-independent exposure evidence and temporal evidence showing that the relevant action preceded local impact."
+Definitions,16,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,16,D,As worded in the submitted Methods
+Definitions,17,A,What is not counted under the gate
+Definitions,17,B,"Peak shelter occupancy, cumulative evacuation totals and post-impact rescue or evacuation are not automatically counted as pre-impact exposure reduction. Positive evidence from one locality or population segment is not transferred to another sub-unit within the same disaster."
+Definitions,17,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,17,D,As worded in the submitted Methods
+Definitions,18,A,Exposure reduction and exposure prevention
+Definitions,18,B,Exposure reduction requires casualty-independent evidence that the population within the relevant hazard footprint had actually been reduced before local impact. Exposure prevention is coded separately where there is evidence that new entry into a hazard area had been prevented.
+Definitions,18,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,18,D,As worded in the submitted Methods
+Definitions,19,A,Mobilisation stages
+Definitions,19,B,"Mobilisation is decomposed into authority, request, dispatch, arrival, deployment and field action. These states are kept separate because authority to mobilise does not establish dispatch, arrival does not establish deployment and deployment does not establish protective field action."
+Definitions,19,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,19,D,As worded in the submitted Methods
+Definitions,20,A,Local impact reference
+Definitions,20,B,"Where a single event-wide impact time would distort temporal sequencing, the local impact reference of the locality is used. No locality-specific timing is imposed where a single reference is adequate or where finer temporal evidence remains unresolved."
+Definitions,20,C,"Submitted manuscript, Methods (baseline SHA-256 c1080b40...)"
+Definitions,20,D,As worded in the submitted Methods
+Definitions,21,A,Time precision
+Definitions,21,B,"Recorded as exact (minute stated), window (start and end stated), approximate, date only, order only or unknown."
+Definitions,21,C,Submitted Methods; codebook v1.0 s.4
+Definitions,21,D,As worded
+Definitions,22,A,Temporal relation
+Definitions,22,B,"PRE_IMPACT, IMPACT_OVERLAPPING, POST_IMPACT or UNRESOLVED, relative to the stated local impact reference. Use UNRESOLVED where the timing of the action or of the local impact is not established."
+Definitions,22,C,Terms used in the submitted tables; no new category
+Definitions,22,D,Option list for this exercise
+Operational_manual,1,A,unit
+Operational_manual,1,B,name
+Operational_manual,1,C,decision question
+Operational_manual,1,D,what counts
+Operational_manual,1,E,what does not count / cautions
+Operational_manual,1,F,basis
+Operational_manual,1,G,wording origin (M = submitted Methods or codebook wording; O = operationalisation written for this revision)
+Operational_manual,2,A,S1
+Operational_manual,2,B,Hazard knowledge
+Operational_manual,2,C,"Before the local impact, did a competent body hold knowledge of the hazard affecting this event (hazard mapping or prior recognition of the hazard type at the place, or monitoring, detection or forecast information for this event)?"
+Operational_manual,2,D,"A competent scientific, monitoring or administrative body is documented as knowing of, monitoring or forecasting the hazard before local impact."
+Operational_manual,2,E,Knowledge that the hazard class exists somewhere is not by itself knowledge for this event if the record shows nothing for the place or the event.
+Operational_manual,2,F,Methods (five stages; structural and operational protection opportunity); codebook s.8.1
+Operational_manual,2,G,O
+Operational_manual,3,A,S2
+Operational_manual,3,B,Actionable risk information
+Operational_manual,3,C,"Before the local impact, did risk information exist that a responsible authority or the exposed public could act on (a warning, alert, threshold exceedance notice or equivalent with content, time and addressee)?"
+Operational_manual,3,D,"A warning or equivalent risk message is documented with its issuer and time. Record separately, in the basis cell, whether it was produced by a forecasting or monitoring body, received by the responsible authority, or delivered to the public; these are not interchangeable."
+Operational_manual,3,E,A forecast or warning time stamp alone is not automatically actionable information. Post-event findings that agencies failed to act are not themselves a warning.
+Operational_manual,3,F,"Methods (timing and actionable information); codebook s.5, s.7"
+Operational_manual,3,G,O
+Operational_manual,4,A,S3
+Operational_manual,4,B,Institutional activation
+Operational_manual,4,C,"Before or during the event, did a responsible institution formally move into an emergency operating state (activation of an emergency duty level, command structure, emergency declaration or equivalent)?"
+Operational_manual,4,D,"A named activation or escalation step is documented with the institution and, where available, the time."
+Operational_manual,4,E,An activation step does not establish that any protective action was specified or carried out. Execution state is not recorded for this stage.
+Operational_manual,4,F,Methods (five stages; P1 note); codebook s.6
+Operational_manual,4,G,O
+Operational_manual,5,A,S4
+Operational_manual,5,B,Protective action
+Operational_manual,5,C,Did the institution specify or carry out a measure intended to alter exposure before impact? Record execution separately; an order does not establish implementation.
+Operational_manual,5,D,"OBSERVED: such a measure is affirmatively documented. VERIFIED_0: the observation window can be closed and the record affirmatively establishes that the focal measure was not executed. Then record execution_state: planned, initiated, partial, completed, not executed or unresolved."
+Operational_manual,5,E,Not finding a record is not VERIFIED_0. An order or plan does not show execution; record that in execution_state.
+Operational_manual,5,F,"Methods (protective and human action outcomes; evidence status); codebook s.3, s.6, s.9"
+Operational_manual,5,G,M
+Operational_manual,6,A,S5
+Operational_manual,6,B,Actual human protective action
+Operational_manual,6,C,"Did exposed people actually move or take protective behaviour (evacuation, leaving a facility, moving to an upper floor)?"
+Operational_manual,6,D,Documented movement or protective behaviour by exposed people. Then record execution_state.
+Operational_manual,6,E,"Warning issuance, activation or an order is not human action. Casualty numbers are never used to infer presence or absence of action. Whether the action happened before local impact is a separate question: state the timing evidence in time_information."
+Operational_manual,6,F,Methods (protective and human action outcomes; human protection evidence gate); codebook s.9
+Operational_manual,6,G,M
+Operational_manual,7,A,ALL
+Operational_manual,7,B,Evidence status
+Operational_manual,7,C,OBSERVED / VERIFIED_0 / UNRESOLVED
+Operational_manual,7,D,"See sheet ""Definitions""."
+Operational_manual,7,E,"Where a determination cannot be made, select UNRESOLVED and state how far the evidence goes. Never leave a judgement blank."
+Operational_manual,7,F,Methods; codebook s.3
+Operational_manual,7,G,M
+Operational_manual,8,A,BREAK
+Operational_manual,8,B,Primary discontinuity
+Operational_manual,8,C,"Does the record support locating a break within the five-stage sequence, and if so where?"
+Operational_manual,8,D,"PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION: risk information existed but its delivery to the public is documented as absent, late or inadequate. INSTITUTIONAL_ACTIVATION: activation is documented as absent or delayed relative to the available information. PROTECTIVE_ACTION_SPECIFICATION: a measure was specified but its scope, timing, content or capacity is documented as deficient. PROTECTIVE_ACTION_EXECUTION: a specified or required measure is documented as not carried out or only partly carried out. CONVERSION_TO_HUMAN_ACTION: measures were carried out but the record documents that people did not or could not act on them. CONNECTED_CHAIN: the evidence supports continuity across S1 to S5 under these rules; this is not an event-wide success rating. NO_ASSIGNMENT: the record does not support locating a break."
+Operational_manual,8,E,A missing or unresolved stage is not automatically a break. Do not use casualties or damage to locate a break.
+Operational_manual,8,F,Methods (assignment of operational discontinuities)
+Operational_manual,8,G,M for the list; O for the one-line descriptions
+Operational_manual,9,A,BREAK
+Operational_manual,9,B,Secondary discontinuity
+Operational_manual,9,C,"Does the record support a second, distinct operational problem?"
+Operational_manual,9,D,Select a secondary category only where the record supports more than one operational problem and one clearly precedes or dominates the other; otherwise NONE.
+Operational_manual,9,F,Methods
+Operational_manual,9,G,M
+Operational_manual,10,A,PRE
+Operational_manual,10,B,Strict pre-impact exposure (11 event units)
+Operational_manual,10,C,"Does the record show (a) actual human protective action, (b) casualty-independent evidence of exposure and (c) that the action preceded the local impact?"
+Operational_manual,10,D,"Answer each component separately, then the overall judgement: YES only if all three are documented; NO only if the record affirmatively shows that the documented action did not precede local impact; otherwise UNRESOLVED. State the focal locality. Use a sub-unit row where localities differ."
+Operational_manual,10,E,"E/F use evidence status, I uses timing relation, J uses YES/NO/UNRESOLVED. Do not infer exposure reduction from casualties or a count without local impact timing."
+Operational_manual,10,F,Methods (human protection evidence gate)
+Operational_manual,10,G,M for the conditions; O for the answer layout
+Operational_manual,11,A,MOB
+Operational_manual,11,B,Mobilisation (15 event-locality units)
+Operational_manual,11,C,"For the stated locality and institution (fixed column Y), what does the record show for each of the six stages and their relation to local impact?"
+Operational_manual,11,D,"Record each stage with institution, action and time as stated in the source. Leave a stage as UNRESOLVED where no record is found. Then record the local impact reference, the temporal relation and the time precision."
+Operational_manual,11,E,Evidence from one locality is not transferred to another. Regional or national figures are not evidence for a locality unless the source says so. Cumulative totals are not first mobilisation.
+Operational_manual,11,F,Methods (institutional mobilisation; protection opportunity and local impact)
+Operational_manual,11,G,M for the stages; O for the answer layout

@@ -1,0 +1,12 @@
+Event,Hazard,S1,S2,S3,S4,S5,Break or connected status
+West Japan 2018,Rainfall flood and landslide,Observed,Observed,Observed,Observed,Observed (partial),S4 to S5 conversion
+Hagibis 2019,Typhoon and river flood,Observed,Observed,Observed,Observed (partial),Observed,No break assigned
+Lekima 2019,Typhoon,Observed,Observed,Observed,Observed,Observed,No break assigned
+Black Summer 2019–20,Wildfire season,Observed,Unresolved,Observed (partial),Observed,Observed (partial),No break assigned
+Zhengzhou 2021,Extreme urban rainfall,Observed,Observed,Observed (partial),Observed (partial),Observed (partial),S3 activation delay; secondary S4 execution
+Ahr valley 2021,Flash flood,Observed,Observed,Observed,Observed (partial),Observed (partial),S4 protective-action specification
+BC heat dome 2021,Extreme heat,Observed,Observed,Observed,Observed (partial),Unresolved,No break assigned
+Osong 2023,Underpass inundation,Observed,Observed,Observed,Documented non-execution,Unresolved,S4 protective-action execution
+Maui 2023,Wind-driven wildfire,Observed,Observed,Observed,Observed (partial),Observed,S2 authoritative public warning; secondary S4 to S5 conversion
+Valencia 2024,Extreme rainfall and flash flood,Observed,Observed,Observed,Observed (partial),Unresolved,No break assigned
+Blatten 2025,Rock-glacier collapse,Observed,Observed,Observed,Observed,Observed,Connected chain

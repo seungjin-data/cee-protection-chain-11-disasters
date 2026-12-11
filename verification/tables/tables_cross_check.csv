@@ -1,0 +1,487 @@
+table,row,column,source_a,value_a,source_b,value_b,result
+Table 1,1,Event,manuscript,West Japan 2018,reproduced from SD4,West Japan 2018,same
+Table 1,1,Event,manuscript,West Japan 2018,SI ST8,West Japan 2018,same
+Table 1,1,Hazard,manuscript,Rainfall flood and landslide,reproduced from SD4,Rainfall flood and landslide,same
+Table 1,1,Hazard,manuscript,Rainfall flood and landslide,SI ST8,Rainfall flood and landslide,same
+Table 1,1,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,1,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,1,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,1,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,1,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,1,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,1,S4,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,1,S4,manuscript,Observed,SI ST8,Observed,same
+Table 1,1,S5,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,1,S5,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,1,Break or connected status,manuscript,S4 to S5 conversion,reproduced from SD4,S4 to S5 conversion,same
+Table 1,1,Break or connected status,manuscript,S4 to S5 conversion,SI ST8,S4 to S5 conversion,same
+Table 1,2,Event,manuscript,Hagibis 2019,reproduced from SD4,Hagibis 2019,same
+Table 1,2,Event,manuscript,Hagibis 2019,SI ST8,Hagibis 2019,same
+Table 1,2,Hazard,manuscript,Typhoon and river flood,reproduced from SD4,Typhoon and river flood,same
+Table 1,2,Hazard,manuscript,Typhoon and river flood,SI ST8,Typhoon and river flood,same
+Table 1,2,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,2,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,2,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,2,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,2,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,2,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,2,S4,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,2,S4,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,2,S5,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,2,S5,manuscript,Observed,SI ST8,Observed,same
+Table 1,2,Break or connected status,manuscript,No break assigned,reproduced from SD4,No break assigned,same
+Table 1,2,Break or connected status,manuscript,No break assigned,SI ST8,No break assigned,same
+Table 1,3,Event,manuscript,Lekima 2019,reproduced from SD4,Lekima 2019,same
+Table 1,3,Event,manuscript,Lekima 2019,SI ST8,Lekima 2019,same
+Table 1,3,Hazard,manuscript,Typhoon,reproduced from SD4,Typhoon,same
+Table 1,3,Hazard,manuscript,Typhoon,SI ST8,Typhoon,same
+Table 1,3,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,3,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,3,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,3,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,3,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,3,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,3,S4,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,3,S4,manuscript,Observed,SI ST8,Observed,same
+Table 1,3,S5,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,3,S5,manuscript,Observed,SI ST8,Observed,same
+Table 1,3,Break or connected status,manuscript,No break assigned,reproduced from SD4,No break assigned,same
+Table 1,3,Break or connected status,manuscript,No break assigned,SI ST8,No break assigned,same
+Table 1,4,Event,manuscript,Black Summer 2019–20,reproduced from SD4,Black Summer 2019–20,same
+Table 1,4,Event,manuscript,Black Summer 2019–20,SI ST8,Black Summer 2019–20,same
+Table 1,4,Hazard,manuscript,Wildfire season,reproduced from SD4,Wildfire season,same
+Table 1,4,Hazard,manuscript,Wildfire season,SI ST8,Wildfire season,same
+Table 1,4,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,4,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,4,S2,manuscript,Unresolved,reproduced from SD4,Unresolved,same
+Table 1,4,S2,manuscript,Unresolved,SI ST8,Unresolved,same
+Table 1,4,S3,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,4,S3,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,4,S4,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,4,S4,manuscript,Observed,SI ST8,Observed,same
+Table 1,4,S5,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,4,S5,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,4,Break or connected status,manuscript,No break assigned,reproduced from SD4,No break assigned,same
+Table 1,4,Break or connected status,manuscript,No break assigned,SI ST8,No break assigned,same
+Table 1,5,Event,manuscript,Zhengzhou 2021,reproduced from SD4,Zhengzhou 2021,same
+Table 1,5,Event,manuscript,Zhengzhou 2021,SI ST8,Zhengzhou 2021,same
+Table 1,5,Hazard,manuscript,Extreme urban rainfall,reproduced from SD4,Extreme urban rainfall,same
+Table 1,5,Hazard,manuscript,Extreme urban rainfall,SI ST8,Extreme urban rainfall,same
+Table 1,5,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,5,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,5,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,5,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,5,S3,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,5,S3,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,5,S4,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,5,S4,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,5,S5,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,5,S5,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,5,Break or connected status,manuscript,S3 activation delay; secondary S4 execution,reproduced from SD4,S3 activation delay; secondary S4 execution,same
+Table 1,5,Break or connected status,manuscript,S3 activation delay; secondary S4 execution,SI ST8,S3 activation delay; secondary S4 execution,same
+Table 1,6,Event,manuscript,Ahr valley 2021,reproduced from SD4,Ahr valley 2021,same
+Table 1,6,Event,manuscript,Ahr valley 2021,SI ST8,Ahr valley 2021,same
+Table 1,6,Hazard,manuscript,Flash flood,reproduced from SD4,Flash flood,same
+Table 1,6,Hazard,manuscript,Flash flood,SI ST8,Flash flood,same
+Table 1,6,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,6,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,6,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,6,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,6,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,6,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,6,S4,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,6,S4,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,6,S5,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,6,S5,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,6,Break or connected status,manuscript,S4 protective-action specification,reproduced from SD4,S4 protective-action specification,same
+Table 1,6,Break or connected status,manuscript,S4 protective-action specification,SI ST8,S4 protective-action specification,same
+Table 1,7,Event,manuscript,BC heat dome 2021,reproduced from SD4,BC heat dome 2021,same
+Table 1,7,Event,manuscript,BC heat dome 2021,SI ST8,BC heat dome 2021,same
+Table 1,7,Hazard,manuscript,Extreme heat,reproduced from SD4,Extreme heat,same
+Table 1,7,Hazard,manuscript,Extreme heat,SI ST8,Extreme heat,same
+Table 1,7,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,7,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,7,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,7,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,7,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,7,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,7,S4,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,7,S4,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,7,S5,manuscript,Unresolved,reproduced from SD4,Unresolved,same
+Table 1,7,S5,manuscript,Unresolved,SI ST8,Unresolved,same
+Table 1,7,Break or connected status,manuscript,No break assigned,reproduced from SD4,No break assigned,same
+Table 1,7,Break or connected status,manuscript,No break assigned,SI ST8,No break assigned,same
+Table 1,8,Event,manuscript,Osong 2023,reproduced from SD4,Osong 2023,same
+Table 1,8,Event,manuscript,Osong 2023,SI ST8,Osong 2023,same
+Table 1,8,Hazard,manuscript,Underpass inundation,reproduced from SD4,Underpass inundation,same
+Table 1,8,Hazard,manuscript,Underpass inundation,SI ST8,Underpass inundation,same
+Table 1,8,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,8,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,8,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,8,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,8,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,8,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,8,S4,manuscript,Documented non-execution,reproduced from SD4,Documented non-execution,same
+Table 1,8,S4,manuscript,Documented non-execution,SI ST8,Documented non-execution,same
+Table 1,8,S5,manuscript,Unresolved,reproduced from SD4,Unresolved,same
+Table 1,8,S5,manuscript,Unresolved,SI ST8,Unresolved,same
+Table 1,8,Break or connected status,manuscript,S4 protective-action execution,reproduced from SD4,S4 protective-action execution,same
+Table 1,8,Break or connected status,manuscript,S4 protective-action execution,SI ST8,S4 protective-action execution,same
+Table 1,9,Event,manuscript,Maui 2023,reproduced from SD4,Maui 2023,same
+Table 1,9,Event,manuscript,Maui 2023,SI ST8,Maui 2023,same
+Table 1,9,Hazard,manuscript,Wind-driven wildfire,reproduced from SD4,Wind-driven wildfire,same
+Table 1,9,Hazard,manuscript,Wind-driven wildfire,SI ST8,Wind-driven wildfire,same
+Table 1,9,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,9,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,9,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,9,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,9,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,9,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,9,S4,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,9,S4,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,9,S5,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,9,S5,manuscript,Observed,SI ST8,Observed,same
+Table 1,9,Break or connected status,manuscript,S2 authoritative public warning; secondary S4 to S5 conversion,reproduced from SD4,S2 authoritative public warning; secondary S4 to S5 conversion,same
+Table 1,9,Break or connected status,manuscript,S2 authoritative public warning; secondary S4 to S5 conversion,SI ST8,S2 authoritative public warning; secondary S4 to S5 conversion,same
+Table 1,10,Event,manuscript,Valencia 2024,reproduced from SD4,Valencia 2024,same
+Table 1,10,Event,manuscript,Valencia 2024,SI ST8,Valencia 2024,same
+Table 1,10,Hazard,manuscript,Extreme rainfall and flash flood,reproduced from SD4,Extreme rainfall and flash flood,same
+Table 1,10,Hazard,manuscript,Extreme rainfall and flash flood,SI ST8,Extreme rainfall and flash flood,same
+Table 1,10,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,10,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,10,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,10,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,10,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,10,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,10,S4,manuscript,Observed (partial),reproduced from SD4,Observed (partial),same
+Table 1,10,S4,manuscript,Observed (partial),SI ST8,Observed (partial),same
+Table 1,10,S5,manuscript,Unresolved,reproduced from SD4,Unresolved,same
+Table 1,10,S5,manuscript,Unresolved,SI ST8,Unresolved,same
+Table 1,10,Break or connected status,manuscript,No break assigned,reproduced from SD4,No break assigned,same
+Table 1,10,Break or connected status,manuscript,No break assigned,SI ST8,No break assigned,same
+Table 1,11,Event,manuscript,Blatten 2025,reproduced from SD4,Blatten 2025,same
+Table 1,11,Event,manuscript,Blatten 2025,SI ST8,Blatten 2025,same
+Table 1,11,Hazard,manuscript,Rock-glacier collapse,reproduced from SD4,Rock-glacier collapse,same
+Table 1,11,Hazard,manuscript,Rock-glacier collapse,SI ST8,Rock-glacier collapse,same
+Table 1,11,S1,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,11,S1,manuscript,Observed,SI ST8,Observed,same
+Table 1,11,S2,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,11,S2,manuscript,Observed,SI ST8,Observed,same
+Table 1,11,S3,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,11,S3,manuscript,Observed,SI ST8,Observed,same
+Table 1,11,S4,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,11,S4,manuscript,Observed,SI ST8,Observed,same
+Table 1,11,S5,manuscript,Observed,reproduced from SD4,Observed,same
+Table 1,11,S5,manuscript,Observed,SI ST8,Observed,same
+Table 1,11,Break or connected status,manuscript,Connected chain,reproduced from SD4,Connected chain,same
+Table 1,11,Break or connected status,manuscript,Connected chain,SI ST8,Connected chain,same
+Table 1,1,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,1,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,1,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,1,S4,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,1,S5,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,2,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,2,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,2,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,2,S4,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,2,S5,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,3,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,3,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,3,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,3,S4,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,3,S5,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,4,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,4,S2,manuscript,Unresolved,SD4 status/execution state,Unresolved,same
+Table 1,4,S3,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,4,S4,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,4,S5,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,5,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,5,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,5,S3,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,5,S4,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,5,S5,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,6,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,6,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,6,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,6,S4,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,6,S5,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,7,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,7,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,7,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,7,S4,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,7,S5,manuscript,Unresolved,SD4 status/execution state,Unresolved,same
+Table 1,8,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,8,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,8,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,8,S4,manuscript,Documented non-execution,SD4 status/execution state,Documented non-execution,same
+Table 1,8,S5,manuscript,Unresolved,SD4 status/execution state,Unresolved,same
+Table 1,9,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,9,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,9,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,9,S4,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,9,S5,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,10,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,10,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,10,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,10,S4,manuscript,Observed (partial),SD4 status/execution state,Observed (partial),same
+Table 1,10,S5,manuscript,Unresolved,SD4 status/execution state,Unresolved,same
+Table 1,11,S1,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,11,S2,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,11,S3,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,11,S4,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 1,11,S5,manuscript,Observed,SD4 status/execution state,Observed,same
+Table 2,1,Event and locality,manuscript,"West Japan 2018 — Mabi, Kurashiki",reproduced (attribution file),"West Japan 2018 — Mabi, Kurashiki",same
+Table 2,1,Authority,manuscript,○,reproduced (attribution file),○,same
+Table 2,1,Request,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,1,Dispatch,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,1,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,1,Deployment,manuscript,○,reproduced (attribution file),○,same
+Table 2,1,Field action,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,1,Relation to local impact,manuscript,Unresolved,reproduced (attribution file),Unresolved,same
+Table 2,1,Event and locality,manuscript,"West Japan 2018 — Mabi, Kurashiki",SI ST9,"West Japan 2018 — Mabi, Kurashiki",same
+Table 2,1,Relation to local impact,manuscript,Unresolved,SI ST9,Unresolved,same
+Table 2,1,Authority,manuscript symbol,○,SI ST9 entry (first 70 characters),National (Fire and Disaster Management Agency): Unresolved,same
+Table 2,1,Request,manuscript symbol,●†,SI ST9 entry (first 70 characters),Kurashiki City requested Self-Defense Forces disaster dispatch through,same
+Table 2,1,Dispatch,manuscript symbol,●†,SI ST9 entry (first 70 characters),Emergency Fire Response Teams from 23 prefectures requested to deploy ,same
+Table 2,1,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,1,Deployment,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,1,Field action,manuscript symbol,●†,SI ST9 entry (first 70 characters),"Maximum shelter population of about 42,000; event-wide figure, not spe",same
+Table 2,2,Event and locality,manuscript,Hagibis 2019 — Nationwide,reproduced (attribution file),Hagibis 2019 — Nationwide,same
+Table 2,2,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,2,Request,manuscript,●,reproduced (attribution file),●,same
+Table 2,2,Dispatch,manuscript,●,reproduced (attribution file),●,same
+Table 2,2,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,2,Deployment,manuscript,●,reproduced (attribution file),●,same
+Table 2,2,Field action,manuscript,●,reproduced (attribution file),●,same
+Table 2,2,Relation to local impact,manuscript,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall,reproduced (attribution file),Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall,same
+Table 2,2,Event and locality,manuscript,Hagibis 2019 — Nationwide,SI ST9,Hagibis 2019 — Nationwide,same
+Table 2,2,Relation to local impact,manuscript,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall,SI ST9,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall,same
+Table 2,2,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),National (Fire and Disaster Management Agency): disaster-response head,same
+Table 2,2,Request,manuscript symbol,●,SI ST9 entry (first 70 characters),Advance request to prefectures to prepare Emergency Fire Response Team,same
+Table 2,2,Dispatch,manuscript symbol,●,SI ST9 entry (first 70 characters),Dispatch of Emergency Fire Response Teams from 14 prefectures to Miyag,same
+Table 2,2,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,2,Deployment,manuscript symbol,●,SI ST9 entry (first 70 characters),"Teams operated for six days [2019-10-13 to 2019-10-18, date only]",same
+Table 2,2,Field action,manuscript symbol,●,SI ST9 entry (first 70 characters),171 people rescued by the teams (sum of three prefectural figures; cum,same
+Table 2,3,Event and locality,manuscript,Lekima 2019 — Zhejiang province,reproduced (attribution file),Lekima 2019 — Zhejiang province,same
+Table 2,3,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,3,Request,manuscript,○,reproduced (attribution file),○,same
+Table 2,3,Dispatch,manuscript,●,reproduced (attribution file),●,same
+Table 2,3,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,3,Deployment,manuscript,○,reproduced (attribution file),○,same
+Table 2,3,Field action,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,3,Relation to local impact,manuscript,Before landfall (forward positioning); relation to impact in individual localities not established,reproduced (attribution file),Before landfall (forward positioning); relation to impact in individual localities not established,same
+Table 2,3,Event and locality,manuscript,Lekima 2019 — Zhejiang province,SI ST9,Lekima 2019 — Zhejiang province,same
+Table 2,3,Relation to local impact,manuscript,Before landfall (forward positioning); relation to impact in individual localities not established,SI ST9,Before landfall (forward positioning); relation to impact in individual localities not established,same
+Table 2,3,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),National (State Flood Control HQ) / provincial (Zhejiang Flood Control,same
+Table 2,3,Request,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,3,Dispatch,manuscript symbol,●,SI ST9 entry (first 70 characters),"Zhejiang: more than 1,000 fire and rescue personnel, 70 fire vehicles ",same
+Table 2,3,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved for Zhejiang. Context only: 48 assembly points with more th,same
+Table 2,3,Deployment,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,3,Field action,manuscript symbol,●†,SI ST9 entry (first 70 characters),"Cumulative total of 42,000 fire personnel, 6,382 rescue operations and",same
+Table 2,4,Event and locality,manuscript,Black Summer 2019–20 — Whole season (no single event-wide reference),reproduced (attribution file),Black Summer 2019–20 — Whole season (no single event-wide reference),same
+Table 2,4,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,4,Request,manuscript,○,reproduced (attribution file),○,same
+Table 2,4,Dispatch,manuscript,○,reproduced (attribution file),○,same
+Table 2,4,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,4,Deployment,manuscript,●,reproduced (attribution file),●,same
+Table 2,4,Field action,manuscript,●,reproduced (attribution file),●,same
+Table 2,4,Relation to local impact,manuscript,Unresolved,reproduced (attribution file),Unresolved,same
+Table 2,4,Event and locality,manuscript,Black Summer 2019–20 — Whole season (no single event-wide reference),SI ST9,Black Summer 2019–20 — Whole season (no single event-wide reference),same
+Table 2,4,Relation to local impact,manuscript,Unresolved,SI ST9,Unresolved,same
+Table 2,4,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),Federal (Australian Defence Force): Governor-General approved compulso,same
+Table 2,4,Request,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,4,Dispatch,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,4,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,4,Deployment,manuscript symbol,●,SI ST9 entry (first 70 characters),"Operation Bushfire Assist: 8,236 ADF personnel (including 2,556 reserv",same
+Table 2,4,Field action,manuscript symbol,●,SI ST9 entry (first 70 characters),"More than 1,100 people evacuated from Mallacoota with the help of two ",same
+Table 2,5,Event and locality,manuscript,Zhengzhou 2021 — Mountainous districts,reproduced (attribution file),Zhengzhou 2021 — Mountainous districts,same
+Table 2,5,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,5,Request,manuscript,○,reproduced (attribution file),○,same
+Table 2,5,Dispatch,manuscript,○,reproduced (attribution file),○,same
+Table 2,5,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,5,Deployment,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,5,Field action,manuscript,○,reproduced (attribution file),○,same
+Table 2,5,Relation to local impact,manuscript,Unresolved,reproduced (attribution file),Unresolved,same
+Table 2,5,Event and locality,manuscript,Zhengzhou 2021 — Mountainous districts,SI ST9,Zhengzhou 2021 — Mountainous districts,same
+Table 2,5,Relation to local impact,manuscript,Unresolved,SI ST9,Unresolved,same
+Table 2,5,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),National (PLA / armed police): PLA and armed police dispatched on the ,same
+Table 2,5,Request,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,5,Dispatch,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,5,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,5,Deployment,manuscript symbol,●†,SI ST9 entry (first 70 characters),PLA and armed police committed (time not recorded),same
+Table 2,5,Field action,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,6,Event and locality,manuscript,Zhengzhou 2021 — Urban core,reproduced (attribution file),Zhengzhou 2021 — Urban core,same
+Table 2,6,Authority,manuscript,○,reproduced (attribution file),○,same
+Table 2,6,Request,manuscript,○,reproduced (attribution file),○,same
+Table 2,6,Dispatch,manuscript,○,reproduced (attribution file),○,same
+Table 2,6,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,6,Deployment,manuscript,○,reproduced (attribution file),○,same
+Table 2,6,Field action,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,6,Relation to local impact,manuscript,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established,reproduced (attribution file),Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established,same
+Table 2,6,Event and locality,manuscript,Zhengzhou 2021 — Urban core,SI ST9,Zhengzhou 2021 — Urban core,same
+Table 2,6,Relation to local impact,manuscript,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established,SI ST9,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established,same
+Table 2,6,Authority,manuscript symbol,○,SI ST9 entry (first 70 characters),City (Zhengzhou): Unresolved,same
+Table 2,6,Request,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,6,Dispatch,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,6,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,6,Deployment,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,6,Field action,manuscript symbol,●†,SI ST9 entry (first 70 characters),"About 98,000 threatened people transferred in connection with the over",same
+Table 2,7,Event and locality,manuscript,Ahr valley 2021 — Altenahr,reproduced (attribution file),Ahr valley 2021 — Altenahr,same
+Table 2,7,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,7,Request,manuscript,●,reproduced (attribution file),●,same
+Table 2,7,Dispatch,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,7,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,7,Deployment,manuscript,○,reproduced (attribution file),○,same
+Table 2,7,Field action,manuscript,○,reproduced (attribution file),○,same
+Table 2,7,Relation to local impact,manuscript,Post-impact,reproduced (attribution file),Post-impact,same
+Table 2,7,Event and locality,manuscript,Ahr valley 2021 — Altenahr,SI ST9,Ahr valley 2021 — Altenahr,same
+Table 2,7,Relation to local impact,manuscript,Post-impact,SI ST9,Post-impact,same
+Table 2,7,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),Federal (Bundeswehr): Alarmstufe 5 enabled the request for federal for,same
+Table 2,7,Request,manuscript symbol,●,SI ST9 entry (first 70 characters),TEL alerted the district liaison command; formal request issued [21:00,same
+Table 2,7,Dispatch,manuscript symbol,●†,SI ST9 entry (first 70 characters),"Dispatched, forces en route [≤2021-07-14T23:15, exact]",same
+Table 2,7,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved for this locality (first federal forces arrived at 2021-07-,same
+Table 2,7,Deployment,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,7,Field action,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,8,Event and locality,manuscript,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,reproduced (attribution file),Ahr valley 2021 — Bad Neuenahr-Ahrweiler,same
+Table 2,8,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,8,Request,manuscript,●,reproduced (attribution file),●,same
+Table 2,8,Dispatch,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,8,Arrival,manuscript,●,reproduced (attribution file),●,same
+Table 2,8,Deployment,manuscript,●,reproduced (attribution file),●,same
+Table 2,8,Field action,manuscript,●,reproduced (attribution file),●,same
+Table 2,8,Relation to local impact,manuscript,Post-impact,reproduced (attribution file),Post-impact,same
+Table 2,8,Event and locality,manuscript,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,SI ST9,Ahr valley 2021 — Bad Neuenahr-Ahrweiler,same
+Table 2,8,Relation to local impact,manuscript,Post-impact,SI ST9,Post-impact,same
+Table 2,8,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),"Federal (Bundeswehr): Same as above [2021-07-14T22:04, exact]; separat",same
+Table 2,8,Request,manuscript symbol,●,SI ST9 entry (first 70 characters),"Same as above [21:00~22:00 / ≤23:15, approx.]; separate medical operat",same
+Table 2,8,Dispatch,manuscript symbol,●†,SI ST9 entry (first 70 characters),"Dispatched, forces en route [≤2021-07-14T23:15, exact]",same
+Table 2,8,Arrival,manuscript symbol,●,SI ST9 entry (first 70 characters),Military medical team reached the staging area in Ahrweiler [2021-07-1,same
+Table 2,8,Deployment,manuscript symbol,●,SI ST9 entry (first 70 characters),"Medical team sent to a hotel in Ahrweiler [2021-07-15, about 02:15, ap",same
+Table 2,8,Field action,manuscript symbol,●,SI ST9 entry (first 70 characters),20 people brought out with all-terrain vehicles; operation continued u,same
+Table 2,9,Event and locality,manuscript,Ahr valley 2021 — Sinzig,reproduced (attribution file),Ahr valley 2021 — Sinzig,same
+Table 2,9,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,9,Request,manuscript,●,reproduced (attribution file),●,same
+Table 2,9,Dispatch,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,9,Arrival,manuscript,●,reproduced (attribution file),●,same
+Table 2,9,Deployment,manuscript,●,reproduced (attribution file),●,same
+Table 2,9,Field action,manuscript,●,reproduced (attribution file),●,same
+Table 2,9,Relation to local impact,manuscript,Impact-overlapping,reproduced (attribution file),Impact-overlapping,same
+Table 2,9,Event and locality,manuscript,Ahr valley 2021 — Sinzig,SI ST9,Ahr valley 2021 — Sinzig,same
+Table 2,9,Relation to local impact,manuscript,Impact-overlapping,SI ST9,Impact-overlapping,same
+Table 2,9,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),Federal (Bundeswehr) / local (fire service): Same as above [2021-07-14,same
+Table 2,9,Request,manuscript symbol,●,SI ST9 entry (first 70 characters),"Same as above [21:00~22:00 / ≤23:15, approx.]",same
+Table 2,9,Dispatch,manuscript symbol,●†,SI ST9 entry (first 70 characters),"Dispatched, forces en route [≤2021-07-14T23:15, approx.]",same
+Table 2,9,Arrival,manuscript symbol,●,SI ST9 entry (first 70 characters),"Remagen fire service reached In den Ahrwiesen [2021-07-15, about 02:00",same
+Table 2,9,Deployment,manuscript symbol,●,SI ST9 entry (first 70 characters),"Fire-service evacuation task [2021-07-15T02:00, approx.]",same
+Table 2,9,Field action,manuscript symbol,●,SI ST9 entry (first 70 characters),"About 500 people evacuated (Sportplatz, Grüner Weg, Am Teich, Kripper ",same
+Table 2,10,Event and locality,manuscript,BC heat dome 2021 — British Columbia,reproduced (attribution file),BC heat dome 2021 — British Columbia,same
+Table 2,10,Authority,manuscript,○,reproduced (attribution file),○,same
+Table 2,10,Request,manuscript,○,reproduced (attribution file),○,same
+Table 2,10,Dispatch,manuscript,○,reproduced (attribution file),○,same
+Table 2,10,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,10,Deployment,manuscript,●,reproduced (attribution file),●,same
+Table 2,10,Field action,manuscript,○,reproduced (attribution file),○,same
+Table 2,10,Relation to local impact,manuscript,Impact-overlapping,reproduced (attribution file),Impact-overlapping,same
+Table 2,10,Event and locality,manuscript,BC heat dome 2021 — British Columbia,SI ST9,BC heat dome 2021 — British Columbia,same
+Table 2,10,Relation to local impact,manuscript,Impact-overlapping,SI ST9,Impact-overlapping,same
+Table 2,10,Authority,manuscript symbol,○,SI ST9 entry (first 70 characters),Health system (PHSA / BC Emergency Health Services): Unresolved,same
+Table 2,10,Request,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,10,Dispatch,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,10,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,10,Deployment,manuscript symbol,●,SI ST9 entry (first 70 characters),PHSA 24/7 emergency coordination centre activated; BCEHS managers prov,same
+Table 2,10,Field action,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,11,Event and locality,manuscript,Osong 2023 — Gungpyeong 2 underpass,reproduced (attribution file),Osong 2023 — Gungpyeong 2 underpass,same
+Table 2,11,Authority,manuscript,○,reproduced (attribution file),○,same
+Table 2,11,Request,manuscript,○,reproduced (attribution file),○,same
+Table 2,11,Dispatch,manuscript,○,reproduced (attribution file),○,same
+Table 2,11,Arrival,manuscript,●,reproduced (attribution file),●,same
+Table 2,11,Deployment,manuscript,○,reproduced (attribution file),○,same
+Table 2,11,Field action,manuscript,●,reproduced (attribution file),●,same
+Table 2,11,Relation to local impact,manuscript,Unresolved,reproduced (attribution file),Unresolved,same
+Table 2,11,Event and locality,manuscript,Osong 2023 — Gungpyeong 2 underpass,SI ST9,Osong 2023 — Gungpyeong 2 underpass,same
+Table 2,11,Relation to local impact,manuscript,Unresolved,SI ST9,Unresolved,same
+Table 2,11,Authority,manuscript symbol,○,SI ST9 entry (first 70 characters),Provincial (Chungcheongbuk-do) / municipal (Cheongju): Unresolved,same
+Table 2,11,Request,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,11,Dispatch,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,11,Arrival,manuscript symbol,●,SI ST9 entry (first 70 characters),Chungbuk Fire Headquarters responded to the overflow site; the only ag,same
+Table 2,11,Deployment,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,11,Field action,manuscript symbol,●,SI ST9 entry (first 70 characters),Nine people rescued (time and scale not recorded),same
+Table 2,12,Event and locality,manuscript,Maui 2023 — Lahaina,reproduced (attribution file),Maui 2023 — Lahaina,same
+Table 2,12,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,12,Request,manuscript,○,reproduced (attribution file),○,same
+Table 2,12,Dispatch,manuscript,○,reproduced (attribution file),○,same
+Table 2,12,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,12,Deployment,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,12,Field action,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,12,Relation to local impact,manuscript,Post-impact,reproduced (attribution file),Post-impact,same
+Table 2,12,Event and locality,manuscript,Maui 2023 — Lahaina,SI ST9,Maui 2023 — Lahaina,same
+Table 2,12,Relation to local impact,manuscript,Post-impact,SI ST9,Post-impact,same
+Table 2,12,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),State (Hawaii) / county (Maui): State emergency proclamation (Acting G,same
+Table 2,12,Request,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,12,Dispatch,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,12,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,12,Deployment,manuscript symbol,●†,SI ST9 entry (first 70 characters),Actual mobilisation of about 50 Hawaii National Guard personnel [2023-,same
+Table 2,12,Field action,manuscript symbol,●†,SI ST9 entry (first 70 characters),"National Guard support to search and recovery documented [2023-08-10, ",same
+Table 2,13,Event and locality,manuscript,Valencia 2024 — Utiel-Requena,reproduced (attribution file),Valencia 2024 — Utiel-Requena,same
+Table 2,13,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,13,Request,manuscript,●,reproduced (attribution file),●,same
+Table 2,13,Dispatch,manuscript,●,reproduced (attribution file),●,same
+Table 2,13,Arrival,manuscript,●,reproduced (attribution file),●,same
+Table 2,13,Deployment,manuscript,○,reproduced (attribution file),○,same
+Table 2,13,Field action,manuscript,●,reproduced (attribution file),●,same
+Table 2,13,Relation to local impact,manuscript,Post-impact,reproduced (attribution file),Post-impact,same
+Table 2,13,Event and locality,manuscript,Valencia 2024 — Utiel-Requena,SI ST9,Valencia 2024 — Utiel-Requena,same
+Table 2,13,Relation to local impact,manuscript,Post-impact,SI ST9,Post-impact,same
+Table 2,13,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),National (Military Emergency Unit): UME activated for Utiel-Requena [2,same
+Table 2,13,Request,manuscript symbol,●,SI ST9 entry (first 70 characters),Request by the regional government [2024-10-29T15:41; received 15:45; ,same
+Table 2,13,Dispatch,manuscript symbol,●,SI ST9 entry (first 70 characters),Reconnaissance element ordered at 15:28 and departed at 15:41; interve,same
+Table 2,13,Arrival,manuscript symbol,●,SI ST9 entry (first 70 characters),"Arrival on site [2024-10-29T17:35, exact]",same
+Table 2,13,Deployment,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,13,Field action,manuscript symbol,●,SI ST9 entry (first 70 characters),"First rescues [2024-10-29T17:55, exact]",same
+Table 2,14,Event and locality,manuscript,Valencia 2024 — Poyo / L'Horta Sud,reproduced (attribution file),Valencia 2024 — Poyo / L'Horta Sud,same
+Table 2,14,Authority,manuscript,●†,reproduced (attribution file),●†,same
+Table 2,14,Request,manuscript,●,reproduced (attribution file),●,same
+Table 2,14,Dispatch,manuscript,○,reproduced (attribution file),○,same
+Table 2,14,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,14,Deployment,manuscript,○,reproduced (attribution file),○,same
+Table 2,14,Field action,manuscript,○,reproduced (attribution file),○,same
+Table 2,14,Relation to local impact,manuscript,Unresolved,reproduced (attribution file),Unresolved,same
+Table 2,14,Event and locality,manuscript,Valencia 2024 — Poyo / L'Horta Sud,SI ST9,Valencia 2024 — Poyo / L'Horta Sud,same
+Table 2,14,Relation to local impact,manuscript,Unresolved,SI ST9,Unresolved,same
+Table 2,14,Authority,manuscript symbol,●†,SI ST9 entry (first 70 characters),National (Military Emergency Unit): readiness orders as above; activat,same
+Table 2,14,Request,manuscript symbol,●,SI ST9 entry (first 70 characters),"Province-wide request for UME activation [2024-10-29T20:36, exact]; no",same
+Table 2,14,Dispatch,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,14,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,14,Deployment,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,14,Field action,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,15,Event and locality,manuscript,Blatten 2025 — Blatten,reproduced (attribution file),Blatten 2025 — Blatten,same
+Table 2,15,Authority,manuscript,●,reproduced (attribution file),●,same
+Table 2,15,Request,manuscript,●,reproduced (attribution file),●,same
+Table 2,15,Dispatch,manuscript,○,reproduced (attribution file),○,same
+Table 2,15,Arrival,manuscript,○,reproduced (attribution file),○,same
+Table 2,15,Deployment,manuscript,●,reproduced (attribution file),●,same
+Table 2,15,Field action,manuscript,●,reproduced (attribution file),●,same
+Table 2,15,Relation to local impact,manuscript,Unresolved,reproduced (attribution file),Unresolved,same
+Table 2,15,Event and locality,manuscript,Blatten 2025 — Blatten,SI ST9,Blatten 2025 — Blatten,same
+Table 2,15,Relation to local impact,manuscript,Unresolved,SI ST9,Unresolved,same
+Table 2,15,Authority,manuscript symbol,●,SI ST9 entry (first 70 characters),Cantonal (Valais) / federal (Swiss Armed Forces): Declaration of a spe,same
+Table 2,15,Request,manuscript symbol,●,SI ST9 entry (first 70 characters),"Canton requested military support after the collapse: pumps, debris-re",same
+Table 2,15,Dispatch,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved (no departure time in official sources),same
+Table 2,15,Arrival,manuscript symbol,○,SI ST9 entry (first 70 characters),Unresolved,same
+Table 2,15,Deployment,manuscript symbol,●,SI ST9 entry (first 70 characters),"Civil protection personnel deployed [2025-05-28, date only]; military ",same
+Table 2,15,Field action,manuscript symbol,●,SI ST9 entry (first 70 characters),Cantonal command structure conducted situation assessment; police-led ,same
+Table 2,7,Relation to local impact,manuscript,Post-impact,SD1 P2_temporal_relation,POST,same
+Table 2,8,Relation to local impact,manuscript,Post-impact,SD1 P2_temporal_relation,POST,same
+Table 2,9,Relation to local impact,manuscript,Impact-overlapping,SD1 P2_temporal_relation,IMPACT_OVERLAP,same
+Table 2,13,Relation to local impact,manuscript,Post-impact,SD1 P2_temporal_relation,POST,same
+Table 2,14,Relation to local impact,manuscript,Unresolved,SD1 P2_temporal_relation,UNRESOLVED,same
+Table 2,3,Relation to local impact,manuscript,Before landfall (forward positioning); relation to impact in individual localities not established,SD1 P2_temporal_relation,PRE relative to landfall (forward positioning); relation to impact in individual localities not established,same (code PRE written out)
+Table 2,4,Relation to local impact,manuscript,Unresolved,SD1 P2_temporal_relation,UNRESOLVED,same
+Table 2,12,Relation to local impact,manuscript,Post-impact,SD1 P2_temporal_relation,POST,same
+Table 2,5,Relation to local impact,manuscript,Unresolved,SD1 P2_temporal_relation,UNRESOLVED,same
+Table 2,6,Relation to local impact,manuscript,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established,SD1 P2_temporal_relation,Advance transfer reported for the Guojiazui sub-unit; completion before overtopping not established,same
+Table 2,1,Relation to local impact,manuscript,Unresolved,SD1 P2_temporal_relation,UNRESOLVED,same
+Table 2,2,Relation to local impact,manuscript,Pre-impact relative to landfall for the headquarters escalation only; dispatch requests follow landfall,SD1 P2_temporal_relation,PRE relative to landfall for the headquarters escalation only; dispatch requests follow landfall,same (code PRE written out)
+Table 2,10,Relation to local impact,manuscript,Impact-overlapping,SD1 P2_temporal_relation,IMPACT_OVERLAP,same
+Table 2,11,Relation to local impact,manuscript,Unresolved,SD1 P2_temporal_relation,UNRESOLVED,same
+Table 2,15,Relation to local impact,manuscript,Unresolved,SD1 P2_temporal_relation,UNRESOLVED,same

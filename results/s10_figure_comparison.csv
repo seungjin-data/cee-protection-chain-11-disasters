@@ -1,0 +1,5 @@
+figure,size_new,size_reference,percent_pixels_differing,result
+Fig1,"(1081, 886)","(1081, 886)",0.0000,identical at 150 dpi
+Fig2,"(1081, 952)","(1081, 952)",0.0000,identical at 150 dpi
+Fig3,"(1081, 1385)","(1081, 1385)",0.0000,identical at 150 dpi
+Fig4,"(1081, 747)","(1081, 747)",0.0000,identical at 150 dpi

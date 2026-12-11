@@ -1,0 +1,13 @@
+version,stage,OBSERVED,VERIFIED_0,UNRESOLVED
+submitted,S1,10,0,1
+submitted,S2,10,0,1
+submitted,S3,10,0,1
+submitted,S4,9,1,1
+submitted,S5,7,0,4
+submitted,all 55 cells,46,1,8
+corrected,S1,11,0,0
+corrected,S2,10,0,1
+corrected,S3,11,0,0
+corrected,S4,10,1,0
+corrected,S5,8,0,3
+corrected,all 55 cells,50,1,4

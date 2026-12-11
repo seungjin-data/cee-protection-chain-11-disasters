@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.740157pt" height="456.661417pt" viewBox="0 0 518.740157 456.661417" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>scripts/figures/fig2.py</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 456.661417 
+L 518.740157 456.661417 
+L 518.740157 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 5.669291 18.141732 
+L 137.19685 18.141732 
+L 147.401575 45.92126 
+L 137.19685 73.700787 
+L 5.669291 73.700787 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #dce6ef"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 149.669291 18.141732 
+L 312.377953 18.141732 
+L 322.582677 45.92126 
+L 312.377953 73.700787 
+L 149.669291 73.700787 
+L 159.874016 45.92126 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #c3d3e2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 324.850394 18.141732 
+L 428.031496 18.141732 
+L 438.23622 45.92126 
+L 428.031496 73.700787 
+L 324.850394 73.700787 
+L 335.055118 45.92126 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #a9c0d5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 449.007874 32.88189 
+L 510.80315 32.88189 
+Q 513.070866 32.88189 513.070866 35.149606 
+L 513.070866 56.692913 
+Q 513.070866 58.96063 510.80315 58.96063 
+L 449.007874 58.96063 
+Q 446.740157 58.96063 446.740157 56.692913 
+L 446.740157 35.149606 
+Q 446.740157 32.88189 449.007874 32.88189 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #2f4f6f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 5.669291 132.661417 
+L 259.370079 132.661417 
+L 259.370079 165.803507 
+L 5.669291 165.803507 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #2f4f6f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 5.669291 171.091973 
+L 259.370079 171.091973 
+L 259.370079 204.234062 
+L 5.669291 204.234062 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #4a6a88"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 5.669291 209.522528 
+L 259.370079 209.522528 
+L 259.370079 242.664617 
+L 5.669291 242.664617 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #b7c7d6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 7.370079 247.953083 
+L 257.669291 247.953083 
+Q 259.370079 247.953083 259.370079 249.653871 
+L 259.370079 281.059729 
+Q 259.370079 282.760517 257.669291 282.760517 
+L 7.370079 282.760517 
+Q 5.669291 282.760517 5.669291 281.059729 
+L 5.669291 249.653871 
+Q 5.669291 247.953083 7.370079 247.953083 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #ffffff; stroke-dasharray: 2,1.4; stroke-dashoffset: 0; stroke: #4d4d4d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 20.976378 341.459099 
+C 24.735162 341.459099 28.340502 342.95248 30.998364 345.610342 
+C 33.656226 348.268203 35.149606 351.873543 35.149606 355.632328 
+C 35.149606 359.391112 33.656226 362.996452 30.998364 365.654313 
+C 28.340502 368.312175 24.735162 369.805556 20.976378 369.805556 
+C 17.217594 369.805556 13.612254 368.312175 10.954392 365.654313 
+C 8.29653 362.996452 6.80315 359.391112 6.80315 355.632328 
+C 6.80315 351.873543 8.29653 348.268203 10.954392 345.610342 
+C 13.612254 342.95248 17.217594 341.459099 20.976378 341.459099 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #ffffff; stroke: #2f4f6f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 67.748031 341.459099 
+C 71.506816 341.459099 75.112156 342.95248 77.770017 345.610342 
+C 80.427879 348.268203 81.92126 351.873543 81.92126 355.632328 
+C 81.92126 359.391112 80.427879 362.996452 77.770017 365.654313 
+C 75.112156 368.312175 71.506816 369.805556 67.748031 369.805556 
+C 63.989247 369.805556 60.383907 368.312175 57.726046 365.654313 
+C 55.068184 362.996452 53.574803 359.391112 53.574803 355.632328 
+C 53.574803 351.873543 55.068184 348.268203 57.726046 345.610342 
+C 60.383907 342.95248 63.989247 341.459099 67.748031 341.459099 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #ffffff; stroke: #2f4f6f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 114.519685 341.459099 
+C 118.278469 341.459099 121.883809 342.95248 124.541671 345.610342 
+C 127.199533 348.268203 128.692913 351.873543 128.692913 355.632328 
+C 128.692913 359.391112 127.199533 362.996452 124.541671 365.654313 
+C 121.883809 368.312175 118.278469 369.805556 114.519685 369.805556 
+C 110.760901 369.805556 107.155561 368.312175 104.497699 365.654313 
+C 101.839837 362.996452 100.346457 359.391112 100.346457 355.632328 
+C 100.346457 351.873543 101.839837 348.268203 104.497699 345.610342 
+C 107.155561 342.95248 110.760901 341.459099 114.519685 341.459099 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #ffffff; stroke: #2f4f6f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 5.669291 398.081361 
+L 161.574803 398.081361 
+L 161.574803 412.821518 
+L 5.669291 412.821518 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #0072b2; stroke: #4d4d4d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 185.669291 344.293745 
+L 259.370079 344.293745 
+L 259.370079 366.97091 
+L 185.669291 366.97091 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #eceff1; stroke: #4d4d4d; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 273.543307 142.299213 
+L 513.070866 142.299213 
+L 513.070866 154.093858 
+L 273.543307 154.093858 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #f3f5f7"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 273.543307 165.888504 
+L 513.070866 165.888504 
+L 513.070866 186.64315 
+L 273.543307 186.64315 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #f3f5f7"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 273.543307 198.832126 
+L 513.070866 198.832126 
+L 513.070866 237.506772 
+L 273.543307 237.506772 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #f3f5f7"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 273.543307 249.301417 
+L 513.070866 249.301417 
+L 513.070866 261.096063 
+L 273.543307 261.096063 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #f3f5f7"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 273.543307 285.079685 
+L 513.070866 285.079685 
+L 513.070866 296.874331 
+L 273.543307 296.874331 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #f3f5f7"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 346.677165 285.788346 
+L 427.181102 285.788346 
+L 427.181102 296.165669 
+L 346.677165 296.165669 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 431.716535 285.788346 
+L 512.220472 285.788346 
+L 512.220472 296.165669 
+L 431.716535 296.165669 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #eceff1"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 273.543307 320.857953 
+L 513.070866 320.857953 
+L 513.070866 341.612598 
+L 273.543307 341.612598 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #f3f5f7"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 273.543307 365.59622 
+L 513.070866 365.59622 
+L 513.070866 377.390866 
+L 273.543307 377.390866 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #f3f5f7"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 273.543307 389.185512 
+L 513.070866 389.185512 
+L 513.070866 427.860157 
+L 273.543307 427.860157 
+z
+" clip-path="url(#p1f6ad828f4)" style="fill: #f3f5f7"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 20.976378 369.805556 
+L 20.976378 378.309493 
+" clip-path="url(#p1f6ad828f4)" style="fill: none; stroke: #4d4d4d"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 67.748031 369.805556 
+L 67.748031 378.309493 
+" clip-path="url(#p1f6ad828f4)" style="fill: none; stroke: #4d4d4d"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 114.519685 369.805556 
+L 114.519685 378.309493 
+" clip-path="url(#p1f6ad828f4)" style="fill: none; stroke: #4d4d4d"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 20.976378 378.309493 
+L 114.519685 378.309493 
+" clip-path="url(#p1f6ad828f4)" style="fill: none; stroke: #4d4d4d"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 273.543307 130.677165 
+L 513.070866 130.677165 
+" clip-path="url(#p1f6ad828f4)" style="fill: none; stroke: #1a1a1a"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 273.543307 429.560945 
+L 513.070866 429.560945 
+" clip-path="url(#p1f6ad828f4)" style="fill: none; stroke: #1a1a1a"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="2.834646" y="8.59089" transform="rotate(-0 2.834646 8.59089)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="14.740157" y="8.59089" transform="rotate(-0 14.740157 8.59089)">Event selection</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="10.771654" y="29.567267" transform="rotate(-0 10.771654 29.567267)">1  Set the period</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="10.771654" y="40.90585" transform="rotate(-0 10.771654 40.90585)">Major disasters after 2015, the</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="10.771654" y="49.705147" transform="rotate(-0 10.771654 49.705147)">period set by the adoption of the</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="10.771654" y="58.504444" transform="rotate(-0 10.771654 58.504444)">Sendai Framework (Target G)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="163.84252" y="29.567267" transform="rotate(-0 163.84252 29.567267)">2  Require official records</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="163.84252" y="40.90585" transform="rotate(-0 163.84252 40.90585)">Major disasters of different hazard types,</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="163.84252" y="49.705147" transform="rotate(-0 163.84252 49.705147)">purposively selected in jurisdictions with</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="163.84252" y="58.504444" transform="rotate(-0 163.84252 58.504444)">operating early-warning arrangements</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="163.84252" y="67.303741" transform="rotate(-0 163.84252 67.303741)">and official event-time records</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="339.023622" y="29.567267" transform="rotate(-0 339.023622 29.567267)">3  Analyse each event</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="339.023622" y="40.90585" transform="rotate(-0 339.023622 40.90585)">Each event analysed</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="339.023622" y="49.705147" transform="rotate(-0 339.023622 49.705147)">individually under the</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="339.023622" y="58.504444" transform="rotate(-0 339.023622 58.504444)">frozen evidence rules</text>
+   </g>
+   <g id="patch_25">
+    <path d="M 439.370079 45.92126 
+Q 443.055118 45.92126 445.622123 45.92126 
+" style="fill: none; stroke: #4d4d4d; stroke-linecap: round"/>
+    <path d="M 442.822123 44.52126 
+L 445.622123 45.92126 
+L 442.822123 47.32126 
+z
+" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #ffffff" x="479.905512" y="43.546418" transform="rotate(-0 479.905512 43.546418)">11 events</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #ffffff" x="479.905512" y="53.94522" transform="rotate(-0 479.905512 53.94522)">2018–2025</text>
+   </g>
+   <g id="text_18">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="5.669291" y="85.126323" transform="rotate(-0 5.669291 85.126323)">Not selection criteria: Early Warnings for All (used to position the findings) and national income.</text>
+   </g>
+   <g id="text_19">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="5.669291" y="93.925619" transform="rotate(-0 5.669291 93.925619)">Requiring official records biases the set towards jurisdictions that publish detailed investigations.</text>
+   </g>
+   <g id="text_20">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #5e5e5e" x="513.070866" y="85.126323" transform="rotate(-0 513.070866 85.126323)">Supplementary Table 5</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="2.834646" y="110.638134" transform="rotate(-0 2.834646 110.638134)">b</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="14.740157" y="110.638134" transform="rotate(-0 14.740157 110.638134)">Evidence collection</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="5.669291" y="128.779866" transform="rotate(-0 5.669291 128.779866)">Source hierarchy</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #ffffff" x="13.606299" y="151.302774" transform="rotate(-0 13.606299 151.302774)">1</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #ffffff" x="21.543307" y="151.969493" transform="rotate(-0 21.543307 151.969493)">Official investigations; prosecutorial and parliamentary inquiries</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #ffffff" x="13.606299" y="189.73333" transform="rotate(-0 13.606299 189.73333)">2</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #ffffff" x="21.543307" y="185.680049" transform="rotate(-0 21.543307 185.680049)">Official disaster-management, local-government and</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #ffffff" x="21.543307" y="194.479345" transform="rotate(-0 21.543307 194.479345)">scientific-agency chronologies</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1a1a1a" x="13.606299" y="228.163885" transform="rotate(-0 13.606299 228.163885)">3</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="21.543307" y="228.830604" transform="rotate(-0 21.543307 228.830604)">Peer-reviewed event reconstructions</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="11.338583" y="263.373831" transform="rotate(-0 11.338583 263.373831)">News: only for missing timestamps or to find primary sources;</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="11.338583" y="272.173128" transform="rotate(-0 11.338583 272.173128)">never alone</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="5.669291" y="317.067412" transform="rotate(-0 5.669291 317.067412)">Stopping rule, as designed: at most three high-quality source</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="5.669291" y="325.866709" transform="rotate(-0 5.669291 325.866709)">routes per focal variable</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1a1a1a" x="20.976378" y="354.58453" transform="rotate(-0 20.976378 354.58453)">Route</text>
+   </g>
+   <g id="text_36">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1a1a1a" x="20.976378" y="362.521538" transform="rotate(-0 20.976378 362.521538)">1</text>
+   </g>
+   <g id="patch_26">
+    <path d="M 35.149606 355.632328 
+Q 44.362205 355.632328 52.456769 355.632328 
+" style="fill: none; stroke: #4d4d4d; stroke-linecap: round"/>
+    <path d="M 49.656769 354.232328 
+L 52.456769 355.632328 
+L 49.656769 357.032328 
+z
+" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-linecap: round"/>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1a1a1a" x="67.748031" y="354.58453" transform="rotate(-0 67.748031 354.58453)">Route</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1a1a1a" x="67.748031" y="362.521538" transform="rotate(-0 67.748031 362.521538)">2</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 81.92126 355.632328 
+Q 91.133858 355.632328 99.228423 355.632328 
+" style="fill: none; stroke: #4d4d4d; stroke-linecap: round"/>
+    <path d="M 96.428423 354.232328 
+L 99.228423 355.632328 
+L 96.428423 357.032328 
+z
+" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-linecap: round"/>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1a1a1a" x="114.519685" y="354.58453" transform="rotate(-0 114.519685 354.58453)">Route</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #1a1a1a" x="114.519685" y="362.521538" transform="rotate(-0 114.519685 362.521538)">3</text>
+   </g>
+   <g id="patch_28">
+    <path d="M 67.748031 378.309493 
+Q 67.748031 388.195427 67.748031 396.963327 
+" style="fill: none; stroke: #4d4d4d; stroke-linecap: round"/>
+    <path d="M 69.148031 394.163327 
+L 67.748031 396.963327 
+L 66.348031 394.163327 
+z
+" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-linecap: round"/>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="70.582677" y="390.265739" transform="rotate(-0 70.582677 390.265739)">resolved at any route</text>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #ffffff" x="83.622047" y="407.521752" transform="rotate(-0 83.622047 407.521752)">Value recorded with source and basis</text>
+   </g>
+   <g id="patch_29">
+    <path d="M 128.692913 355.632328 
+Q 157.181102 355.632328 184.551257 355.632328 
+" style="fill: none; stroke: #4d4d4d; stroke-linecap: round"/>
+    <path d="M 181.751257 354.232328 
+L 184.551257 355.632328 
+L 181.751257 357.032328 
+z
+" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-linecap: round"/>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #5e5e5e" x="157.181102" y="352.883742" transform="rotate(-0 157.181102 352.883742)">not resolved</text>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; fill: #1a1a1a" transform="translate(198.51156 354.362406)">Recorded as</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; fill: #1a1a1a" transform="translate(200.735935 362.620999)">Unresolved</text>
+   </g>
+   <g id="text_45">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="185.669291" y="377.262587" transform="rotate(-0 185.669291 377.262587)">Not filled from</text>
+   </g>
+   <g id="text_46">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="185.669291" y="386.061884" transform="rotate(-0 185.669291 386.061884)">casualties,</text>
+   </g>
+   <g id="text_47">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="185.669291" y="394.861181" transform="rotate(-0 185.669291 394.861181)">interpolation or</text>
+   </g>
+   <g id="text_48">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="185.669291" y="403.660478" transform="rotate(-0 185.669291 403.660478)">weaker sources.</text>
+   </g>
+   <g id="text_49">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="5.669291" y="432.113409" transform="rotate(-0 5.669291 432.113409)">Application recorded for some variables only, so equal search effort</text>
+   </g>
+   <g id="text_50">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="5.669291" y="440.912706" transform="rotate(-0 5.669291 440.912706)">across events cannot be shown; the search for unresolved stages was</text>
+   </g>
+   <g id="text_51">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="5.669291" y="449.712003" transform="rotate(-0 5.669291 449.712003)">closed at the data lock (Methods).</text>
+   </g>
+   <g id="text_52">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="270.708661" y="110.638134" transform="rotate(-0 270.708661 110.638134)">c</text>
+   </g>
+   <g id="text_53">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="282.614173" y="110.638134" transform="rotate(-0 282.614173 110.638134)">Recording in the frozen 14-field schema</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="128.779866" transform="rotate(-0 348.094488 128.779866)">Record 1</text>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="128.779866" transform="rotate(-0 433.133858 128.779866)">Record 2</text>
+   </g>
+   <g id="text_56">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #2f4f6f" x="274.677165" y="140.260181" transform="rotate(-0 274.677165 140.260181)">UNIT</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="151.173567" transform="rotate(-0 275.244094 151.173567)">event_id</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="151.173567" transform="rotate(-0 348.094488 151.173567)">AHR2021</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="151.173567" transform="rotate(-0 433.133858 151.173567)">AHR2021</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="162.968212" transform="rotate(-0 275.244094 162.968212)">sub_unit</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="162.968212" transform="rotate(-0 348.094488 162.968212)">LEBENSHILFE</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="162.968212" transform="rotate(-0 433.133858 162.968212)">LEBENSHILFE</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="174.762858" transform="rotate(-0 275.244094 174.762858)">variable</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="174.762858" transform="rotate(-0 348.094488 174.762858)">protective_action_</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="183.114733" transform="rotate(-0 348.094488 183.114733)">street_planned</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="174.762858" transform="rotate(-0 433.133858 174.762858)">protective_action_</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="183.114733" transform="rotate(-0 433.133858 183.114733)">street_executed</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #2f4f6f" x="274.677165" y="196.793094" transform="rotate(-0 274.677165 196.793094)">VALUE AND TIME</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="207.70648" transform="rotate(-0 275.244094 207.70648)">value</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="207.70648" transform="rotate(-0 348.094488 207.70648)">Evacuation plan</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="216.058355" transform="rotate(-0 348.094488 216.058355)">included In den</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="224.41023" transform="rotate(-0 348.094488 224.41023)">Ahrwiesen and</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="232.762105" transform="rotate(-0 348.094488 232.762105)">Pestalozzistrasse</text>
+   </g>
+   <g id="text_74">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="433.133858" y="207.70648" transform="rotate(-0 433.133858 207.70648)">(empty)</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="246.381126" transform="rotate(-0 275.244094 246.381126)">time_start</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="246.381126" transform="rotate(-0 348.094488 246.381126)">2021-07-14T22:39</text>
+   </g>
+   <g id="text_77">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="433.133858" y="246.381126" transform="rotate(-0 433.133858 246.381126)">(empty)</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="258.175771" transform="rotate(-0 275.244094 258.175771)">time_end</text>
+   </g>
+   <g id="text_79">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="348.094488" y="258.175771" transform="rotate(-0 348.094488 258.175771)">(empty)</text>
+   </g>
+   <g id="text_80">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="433.133858" y="258.175771" transform="rotate(-0 433.133858 258.175771)">(empty)</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="269.970417" transform="rotate(-0 275.244094 269.970417)">time_precision</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="269.970417" transform="rotate(-0 348.094488 269.970417)">APPROXIMATE</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="269.970417" transform="rotate(-0 433.133858 269.970417)">UNKNOWN</text>
+   </g>
+   <g id="text_84">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #2f4f6f" x="274.677165" y="283.040653" transform="rotate(-0 274.677165 283.040653)">STATUS</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="293.954039" transform="rotate(-0 275.244094 293.954039)">evidence_status</text>
+   </g>
+   <g id="text_86">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #ffffff" x="348.094488" y="293.954039" transform="rotate(-0 348.094488 293.954039)">OBSERVED</text>
+   </g>
+   <g id="text_87">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="293.954039" transform="rotate(-0 433.133858 293.954039)">UNRESOLVED</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="305.748685" transform="rotate(-0 275.244094 305.748685)">execution_state</text>
+   </g>
+   <g id="text_89">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="305.748685" transform="rotate(-0 348.094488 305.748685)">PLANNED</text>
+   </g>
+   <g id="text_90">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="305.748685" transform="rotate(-0 433.133858 305.748685)">UNRESOLVED</text>
+   </g>
+   <g id="text_91">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #2f4f6f" x="274.677165" y="318.818921" transform="rotate(-0 274.677165 318.818921)">ACTION CONTENT</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="329.732307" transform="rotate(-0 275.244094 329.732307)">actionability_scope</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="329.732307" transform="rotate(-0 348.094488 329.732307)">HORIZONTAL_</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="338.084182" transform="rotate(-0 348.094488 338.084182)">EVACUATION</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="329.732307" transform="rotate(-0 433.133858 329.732307)">HORIZONTAL_</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="338.084182" transform="rotate(-0 433.133858 338.084182)">EVACUATION</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="350.486953" transform="rotate(-0 275.244094 350.486953)">directive_strength</text>
+   </g>
+   <g id="text_98">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="348.094488" y="350.486953" transform="rotate(-0 348.094488 350.486953)">(empty)</text>
+   </g>
+   <g id="text_99">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #5e5e5e" x="433.133858" y="350.486953" transform="rotate(-0 433.133858 350.486953)">(empty)</text>
+   </g>
+   <g id="text_100">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #2f4f6f" x="274.677165" y="363.557189" transform="rotate(-0 274.677165 363.557189)">PROVENANCE</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="374.470575" transform="rotate(-0 275.244094 374.470575)">source_id</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="374.470575" transform="rotate(-0 348.094488 374.470575)">DE-GSTA-20251027</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="374.470575" transform="rotate(-0 433.133858 374.470575)">DE-GSTA-20251027</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="386.26522" transform="rotate(-0 275.244094 386.26522)">source_section</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="386.26522" transform="rotate(-0 348.094488 386.26522)">IV.4.b</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="386.26522" transform="rotate(-0 433.133858 386.26522)">IV.4.b|V</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="275.244094" y="398.059866" transform="rotate(-0 275.244094 398.059866)">exact_basis</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="398.059866" transform="rotate(-0 348.094488 398.059866)">The facility location</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="406.411741" transform="rotate(-0 348.094488 406.411741)">was included among</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="414.763616" transform="rotate(-0 348.094488 414.763616)">streets in the</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="348.094488" y="423.115491" transform="rotate(-0 348.094488 423.115491)">evacuation plan</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="398.059866" transform="rotate(-0 433.133858 398.059866)">Execution of</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="406.411741" transform="rotate(-0 433.133858 406.411741)">evacuation on that</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="433.133858" y="414.763616" transform="rotate(-0 433.133858 414.763616)">street is not stated</text>
+   </g>
+   <g id="text_115">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #1a1a1a" x="273.543307" y="439.852622" transform="rotate(-0 273.543307 439.852622)">Plan observed, execution unresolved: two separate fields.</text>
+   </g>
+   <g id="text_116">
+    <text style="font-style: italic; font-size: 8px; font-family: 'Liberation Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #5e5e5e" x="513.070866" y="450.993409" transform="rotate(-0 513.070866 450.993409)">Rows as deposited in Supplementary Data 3</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1f6ad828f4">
+   <rect x="0" y="0" width="518.740157" height="456.661417"/>
+  </clipPath>
+ </defs>
+</svg>

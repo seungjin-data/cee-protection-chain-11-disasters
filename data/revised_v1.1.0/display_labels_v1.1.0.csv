@@ -1,0 +1,12 @@
+event_id,event_label,hazard_label,break_label
+WJAPAN2018,West Japan 2018,Rainfall flood and landslide,S4 to S5 conversion
+HAGIBIS2019,Hagibis 2019,Typhoon and river flood,No break assigned
+LEKIMA2019,Lekima 2019,Typhoon,No break assigned
+BLACKSUMMER2019,Black Summer 2019–20,Wildfire season,No break assigned
+ZHENGZHOU2021,Zhengzhou 2021,Extreme urban rainfall,S3 activation delay; secondary S4 execution
+AHR2021,Ahr valley 2021,Flash flood,S4 protective-action specification
+BCHEAT2021,BC heat dome 2021,Extreme heat,No break assigned
+OSONG2023,Osong 2023,Underpass inundation,S4 protective-action execution
+MAUI2023,Maui 2023,Wind-driven wildfire,S2 authoritative public warning; secondary S4 to S5 conversion
+VALENCIA2024,Valencia 2024,Extreme rainfall and flash flood,No break assigned
+BLATTEN2025,Blatten 2025,Rock-glacier collapse,Connected chain

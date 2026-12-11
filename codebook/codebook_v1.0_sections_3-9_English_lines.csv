@@ -1,0 +1,111 @@
+section,line,english
+s.3,1,3. evidence_status — three permitted values
+s.3,2,OBSERVED     the action or state is confirmed in official material
+s.3,3,VERIFIED_0   a complete observation window and official material confirm that the action did not take place
+s.3,4,UNRESOLVED   cannot be determined from the present material
+s.3,5,Rules:
+s.3,6,- PROVISIONAL is not used as an evidence_status. Estimates are handled as derived values at the analysis stage.
+s.3,7,- not observed ≠ no action. UNRESOLVED is not coded as 0.
+s.3,8,- Non-conversion is not claimed without a closed observation window.
+s.3,9,"- Provenance is also recorded for UNRESOLVED. Fill source_id and source_section or search_scope, and state in exact_basis what was checked. This is not changed to VERIFIED_0."
+s.4,1,4. Time fields
+s.4,2,time_start
+s.4,3,time_end        only for intervals
+s.4,4,time_precision  one of the six values below
+s.4,5,time_precision:
+s.4,6,EXACT        minute stated
+s.4,7,WINDOW       interval with stated start and end
+s.4,8,APPROXIMATE  approximate expression such as about / gegen / etwa
+s.4,9,DATE_ONLY    date only
+s.4,10,ORDER_ONLY   no time; only the order is established
+s.4,11,UNKNOWN      no time information
+s.5,1,5. Three separate information times
+s.5,2,Not merged into one timestamp.
+s.5,3,T_source     time the forecasting or monitoring body produced the information
+s.5,4,T_authority  time the responsible administrative or executing body received the information
+s.5,5,T_public     time the information actually reached residents
+s.5,6,"Distinguished by a prefix of the variable name, e.g. `T_public_warning_loudspeaker`."
+s.6,1,6. execution_state — separate from evidence_status
+s.6,2,Applied only to Protective Action and Human Action rows.
+s.6,3,PLANNED       included in a plan
+s.6,4,INITIATED     start of execution confirmed
+s.6,5,PARTIAL       executed for part of the targets only
+s.6,6,COMPLETED     completion of execution confirmed
+s.6,7,NOT_EXECUTED  confirmed as not executed
+s.6,8,UNRESOLVED    whether executed cannot be determined
+s.6,9,A single value `PLANNED_NOT_EXECUTED` is not used. The fact of planning and the fact of execution are recorded in separate rows.
+s.7,1,7. Actionability — ordinal tiers not used
+s.7,2,Coded on two axes.
+s.7,3,actionability_scope:
+s.7,4,RISK_INFORMATION
+s.7,5,PROPERTY_PROTECTION
+s.7,6,HUMAN_RISK_AVOIDANCE
+s.7,7,VERTICAL_RELOCATION
+s.7,8,EVACUATION_PREPARATION
+s.7,9,HORIZONTAL_EVACUATION
+s.7,10,ACCESS_PREVENTION
+s.7,11,MIXED
+s.7,12,UNRESOLVED
+s.7,13,directive_strength:
+s.7,14,INFORMATION
+s.7,15,ADVISORY
+s.7,16,RECOMMENDATION
+s.7,17,ORDER
+s.7,18,UNRESOLVED
+s.7,19,Rules:
+s.7,20,- A confirmed warning timestamp is not automatically coded as the actionable information time.
+s.7,21,"- If the content of the information is unclear, actionability_scope = UNRESOLVED, and the corresponding L_actionable is also UNRESOLVED."
+s.7,22,- No ordinal grades such as T1/T2/T3/T4 are created.
+s.8,1,8. Protection Opportunity and time values
+s.8,2,### 8.1 Separate concepts (four)
+s.8,3,hazard_knowledge          was this type of hazard scientifically known
+s.8,4,event_predictability      could this specific event be detected or predicted in advance
+s.8,5,"magnitude_predictability  could its magnitude, speed and spatial extent be anticipated"
+s.8,6,"actionable_window         after the information, was there time to carry out the protective action"
+s.8,7,event_predictability is not coded YES merely because the hazard class was known.
+s.8,8,"### 8.2 Protection Opportunity, two levels"
+s.8,9,Structural Protection Opportunity
+s.8,10,  awareness of the hazard type / identification of hazard areas / monitoring·forecasting·warning capability /
+s.8,11,  existence of legal and administrative protective instruments / structural possibility of movement
+s.8,12,Operational Protection Opportunity
+s.8,13,"  detectability and predictability of this event / degree to which magnitude, speed and extent were known /"
+s.8,14,  time at which actionable information arose / time to carry out the protective action
+s.8,15,An event without Operational Protection Opportunity is not judged a governance failure.
+s.8,16,IPCC hard/soft limits are used only as higher-level theoretical background and are not coded directly for individual events.
+s.8,17,### 8.3 Raw time inputs (two)
+s.8,18,hazard_onset_time    time the hazard process actually began or started to propagate
+s.8,19,L_required_basis     one of the four levels of the hierarchy below
+s.8,20,L_required_basis hierarchy:
+s.8,21,EXACT        time stated in an official AEP / facility plan
+s.8,22,"BOUNDED      range established by official drills, comparable actual evacuations or reliable operational records"
+s.8,23,"QUALITATIVE  an official investigation or verifiable expert judgement states, for the time then available,"
+s.8,24,             whether it was possible or impossible
+s.8,25,UNRESOLVED   no basis
+s.8,26,Record value / range / source together where possible. No arbitrary estimates.
+s.8,27,"The RAEP `Planungsgröße 72 h` is a planning value for reception facilities, not the time required for evacuation, and must not be used as L_required."
+s.8,28,### 8.4 Derived values (not entered in the CSV)
+s.8,29,Generated automatically in Python code.
+s.8,30,L_physical    = impact_time − hazard_onset_time
+s.8,31,L_actionable  = impact_time − first_actionable_information_time
+s.8,32,A single L_actionable value is not used. It is derived by protection mode only where needed.
+s.8,33,L_actionable_vertical
+s.8,34,L_actionable_horizontal
+s.8,35,L_actionable_access
+s.8,36,Not every item is forced for every event.
+s.9,1,9. Outcome definitions
+s.9,2,"Protective Action     road closure, evacuation order, rail suspension, facility closure, access control, pre-positioning"
+s.9,3,"Human Action          actual evacuation movement, facility exit, vertical movement"
+s.9,4,"Exposure Reduction    evidence, independent of casualty data, that people inside the hazard footprint actually"
+s.9,5,                      decreased before impact
+s.9,6,Exposure Prevention   independent evidence that new entry was actually blocked
+s.9,7,Rules:
+s.9,8,- The three are not merged. Exposure Prevention is not added to Exposure Reduction.
+s.9,9,"- A road closure itself is Protective Action = OBSERVED; without evidence of actual blocking of entry, Exposure Prevention = UNRESOLVED."
+s.9,10,- Exposure Reduction is not inferred backwards from the number or location of deaths or the scale of damage.
+s.9,11,- Issuing a warning is not regarded as actual evacuation or human protection.
+s.9,12,Admissible evidence of Exposure Reduction:
+s.9,13,actual evacuation count / facility evacuation roster /
+s.9,14,shelter registration data + confirmation of area of departure / mobility data /
+s.9,15,confirmation of actual movement based on traffic-volume and location data /
+s.9,16,"records of actual movement of people from hospitals, care homes, schools and similar facilities /"
+s.9,17,"confirmation in an official investigation that ""N people completed evacuation from the hazard area"""

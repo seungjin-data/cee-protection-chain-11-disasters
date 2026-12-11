@@ -1,0 +1,35 @@
+panel,text_drawn
+a,"1  Set the period: Major disasters after 2015, the period set by the adoption of the Sendai Framework (Target G)"
+a,"2  Require official records: Major disasters of different hazard types, purposively selected in jurisdictions with operating early-warning arrangements and official event-time records"
+a,3  Analyse each event: Each event analysed individually under the frozen evidence rules
+a,11 events 2018–2025
+a,Not selection criteria: Early Warnings for All (used to position the findings) and national income. Requiring official records biases the set towards jurisdictions that publish detailed investigations.
+a,Supplementary Table 5
+b,Source hierarchy 1: Official investigations; prosecutorial and parliamentary inquiries
+b,"Source hierarchy 2: Official disaster-management, local-government and scientific-agency chronologies"
+b,Source hierarchy 3: Peer-reviewed event reconstructions
+b,News: only for missing timestamps or to find primary sources; never alone
+b,"Stopping rule, as designed: at most three high-quality source routes per focal variable"
+b,Route 1 -> Route 2 -> Route 3
+b,resolved at any route
+b,Value recorded with source and basis [observed colour]
+b,not resolved
+b,Recorded as Unresolved [unresolved colour]
+b,"Not filled from casualties, interpolation or weaker sources."
+b,"Application recorded for some variables only, so equal search effort across events cannot be shown; the search for unresolved stages was closed at the data lock (Methods)."
+c,event_id | AHR2021 | AHR2021
+c,sub_unit | LEBENSHILFE | LEBENSHILFE
+c,variable | protective_action_street_planned | protective_action_street_executed
+c,value | Evacuation plan included In den Ahrwiesen and Pestalozzistrasse | (empty)
+c,time_start | 2021-07-14T22:39 | (empty)
+c,time_end | (empty) | (empty)
+c,time_precision | APPROXIMATE | UNKNOWN
+c,evidence_status | OBSERVED | UNRESOLVED
+c,execution_state | PLANNED | UNRESOLVED
+c,actionability_scope | HORIZONTAL_EVACUATION | HORIZONTAL_EVACUATION
+c,directive_strength | (empty) | (empty)
+c,source_id | DE-GSTA-20251027 | DE-GSTA-20251027
+c,source_section | IV.4.b | IV.4.b|V
+c,exact_basis | The facility location was included among streets in the evacuation plan | Execution of evacuation on that street is not stated
+c,"Plan observed, execution unresolved: two separate fields."
+c,Rows as deposited in Supplementary Data 3

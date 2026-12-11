@@ -1,0 +1,152 @@
+result,check
+PASS,frozen file identical to v1.0.0 checksum: data/01_mobilisation_matrix.csv
+PASS,frozen file identical to v1.0.0 checksum: data/02_human_protection_audit.csv
+PASS,frozen file identical to v1.0.0 checksum: data/03_ahr_evidence_matrix.csv
+PASS,frozen file identical to v1.0.0 checksum: data/04_protection_chain_matrix.csv
+PASS,frozen file identical to v1.0.0 checksum: data/05_source_registry.csv
+PASS,frozen file identical to v1.0.0 checksum: data/SupplementaryTable1_FINAL.csv
+PASS,frozen file identical to v1.0.0 checksum: data/SupplementaryTable2_FINAL.csv
+PASS,frozen file identical to v1.0.0 checksum: data/Table1_FINAL.csv
+PASS,frozen file identical to v1.0.0 checksum: data/Table1_FINAL_condensed.csv
+PASS,frozen file identical to v1.0.0 checksum: data/Table2_FINAL.csv
+PASS,v1.0.0 04: 11 events
+PASS,v1.0.0 04: 9 countries
+PASS,v1.0.0 04 WJAPAN2018 S1_status permitted value
+PASS,v1.0.0 04 WJAPAN2018 S2_status permitted value
+PASS,v1.0.0 04 WJAPAN2018 S3_status permitted value
+PASS,v1.0.0 04 WJAPAN2018 S4_status permitted value
+PASS,v1.0.0 04 WJAPAN2018 S5_status permitted value
+PASS,v1.0.0 04 HAGIBIS2019 S1_status permitted value
+PASS,v1.0.0 04 HAGIBIS2019 S2_status permitted value
+PASS,v1.0.0 04 HAGIBIS2019 S3_status permitted value
+PASS,v1.0.0 04 HAGIBIS2019 S4_status permitted value
+PASS,v1.0.0 04 HAGIBIS2019 S5_status permitted value
+PASS,v1.0.0 04 LEKIMA2019 S1_status permitted value
+PASS,v1.0.0 04 LEKIMA2019 S2_status permitted value
+PASS,v1.0.0 04 LEKIMA2019 S3_status permitted value
+PASS,v1.0.0 04 LEKIMA2019 S4_status permitted value
+PASS,v1.0.0 04 LEKIMA2019 S5_status permitted value
+PASS,v1.0.0 04 BLACKSUMMER2019 S1_status permitted value
+PASS,v1.0.0 04 BLACKSUMMER2019 S2_status permitted value
+PASS,v1.0.0 04 BLACKSUMMER2019 S3_status permitted value
+PASS,v1.0.0 04 BLACKSUMMER2019 S4_status permitted value
+PASS,v1.0.0 04 BLACKSUMMER2019 S5_status permitted value
+PASS,v1.0.0 04 ZHENGZHOU2021 S1_status permitted value
+PASS,v1.0.0 04 ZHENGZHOU2021 S2_status permitted value
+PASS,v1.0.0 04 ZHENGZHOU2021 S3_status permitted value
+PASS,v1.0.0 04 ZHENGZHOU2021 S4_status permitted value
+PASS,v1.0.0 04 ZHENGZHOU2021 S5_status permitted value
+PASS,v1.0.0 04 AHR2021 S1_status permitted value
+PASS,v1.0.0 04 AHR2021 S2_status permitted value
+PASS,v1.0.0 04 AHR2021 S3_status permitted value
+PASS,v1.0.0 04 AHR2021 S4_status permitted value
+PASS,v1.0.0 04 AHR2021 S5_status permitted value
+PASS,v1.0.0 04 BCHEAT2021 S1_status permitted value
+PASS,v1.0.0 04 BCHEAT2021 S2_status permitted value
+PASS,v1.0.0 04 BCHEAT2021 S3_status permitted value
+PASS,v1.0.0 04 BCHEAT2021 S4_status permitted value
+PASS,v1.0.0 04 BCHEAT2021 S5_status permitted value
+PASS,v1.0.0 04 OSONG2023 S1_status permitted value
+PASS,v1.0.0 04 OSONG2023 S2_status permitted value
+PASS,v1.0.0 04 OSONG2023 S3_status permitted value
+PASS,v1.0.0 04 OSONG2023 S4_status permitted value
+PASS,v1.0.0 04 OSONG2023 S5_status permitted value
+PASS,v1.0.0 04 MAUI2023 S1_status permitted value
+PASS,v1.0.0 04 MAUI2023 S2_status permitted value
+PASS,v1.0.0 04 MAUI2023 S3_status permitted value
+PASS,v1.0.0 04 MAUI2023 S4_status permitted value
+PASS,v1.0.0 04 MAUI2023 S5_status permitted value
+PASS,v1.0.0 04 VALENCIA2024 S1_status permitted value
+PASS,v1.0.0 04 VALENCIA2024 S2_status permitted value
+PASS,v1.0.0 04 VALENCIA2024 S3_status permitted value
+PASS,v1.0.0 04 VALENCIA2024 S4_status permitted value
+PASS,v1.0.0 04 VALENCIA2024 S5_status permitted value
+PASS,v1.0.0 04 BLATTEN2025 S1_status permitted value
+PASS,v1.0.0 04 BLATTEN2025 S2_status permitted value
+PASS,v1.0.0 04 BLATTEN2025 S3_status permitted value
+PASS,v1.0.0 04 BLATTEN2025 S4_status permitted value
+PASS,v1.0.0 04 BLATTEN2025 S5_status permitted value
+PASS,v1.0.0 02: 11 events
+PASS,v1.0.0 01: 15 event-locality records covering the 11 events
+PASS,v1.0.0 03: 82 Ahr rows in the 14-field schema
+PASS,v1.0.0 03: evidence_status permitted values
+PASS,v1.0.0 05: registry event ids are among the 11 events
+PASS,v1.0.0: S5 (04) and actual_human_action (02) agree for every event
+PASS,v1.1.0 04: 11 events
+PASS,v1.1.0 04: 9 countries
+PASS,v1.1.0 04 WJAPAN2018 S1_status permitted value
+PASS,v1.1.0 04 WJAPAN2018 S2_status permitted value
+PASS,v1.1.0 04 WJAPAN2018 S3_status permitted value
+PASS,v1.1.0 04 WJAPAN2018 S4_status permitted value
+PASS,v1.1.0 04 WJAPAN2018 S5_status permitted value
+PASS,v1.1.0 04 HAGIBIS2019 S1_status permitted value
+PASS,v1.1.0 04 HAGIBIS2019 S2_status permitted value
+PASS,v1.1.0 04 HAGIBIS2019 S3_status permitted value
+PASS,v1.1.0 04 HAGIBIS2019 S4_status permitted value
+PASS,v1.1.0 04 HAGIBIS2019 S5_status permitted value
+PASS,v1.1.0 04 LEKIMA2019 S1_status permitted value
+PASS,v1.1.0 04 LEKIMA2019 S2_status permitted value
+PASS,v1.1.0 04 LEKIMA2019 S3_status permitted value
+PASS,v1.1.0 04 LEKIMA2019 S4_status permitted value
+PASS,v1.1.0 04 LEKIMA2019 S5_status permitted value
+PASS,v1.1.0 04 BLACKSUMMER2019 S1_status permitted value
+PASS,v1.1.0 04 BLACKSUMMER2019 S2_status permitted value
+PASS,v1.1.0 04 BLACKSUMMER2019 S3_status permitted value
+PASS,v1.1.0 04 BLACKSUMMER2019 S4_status permitted value
+PASS,v1.1.0 04 BLACKSUMMER2019 S5_status permitted value
+PASS,v1.1.0 04 ZHENGZHOU2021 S1_status permitted value
+PASS,v1.1.0 04 ZHENGZHOU2021 S2_status permitted value
+PASS,v1.1.0 04 ZHENGZHOU2021 S3_status permitted value
+PASS,v1.1.0 04 ZHENGZHOU2021 S4_status permitted value
+PASS,v1.1.0 04 ZHENGZHOU2021 S5_status permitted value
+PASS,v1.1.0 04 AHR2021 S1_status permitted value
+PASS,v1.1.0 04 AHR2021 S2_status permitted value
+PASS,v1.1.0 04 AHR2021 S3_status permitted value
+PASS,v1.1.0 04 AHR2021 S4_status permitted value
+PASS,v1.1.0 04 AHR2021 S5_status permitted value
+PASS,v1.1.0 04 BCHEAT2021 S1_status permitted value
+PASS,v1.1.0 04 BCHEAT2021 S2_status permitted value
+PASS,v1.1.0 04 BCHEAT2021 S3_status permitted value
+PASS,v1.1.0 04 BCHEAT2021 S4_status permitted value
+PASS,v1.1.0 04 BCHEAT2021 S5_status permitted value
+PASS,v1.1.0 04 OSONG2023 S1_status permitted value
+PASS,v1.1.0 04 OSONG2023 S2_status permitted value
+PASS,v1.1.0 04 OSONG2023 S3_status permitted value
+PASS,v1.1.0 04 OSONG2023 S4_status permitted value
+PASS,v1.1.0 04 OSONG2023 S5_status permitted value
+PASS,v1.1.0 04 MAUI2023 S1_status permitted value
+PASS,v1.1.0 04 MAUI2023 S2_status permitted value
+PASS,v1.1.0 04 MAUI2023 S3_status permitted value
+PASS,v1.1.0 04 MAUI2023 S4_status permitted value
+PASS,v1.1.0 04 MAUI2023 S5_status permitted value
+PASS,v1.1.0 04 VALENCIA2024 S1_status permitted value
+PASS,v1.1.0 04 VALENCIA2024 S2_status permitted value
+PASS,v1.1.0 04 VALENCIA2024 S3_status permitted value
+PASS,v1.1.0 04 VALENCIA2024 S4_status permitted value
+PASS,v1.1.0 04 VALENCIA2024 S5_status permitted value
+PASS,v1.1.0 04 BLATTEN2025 S1_status permitted value
+PASS,v1.1.0 04 BLATTEN2025 S2_status permitted value
+PASS,v1.1.0 04 BLATTEN2025 S3_status permitted value
+PASS,v1.1.0 04 BLATTEN2025 S4_status permitted value
+PASS,v1.1.0 04 BLATTEN2025 S5_status permitted value
+PASS,v1.1.0 02: 11 events
+PASS,v1.1.0 01: 15 event-locality records covering the 11 events
+PASS,v1.1.0 03: 82 Ahr rows in the 14-field schema
+PASS,v1.1.0 03: evidence_status permitted values
+PASS,v1.1.0 05: registry event ids are among the 11 events
+PASS,v1.1.0: S5 (04) and actual_human_action (02) agree for every event
+PASS,Table 2: 90 cells with permitted symbols
+PASS,Table 2: 15 event-locality rows
+PASS,independent coding coder_B_first_return: 55 stage units
+PASS,independent coding coder_B_final_return_v8: 55 stage units
+PASS,independent coding coder_C_first_return: 55 stage units
+PASS,independent coding coder_C_supplement: 55 stage units
+PASS,independent coding blank_instrument_unit_list: 55 stage units
+PASS,change log 01_mobilisation_matrix: every logged old value equals version 1.0.0 (103 entries)
+PASS,change log 01_mobilisation_matrix: version 1.0.0 + log reproduces version 1.1.0 cell for cell
+PASS,change log 02_human_protection_audit: every logged old value equals version 1.0.0 (23 entries)
+PASS,change log 02_human_protection_audit: version 1.0.0 + log reproduces version 1.1.0 cell for cell
+PASS,change log 03_ahr_evidence_matrix: every logged old value equals version 1.0.0 (138 entries)
+PASS,change log 03_ahr_evidence_matrix: version 1.0.0 + log reproduces version 1.1.0 cell for cell
+PASS,change log 04_protection_chain_matrix: every logged old value equals version 1.0.0 (9 entries)
+PASS,change log 04_protection_chain_matrix: version 1.0.0 + log reproduces version 1.1.0 cell for cell

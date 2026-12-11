@@ -1,0 +1,38 @@
+COMMSENV-26-5776 - Mapping rule for the first return of Coder B, version 1.0
+Fixed 2026-12-04, before any comparison with the original classification of the study.
+
+Object: first return eb7477ed-CODER_B_COMPLETED_WORKBOOK_1.xlsx
+SHA-256 bc6c98c63ca422ff7c8486e6066c788b6f0a5df2a40e2a5bd87a07c2bec94f9e
+
+STRICT READING (primary analysis)
+R1  Entry equals a listed option after normalising case and spaces: read as that option.
+R2  One listed option followed only by a remark in parentheses that contains none of the
+    words partial, some, many, multiple, most, parts, limited: read as that option.
+R3  "YES" in actual_human_protective_action or casualty_independent_exposure_evidence
+    (list OBSERVED / VERIFIED_0 / UNRESOLVED), alone or followed only by such a remark:
+    read as OBSERVED. Approved by the Principal Investigator for six cells:
+    HAGIBIS2019-PRE, LEKIMA2019-PRE, BLACKSUMMER2019-PRE, ZHENGZHOU2021-PRE,
+    BLATTEN2025-PRE (actual_human_protective_action); BLATTEN2025-PRE
+    (casualty_independent_exposure_evidence).
+    Not approved for WJAPAN2018-PRE actual_human_protective_action ("YES (shelter movement
+    documented at event scale; local pre-impact movement less quantified)"): NOT_MAPPED
+    (code R3X).
+N1  Two or more listed options, or one option joined to an alternative by "/", ";" or "or":
+    NOT_MAPPED.
+N2  No listed option of the column: NOT_MAPPED. "NO" is not read as VERIFIED_0.
+N3  One listed option followed by a qualification outside parentheses: NOT_MAPPED.
+N4  One option (or "YES" in the two R3 columns) with a parenthetical remark containing one
+    of the scope words listed under R2: NOT_MAPPED.
+No NOT_MAPPED entry is replaced by UNRESOLVED or by any other value.
+
+LENIENT READING (additional sensitivity analysis)
+Strict reading, plus the leading option for N3, N4 and R3X entries. N1 and N2 stay NOT_MAPPED.
+
+ANALYSIS (as instructed by the independent audit, 2026-12-04)
+Primary object: first return. Sensitivity object: final version v8
+(SHA-256 846cf101ad99257c13a945068bbf95ef6c4bf219343e1ab21ed3319da9824d2a).
+Each judgement variable is analysed separately; variables and units are not pooled.
+Cohen's kappa on comparable units, with the number of units used and excluded.
+Separately: conservative overall agreement with NOT_MAPPED counted as non-agreement.
+Sub-unit rows (SUB-01 to SUB-05, final version only) are not merged into event units.
+Execution state: S4 and S5 units only.

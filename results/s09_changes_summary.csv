@@ -1,0 +1,6 @@
+file,rows_v1.0.0,rows_v1.1.0,rows_added,cells_changed_in_matched_rows,rows_with_a_change,changed_columns
+01_mobilisation_matrix.csv,15,15,0,103,14,exact_basis 14; source_id 13; P2_field_action 7; P2_field_action_time 7; P2_request 6; P2_deployment_time 6; P2_arrival 5; P2_authority 5; P2_authority_time 5; P2_request_time 5; local_impact_reference 5; P2_dispatch 5; P2_arrival_time 4; P2_deployment 4; P2_dispatch_time 4; P2_temporal_relation 3; institutional_level 3; time_precision 2
+02_human_protection_audit.csv,11,11,0,23,9,human_action_evidence 8; source_id 6; human_action_timing_vs_local_impact 4; exposure_before_local_impact 2; prohibited_use 2; actual_human_action 1
+03_ahr_evidence_matrix.csv,82,82,0,138,82,source_id 67; exact_basis 26; value 19; time_precision 10; source_section 7; time_start 2; evidence_status 2; variable 1; actionability_scope 1; directive_strength 1; time_end 1; execution_state 1
+04_protection_chain_matrix.csv,11,11,0,9,4,S1_status 1; S4_status 1; S4_execution_state 1; P1_impact_reference 1; P1_temporal_relation 1; S5_status 1; S5_execution_state 1; S3_status 1; P1_event 1
+05_source_registry.csv,185,241,56,78 rows identical,107 v1.0.0 rows changed or removed; 163 v1.1.0 rows changed or new,

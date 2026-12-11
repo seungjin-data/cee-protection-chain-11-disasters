@@ -1,0 +1,56 @@
+panel,text_drawn
+a,"Independent re-coding, added in revision"
+a,1  Material
+a,"Definitions, operational manual and evidence dossiers with source passages. Withheld: original classifications, manuscript, dataset, agreement."
+a,2  Two coders
+a,"Coders B and C, with no part in the original coding, re-code all 11 events: 55 stage cells and all discontinuity judgements, including the six submitted assignments."
+a,3  Agreement
+a,"Mapping rule fixed on 4 Dec 2026, before any comparison, and applied to both coders; unmapped entries excluded, not converted."
+a,4  Examination
+a,"25 differing units checked by the author against the official record (not a consensus between coders): 4 corrected, 21 retained."
+a,5  Descriptive checks
+a,Leave-one-event-out; submitted versus corrected classification. Agreement not recalculated; no significance tests.
+a,"First returns are the primary analysis. The later returns of Coder B (eight in all, after contact with the author) are a sensitivity analysis only; the one supplement of Coder C changed no classification."
+a,"Methods; Supplementary Tables 3, 4, 6 and 7"
+b,"Agreement with the classification as submitted, first returns"
+b,Stage evidence status (S1-S5): moderate agreement
+b,Submitted vs Coder B
+b,"48/55 (87%), kappa 0.48"
+b,Submitted vs Coder C
+b,"47/55 (85%), kappa 0.48"
+b,Coder B vs Coder C
+b,"49/55 (89%), kappa 0.55"
+b,"Fleiss' kappa, three codings: 0.50"
+b,Location of the primary discontinuity: low agreement
+b,Submitted vs Coder B
+b,"6/11 (55%), kappa 0.44"
+b,Submitted vs Coder C
+b,"5/10 (50%), kappa 0.00"
+b,Coder B vs Coder C
+b,"3/10 (30%), kappa 0.00"
+b,"Fleiss' kappa, three codings: 0.07 (n = 10)"
+b,0%
+b,50%
+b,100%
+b,Bars: raw agreement
+c,Examination of the 25 differing units
+c,Difference of interpretation
+c,8
+c,"Difference of interpretation: corrected 0, retained 8, retained (final return of Coder B only) 0"
+c,Omission in the evidence dossier
+c,8
+c,"Omission in the evidence dossier: corrected 0, retained 4, retained (final return of Coder B only) 4"
+c,Not established
+c,4
+c,"Not established: corrected 0, retained 1, retained (final return of Coder B only) 3"
+c,Error in the submitted value
+c,4
+c,"Error in the submitted value: corrected 4, retained 0, retained (final return of Coder B only) 0"
+c,Deficiency of the coding instructions
+c,1
+c,"Deficiency of the coding instructions: corrected 0, retained 1, retained (final return of Coder B only) 0"
+c,Corrected (4)
+c,Retained (14)
+c,Retained; final return of Coder B only (7)
+c,All four corrections changed unresolved to observed. Agreement was not recalculated; the submitted classification is kept as dataset version 1.0.0.
+c,Supplementary Table 4

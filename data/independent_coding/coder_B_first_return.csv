@@ -1,0 +1,1447 @@
+sheet,unit_id,column,value
+Coding_S1-S5,WJAPAN2018-S1,unit_id,WJAPAN2018-S1
+Coding_S1-S5,WJAPAN2018-S1,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S1,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S1,country,Japan
+Coding_S1-S5,WJAPAN2018-S1,year,2018
+Coding_S1-S5,WJAPAN2018-S1,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S1,stage,S1
+Coding_S1-S5,WJAPAN2018-S1,stage_name,Hazard knowledge
+Coding_S1-S5,WJAPAN2018-S1,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S1,source_id_used,JP-FDMA-WP-H30-TOPICS1-OVERVIEW
+Coding_S1-S5,WJAPAN2018-S1,page_or_section,overview sections
+Coding_S1-S5,WJAPAN2018-S1,time_information,pre-event / 6-7 July 2018
+Coding_S1-S5,WJAPAN2018-S1,basis (quotation or summary),JMA heavy rain emergency warnings issued for multiple prefectures including Okayama and Hiroshima on 6 July.
+Coding_S1-S5,WJAPAN2018-S1,reason_for_judgement,Competent meteorological body issued emergency warnings for the hazard type affecting the event area before local impact. Hazard knowledge established.
+Coding_S1-S5,WJAPAN2018-S2,unit_id,WJAPAN2018-S2
+Coding_S1-S5,WJAPAN2018-S2,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S2,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S2,country,Japan
+Coding_S1-S5,WJAPAN2018-S2,year,2018
+Coding_S1-S5,WJAPAN2018-S2,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S2,stage,S2
+Coding_S1-S5,WJAPAN2018-S2,stage_name,Actionable risk information
+Coding_S1-S5,WJAPAN2018-S2,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S2,source_id_used,JP-FDMA-WP-H30-TOPICS1-OVERVIEW|JP-KURASHIKI-KENSHO
+Coding_S1-S5,WJAPAN2018-S2,page_or_section,warning and municipal chronology
+Coding_S1-S5,WJAPAN2018-S2,time_information,6 July emergency warnings; municipal evacuation information from 22:00 on 6 July
+Coding_S1-S5,WJAPAN2018-S2,basis (quotation or summary),"JMA heavy rain emergency warnings on 6 July. For Mabi: evacuation advisory 22:00, further instructions 23:45, 01:30, 04:00 on 6-7 July."
+Coding_S1-S5,WJAPAN2018-S2,reason_for_judgement,Warnings and municipal evacuation information with content and timing are documented before and during the onset of local impact. Actionable risk information present.
+Coding_S1-S5,WJAPAN2018-S3,unit_id,WJAPAN2018-S3
+Coding_S1-S5,WJAPAN2018-S3,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S3,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S3,country,Japan
+Coding_S1-S5,WJAPAN2018-S3,year,2018
+Coding_S1-S5,WJAPAN2018-S3,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S3,stage,S3
+Coding_S1-S5,WJAPAN2018-S3,stage_name,Institutional activation
+Coding_S1-S5,WJAPAN2018-S3,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,WJAPAN2018-S3,source_id_used,JP-FDMA-WP-H30-TOPICS1|JP-KURASHIKI-KENSHO
+Coding_S1-S5,WJAPAN2018-S3,page_or_section,FDMA and municipal records
+Coding_S1-S5,WJAPAN2018-S3,time_information,from 6 July (FDMA structures); municipal request ~02:00 7 July
+Coding_S1-S5,WJAPAN2018-S3,basis (quotation or summary),FDMA emergency response structures activated from 3-6 July. Municipal request for Self-Defense Forces dispatch shortly after 02:00 on 7 July for Mabi area.
+Coding_S1-S5,WJAPAN2018-S3,reason_for_judgement,Institutional activation and escalation steps (national FDMA and municipal request for SDF) are documented. Meets S3.
+Coding_S1-S5,WJAPAN2018-S4,unit_id,WJAPAN2018-S4
+Coding_S1-S5,WJAPAN2018-S4,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S4,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S4,country,Japan
+Coding_S1-S5,WJAPAN2018-S4,year,2018
+Coding_S1-S5,WJAPAN2018-S4,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S4,stage,S4
+Coding_S1-S5,WJAPAN2018-S4,stage_name,Protective action
+Coding_S1-S5,WJAPAN2018-S4,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,WJAPAN2018-S4,source_id_used,JP-KURASHIKI-KENSHO|JP-CAO-WG-H30-SANKO2
+Coding_S1-S5,WJAPAN2018-S4,page_or_section,Mabi chronology
+Coding_S1-S5,WJAPAN2018-S4,time_information,evacuation information 22:00 / 23:45 / 01:30 / 04:00 on 6-7 July
+Coding_S1-S5,WJAPAN2018-S4,basis (quotation or summary),Municipal evacuation advisory and emergency evacuation instructions issued for Mabi (Kurashiki). Timing relative to overtopping (~23:45) and later inundation.
+Coding_S1-S5,WJAPAN2018-S4,reason_for_judgement,Protective action (evacuation instructions) specified by municipal authority. Execution appears partial relative to the scale of later inundation in Mabi; coded partial.
+Coding_S1-S5,WJAPAN2018-S4,coder_note,Exact coverage of the instructions relative to the eventual inundation footprint not fully detailed in the dossier summary.
+Coding_S1-S5,WJAPAN2018-S5,unit_id,WJAPAN2018-S5
+Coding_S1-S5,WJAPAN2018-S5,event_id,WJAPAN2018
+Coding_S1-S5,WJAPAN2018-S5,event,West Japan heavy rain 2018
+Coding_S1-S5,WJAPAN2018-S5,country,Japan
+Coding_S1-S5,WJAPAN2018-S5,year,2018
+Coding_S1-S5,WJAPAN2018-S5,hazard,rainfall flood landslide
+Coding_S1-S5,WJAPAN2018-S5,stage,S5
+Coding_S1-S5,WJAPAN2018-S5,stage_name,Actual human protective action
+Coding_S1-S5,WJAPAN2018-S5,evidence_status,OBSERVED
+Coding_S1-S5,WJAPAN2018-S5,execution_state (S4 and S5 only),partial
+Coding_S1-S5,WJAPAN2018-S5,source_id_used,JP-CAO-WG-H30-SANKO1|JP-CAO-HINANJO-R01
+Coding_S1-S5,WJAPAN2018-S5,page_or_section,shelter statistics
+Coding_S1-S5,WJAPAN2018-S5,time_information,peak around 7-8 July
+Coding_S1-S5,WJAPAN2018-S5,basis (quotation or summary),"Approximately 42,000 shelter evacuees (event-wide maximum). Local impact in Mabi included overtopping and inundation of the branch office second floor by 03:40 on 7 July."
+Coding_S1-S5,WJAPAN2018-S5,reason_for_judgement,Documented human movement to shelters exists at event scale. Local pre-impact movement specific to the most severely affected Mabi area is less clearly quantified. Coded OBSERVED partial.
+Coding_S1-S5,WJAPAN2018-S5,coder_note,Event-wide shelter figures not transferred as proof of pre-impact exposure reduction in Mabi specifically.
+Coding_S1-S5,HAGIBIS2019-S1,unit_id,HAGIBIS2019-S1
+Coding_S1-S5,HAGIBIS2019-S1,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S1,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S1,country,Japan
+Coding_S1-S5,HAGIBIS2019-S1,year,2019
+Coding_S1-S5,HAGIBIS2019-S1,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S1,stage,S1
+Coding_S1-S5,HAGIBIS2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,HAGIBIS2019-S1,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S1,source_id_used,dossier meteorological warning items
+Coding_S1-S5,HAGIBIS2019-S1,page_or_section,warning records
+Coding_S1-S5,HAGIBIS2019-S1,time_information,pre-landfall / approach of Hagibis
+Coding_S1-S5,HAGIBIS2019-S1,basis (quotation or summary),Meteorological warnings issued in advance of the typhoon's impact.
+Coding_S1-S5,HAGIBIS2019-S1,reason_for_judgement,Competent body (JMA) held and issued hazard knowledge for the approaching typhoon before local impacts. S1 met.
+Coding_S1-S5,HAGIBIS2019-S2,unit_id,HAGIBIS2019-S2
+Coding_S1-S5,HAGIBIS2019-S2,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S2,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S2,country,Japan
+Coding_S1-S5,HAGIBIS2019-S2,year,2019
+Coding_S1-S5,HAGIBIS2019-S2,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S2,stage,S2
+Coding_S1-S5,HAGIBIS2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,HAGIBIS2019-S2,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S2,source_id_used,dossier items on meteorological warning and protective measure
+Coding_S1-S5,HAGIBIS2019-S2,page_or_section,warning and evacuation records
+Coding_S1-S5,HAGIBIS2019-S2,time_information,pre-impact warnings and evacuation information
+Coding_S1-S5,HAGIBIS2019-S2,basis (quotation or summary),Meteorological warnings and associated risk information / evacuation-related notices documented.
+Coding_S1-S5,HAGIBIS2019-S2,reason_for_judgement,Actionable risk information in the form of warnings exists in the record before local impacts.
+Coding_S1-S5,HAGIBIS2019-S3,unit_id,HAGIBIS2019-S3
+Coding_S1-S5,HAGIBIS2019-S3,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S3,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S3,country,Japan
+Coding_S1-S5,HAGIBIS2019-S3,year,2019
+Coding_S1-S5,HAGIBIS2019-S3,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S3,stage,S3
+Coding_S1-S5,HAGIBIS2019-S3,stage_name,Institutional activation
+Coding_S1-S5,HAGIBIS2019-S3,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,HAGIBIS2019-S3,source_id_used,dossier institutional activation items
+Coding_S1-S5,HAGIBIS2019-S3,page_or_section,activation records
+Coding_S1-S5,HAGIBIS2019-S3,time_information,during approach and impact
+Coding_S1-S5,HAGIBIS2019-S3,basis (quotation or summary),Institutional activation recorded in connection with the typhoon response.
+Coding_S1-S5,HAGIBIS2019-S3,reason_for_judgement,Activation steps are present in the documentary record. S3 coded OBSERVED.
+Coding_S1-S5,HAGIBIS2019-S3,coder_note,Fine-grained timing of first activation relative to earliest local impacts not fully isolated in the summary items.
+Coding_S1-S5,HAGIBIS2019-S4,unit_id,HAGIBIS2019-S4
+Coding_S1-S5,HAGIBIS2019-S4,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S4,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S4,country,Japan
+Coding_S1-S5,HAGIBIS2019-S4,year,2019
+Coding_S1-S5,HAGIBIS2019-S4,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S4,stage,S4
+Coding_S1-S5,HAGIBIS2019-S4,stage_name,Protective action
+Coding_S1-S5,HAGIBIS2019-S4,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,HAGIBIS2019-S4,source_id_used,dossier protective measure items
+Coding_S1-S5,HAGIBIS2019-S4,page_or_section,protective measure and movement records
+Coding_S1-S5,HAGIBIS2019-S4,time_information,pre- and during-impact
+Coding_S1-S5,HAGIBIS2019-S4,basis (quotation or summary),Protective measures and movement of people documented; response forces mobilised (cumulative figures).
+Coding_S1-S5,HAGIBIS2019-S4,reason_for_judgement,Protective actions (including evacuation-related measures) are documented. Coded partial because the dossier emphasises cumulative rather than locality-timed execution detail.
+Coding_S1-S5,HAGIBIS2019-S5,unit_id,HAGIBIS2019-S5
+Coding_S1-S5,HAGIBIS2019-S5,event_id,HAGIBIS2019
+Coding_S1-S5,HAGIBIS2019-S5,event,Typhoon Hagibis 2019
+Coding_S1-S5,HAGIBIS2019-S5,country,Japan
+Coding_S1-S5,HAGIBIS2019-S5,year,2019
+Coding_S1-S5,HAGIBIS2019-S5,hazard,typhoon river flood
+Coding_S1-S5,HAGIBIS2019-S5,stage,S5
+Coding_S1-S5,HAGIBIS2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,HAGIBIS2019-S5,evidence_status,OBSERVED
+Coding_S1-S5,HAGIBIS2019-S5,execution_state (S4 and S5 only),partial
+Coding_S1-S5,HAGIBIS2019-S5,source_id_used,dossier movement of people items
+Coding_S1-S5,HAGIBIS2019-S5,page_or_section,movement records
+Coding_S1-S5,HAGIBIS2019-S5,time_information,during the event period
+Coding_S1-S5,HAGIBIS2019-S5,basis (quotation or summary),Documented movement of people and protective behaviour; cumulative response force figures.
+Coding_S1-S5,HAGIBIS2019-S5,reason_for_judgement,Actual human protective action is present in the record. Detail on timing relative to local river-flood impacts varies by locality; coded partial.
+Coding_S1-S5,LEKIMA2019-S1,unit_id,LEKIMA2019-S1
+Coding_S1-S5,LEKIMA2019-S1,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S1,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S1,country,China
+Coding_S1-S5,LEKIMA2019-S1,year,2019
+Coding_S1-S5,LEKIMA2019-S1,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S1,stage,S1
+Coding_S1-S5,LEKIMA2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,LEKIMA2019-S1,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S1,source_id_used,dossier activation and warning items
+Coding_S1-S5,LEKIMA2019-S1,time_information,pre-landfall
+Coding_S1-S5,LEKIMA2019-S1,basis (quotation or summary),Meteorological and emergency preparations documented ahead of Lekima.
+Coding_S1-S5,LEKIMA2019-S1,reason_for_judgement,Hazard knowledge held by competent bodies before impact.
+Coding_S1-S5,LEKIMA2019-S2,unit_id,LEKIMA2019-S2
+Coding_S1-S5,LEKIMA2019-S2,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S2,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S2,country,China
+Coding_S1-S5,LEKIMA2019-S2,year,2019
+Coding_S1-S5,LEKIMA2019-S2,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S2,stage,S2
+Coding_S1-S5,LEKIMA2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,LEKIMA2019-S2,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S2,source_id_used,dossier preparatory and warning items
+Coding_S1-S5,LEKIMA2019-S2,time_information,pre-impact
+Coding_S1-S5,LEKIMA2019-S2,basis (quotation or summary),Warnings and preparatory risk information issued.
+Coding_S1-S5,LEKIMA2019-S2,reason_for_judgement,Actionable information present.
+Coding_S1-S5,LEKIMA2019-S3,unit_id,LEKIMA2019-S3
+Coding_S1-S5,LEKIMA2019-S3,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S3,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S3,country,China
+Coding_S1-S5,LEKIMA2019-S3,year,2019
+Coding_S1-S5,LEKIMA2019-S3,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S3,stage,S3
+Coding_S1-S5,LEKIMA2019-S3,stage_name,Institutional activation
+Coding_S1-S5,LEKIMA2019-S3,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,LEKIMA2019-S3,source_id_used,dossier activation/escalation items
+Coding_S1-S5,LEKIMA2019-S3,time_information,pre- and during landfall
+Coding_S1-S5,LEKIMA2019-S3,basis (quotation or summary),Emergency level and institutional activation recorded.
+Coding_S1-S5,LEKIMA2019-S3,reason_for_judgement,Activation documented.
+Coding_S1-S5,LEKIMA2019-S4,unit_id,LEKIMA2019-S4
+Coding_S1-S5,LEKIMA2019-S4,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S4,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S4,country,China
+Coding_S1-S5,LEKIMA2019-S4,year,2019
+Coding_S1-S5,LEKIMA2019-S4,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S4,stage,S4
+Coding_S1-S5,LEKIMA2019-S4,stage_name,Protective action
+Coding_S1-S5,LEKIMA2019-S4,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,LEKIMA2019-S4,source_id_used,dossier protective measure and movement items
+Coding_S1-S5,LEKIMA2019-S4,time_information,pre-impact and during
+Coding_S1-S5,LEKIMA2019-S4,basis (quotation or summary),Preparatory measures and movement of people documented.
+Coding_S1-S5,LEKIMA2019-S4,reason_for_judgement,Protective actions specified and at least partly carried out.
+Coding_S1-S5,LEKIMA2019-S5,unit_id,LEKIMA2019-S5
+Coding_S1-S5,LEKIMA2019-S5,event_id,LEKIMA2019
+Coding_S1-S5,LEKIMA2019-S5,event,Typhoon Lekima 2019
+Coding_S1-S5,LEKIMA2019-S5,country,China
+Coding_S1-S5,LEKIMA2019-S5,year,2019
+Coding_S1-S5,LEKIMA2019-S5,hazard,typhoon rainfall flood
+Coding_S1-S5,LEKIMA2019-S5,stage,S5
+Coding_S1-S5,LEKIMA2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,LEKIMA2019-S5,evidence_status,OBSERVED
+Coding_S1-S5,LEKIMA2019-S5,execution_state (S4 and S5 only),partial
+Coding_S1-S5,LEKIMA2019-S5,source_id_used,dossier movement of people items
+Coding_S1-S5,LEKIMA2019-S5,time_information,during event
+Coding_S1-S5,LEKIMA2019-S5,basis (quotation or summary),Documented movement of people.
+Coding_S1-S5,LEKIMA2019-S5,reason_for_judgement,Human protective action present; timing detail relative to local impacts varies.
+Coding_S1-S5,BLACKSUMMER2019-S1,unit_id,BLACKSUMMER2019-S1
+Coding_S1-S5,BLACKSUMMER2019-S1,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S1,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S1,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S1,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S1,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S1,stage,S1
+Coding_S1-S5,BLACKSUMMER2019-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BLACKSUMMER2019-S1,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S1,source_id_used,dossier hazard and warning items
+Coding_S1-S5,BLACKSUMMER2019-S1,time_information,season-long
+Coding_S1-S5,BLACKSUMMER2019-S1,basis (quotation or summary),Hazard knowledge and seasonal awareness of extreme fire conditions documented.
+Coding_S1-S5,BLACKSUMMER2019-S1,reason_for_judgement,Competent authorities held knowledge of the fire hazard across the season.
+Coding_S1-S5,BLACKSUMMER2019-S2,unit_id,BLACKSUMMER2019-S2
+Coding_S1-S5,BLACKSUMMER2019-S2,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S2,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S2,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S2,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S2,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S2,stage,S2
+Coding_S1-S5,BLACKSUMMER2019-S2,stage_name,Actionable risk information
+Coding_S1-S5,BLACKSUMMER2019-S2,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S2,source_id_used,dossier public warning items
+Coding_S1-S5,BLACKSUMMER2019-S2,time_information,during the season
+Coding_S1-S5,BLACKSUMMER2019-S2,basis (quotation or summary),Public warnings and dissemination recorded.
+Coding_S1-S5,BLACKSUMMER2019-S2,reason_for_judgement,Actionable risk information issued at multiple points.
+Coding_S1-S5,BLACKSUMMER2019-S3,unit_id,BLACKSUMMER2019-S3
+Coding_S1-S5,BLACKSUMMER2019-S3,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S3,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S3,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S3,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S3,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S3,stage,S3
+Coding_S1-S5,BLACKSUMMER2019-S3,stage_name,Institutional activation
+Coding_S1-S5,BLACKSUMMER2019-S3,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLACKSUMMER2019-S3,source_id_used,dossier legal instrument / institutional status items
+Coding_S1-S5,BLACKSUMMER2019-S3,time_information,season
+Coding_S1-S5,BLACKSUMMER2019-S3,basis (quotation or summary),Legal instruments and institutional status for the emergency response documented.
+Coding_S1-S5,BLACKSUMMER2019-S3,reason_for_judgement,Institutional activation present across the campaign.
+Coding_S1-S5,BLACKSUMMER2019-S4,unit_id,BLACKSUMMER2019-S4
+Coding_S1-S5,BLACKSUMMER2019-S4,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S4,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S4,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S4,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S4,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S4,stage,S4
+Coding_S1-S5,BLACKSUMMER2019-S4,stage_name,Protective action
+Coding_S1-S5,BLACKSUMMER2019-S4,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,BLACKSUMMER2019-S4,source_id_used,dossier protective action and human movement items
+Coding_S1-S5,BLACKSUMMER2019-S4,time_information,season
+Coding_S1-S5,BLACKSUMMER2019-S4,basis (quotation or summary),Protective actions including evacuations and movement documented; shelter capacity noted.
+Coding_S1-S5,BLACKSUMMER2019-S4,reason_for_judgement,"Protective measures were specified and executed in many locations, though not uniformly."
+Coding_S1-S5,BLACKSUMMER2019-S5,unit_id,BLACKSUMMER2019-S5
+Coding_S1-S5,BLACKSUMMER2019-S5,event_id,BLACKSUMMER2019
+Coding_S1-S5,BLACKSUMMER2019-S5,event,Black Summer 2019-20
+Coding_S1-S5,BLACKSUMMER2019-S5,country,Australia
+Coding_S1-S5,BLACKSUMMER2019-S5,year,2019
+Coding_S1-S5,BLACKSUMMER2019-S5,hazard,wildfire
+Coding_S1-S5,BLACKSUMMER2019-S5,stage,S5
+Coding_S1-S5,BLACKSUMMER2019-S5,stage_name,Actual human protective action
+Coding_S1-S5,BLACKSUMMER2019-S5,evidence_status,OBSERVED
+Coding_S1-S5,BLACKSUMMER2019-S5,execution_state (S4 and S5 only),partial
+Coding_S1-S5,BLACKSUMMER2019-S5,source_id_used,dossier actual human movement items
+Coding_S1-S5,BLACKSUMMER2019-S5,time_information,season
+Coding_S1-S5,BLACKSUMMER2019-S5,basis (quotation or summary),Actual human movement and protective behaviour extensively documented across the season.
+Coding_S1-S5,BLACKSUMMER2019-S5,reason_for_judgement,"Human protective action is clearly present; coded partial only because of the multi-month, multi-jurisdiction nature."
+Coding_S1-S5,ZHENGZHOU2021-S1,unit_id,ZHENGZHOU2021-S1
+Coding_S1-S5,ZHENGZHOU2021-S1,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S1,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S1,country,China
+Coding_S1-S5,ZHENGZHOU2021-S1,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S1,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S1,stage,S1
+Coding_S1-S5,ZHENGZHOU2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,ZHENGZHOU2021-S1,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S1,source_id_used,CN-MEM-QA-20220121|CN-STATECOUNCIL-20220121
+Coding_S1-S5,ZHENGZHOU2021-S1,time_information,pre-event forecasts
+Coding_S1-S5,ZHENGZHOU2021-S1,basis (quotation or summary),Meteorological warnings and forecasts existed.
+Coding_S1-S5,ZHENGZHOU2021-S1,reason_for_judgement,Hazard knowledge held.
+Coding_S1-S5,ZHENGZHOU2021-S2,unit_id,ZHENGZHOU2021-S2
+Coding_S1-S5,ZHENGZHOU2021-S2,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S2,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S2,country,China
+Coding_S1-S5,ZHENGZHOU2021-S2,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S2,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S2,stage,S2
+Coding_S1-S5,ZHENGZHOU2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,ZHENGZHOU2021-S2,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S2,source_id_used,CN-MEM-QA-20220121
+Coding_S1-S5,ZHENGZHOU2021-S2,time_information,16:01 warning; Level I response 16:30
+Coding_S1-S5,ZHENGZHOU2021-S2,basis (quotation or summary),Red warning and Level I response recorded.
+Coding_S1-S5,ZHENGZHOU2021-S2,reason_for_judgement,Actionable risk information present.
+Coding_S1-S5,ZHENGZHOU2021-S3,unit_id,ZHENGZHOU2021-S3
+Coding_S1-S5,ZHENGZHOU2021-S3,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S3,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S3,country,China
+Coding_S1-S5,ZHENGZHOU2021-S3,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S3,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S3,stage,S3
+Coding_S1-S5,ZHENGZHOU2021-S3,stage_name,Institutional activation
+Coding_S1-S5,ZHENGZHOU2021-S3,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,ZHENGZHOU2021-S3,source_id_used,CN-MEM-QA-20220121|CN-STATECOUNCIL-20220121
+Coding_S1-S5,ZHENGZHOU2021-S3,time_information,16:30 Level I and subsequent
+Coding_S1-S5,ZHENGZHOU2021-S3,basis (quotation or summary),Level I response and further institutional measures.
+Coding_S1-S5,ZHENGZHOU2021-S3,reason_for_judgement,Activation documented.
+Coding_S1-S5,ZHENGZHOU2021-S4,unit_id,ZHENGZHOU2021-S4
+Coding_S1-S5,ZHENGZHOU2021-S4,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S4,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S4,country,China
+Coding_S1-S5,ZHENGZHOU2021-S4,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S4,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S4,stage,S4
+Coding_S1-S5,ZHENGZHOU2021-S4,stage_name,Protective action
+Coding_S1-S5,ZHENGZHOU2021-S4,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,ZHENGZHOU2021-S4,source_id_used,CN-MEM-20210721-392454|CN-ERQI-20210722
+Coding_S1-S5,ZHENGZHOU2021-S4,time_information,transfers of residents
+Coding_S1-S5,ZHENGZHOU2021-S4,basis (quotation or summary),Downstream residents transferred; emergency measures in districts.
+Coding_S1-S5,ZHENGZHOU2021-S4,reason_for_judgement,Protective actions (transfers) documented; scope and timing relative to urban core impacts incomplete.
+Coding_S1-S5,ZHENGZHOU2021-S5,unit_id,ZHENGZHOU2021-S5
+Coding_S1-S5,ZHENGZHOU2021-S5,event_id,ZHENGZHOU2021
+Coding_S1-S5,ZHENGZHOU2021-S5,event,Zhengzhou 2021
+Coding_S1-S5,ZHENGZHOU2021-S5,country,China
+Coding_S1-S5,ZHENGZHOU2021-S5,year,2021
+Coding_S1-S5,ZHENGZHOU2021-S5,hazard,extreme urban rainfall
+Coding_S1-S5,ZHENGZHOU2021-S5,stage,S5
+Coding_S1-S5,ZHENGZHOU2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,ZHENGZHOU2021-S5,evidence_status,OBSERVED
+Coding_S1-S5,ZHENGZHOU2021-S5,execution_state (S4 and S5 only),partial
+Coding_S1-S5,ZHENGZHOU2021-S5,source_id_used,CN-MEM-20210721-392454|CN-ERQI-20210722
+Coding_S1-S5,ZHENGZHOU2021-S5,time_information,transfer figures 98k-110k cited
+Coding_S1-S5,ZHENGZHOU2021-S5,basis (quotation or summary),Documented transfer of large numbers of residents.
+Coding_S1-S5,ZHENGZHOU2021-S5,reason_for_judgement,Human movement documented; precise pre-impact timing for the urban core and subway-related exposures less clear.
+Coding_S1-S5,AHR2021-S1,unit_id,AHR2021-S1
+Coding_S1-S5,AHR2021-S1,event_id,AHR2021
+Coding_S1-S5,AHR2021-S1,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S1,country,Germany
+Coding_S1-S5,AHR2021-S1,year,2021
+Coding_S1-S5,AHR2021-S1,hazard,flash flood
+Coding_S1-S5,AHR2021-S1,stage,S1
+Coding_S1-S5,AHR2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,AHR2021-S1,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S1,source_id_used,DE-GSTA-20251027
+Coding_S1-S5,AHR2021-S1,page_or_section,III|V
+Coding_S1-S5,AHR2021-S1,time_information,pre-event (maps and 2016 experience available)
+Coding_S1-S5,AHR2021-S1,basis (quotation or summary),Flood-hazard maps and experience from the 2016 flood were available (AHR21-077). Expert assessment also notes heavy-rain forecast available from 11 July and gauge forecasts from morning of 14 July.
+Coding_S1-S5,AHR2021-S1,reason_for_judgement,Competent bodies held documented knowledge of the flood hazard at the place through maps and prior event experience. Forecasts existed before local impact. Meets S1 criterion.
+Coding_S1-S5,AHR2021-S2,unit_id,AHR2021-S2
+Coding_S1-S5,AHR2021-S2,event_id,AHR2021
+Coding_S1-S5,AHR2021-S2,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S2,country,Germany
+Coding_S1-S5,AHR2021-S2,year,2021
+Coding_S1-S5,AHR2021-S2,hazard,flash flood
+Coding_S1-S5,AHR2021-S2,stage,S2
+Coding_S1-S5,AHR2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,AHR2021-S2,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S2,source_id_used,DE-GSTA-20251027|DE-LT-RLP-UA18-1
+Coding_S1-S5,AHR2021-S2,page_or_section,III|IV.4.b; UA PDF pp.431-432
+Coding_S1-S5,AHR2021-S2,time_information,14:34 KATWARN; further warnings afternoon/evening 14 July
+Coding_S1-S5,AHR2021-S2,basis (quotation or summary),14:34 KATWARN warning issued. Expert Roggenkamp: extreme rainfall forecast for western Germany on 11 July; gauge forecasts at 11:22 on 14 July indicated flood of June 2016 order; from 14:22 forecasts sufficed to assume larger flood; hazard warning of severe flood at 17:17.
+Coding_S1-S5,AHR2021-S2,reason_for_judgement,Documented warning and threshold-type notices existed before local impact with issuer and time. Actionable risk information is present in the record.
+Coding_S1-S5,AHR2021-S2,coder_note,Note: later forecasts after 20:22 were more realistic but by then flooding had already begun on upper Ahr.
+Coding_S1-S5,AHR2021-S3,unit_id,AHR2021-S3
+Coding_S1-S5,AHR2021-S3,event_id,AHR2021
+Coding_S1-S5,AHR2021-S3,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S3,country,Germany
+Coding_S1-S5,AHR2021-S3,year,2021
+Coding_S1-S5,AHR2021-S3,hazard,flash flood
+Coding_S1-S5,AHR2021-S3,stage,S3
+Coding_S1-S5,AHR2021-S3,stage_name,Institutional activation
+Coding_S1-S5,AHR2021-S3,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,AHR2021-S3,source_id_used,DE-GSTA-20251027|DE-LT-RLP-UA18-1
+Coding_S1-S5,AHR2021-S3,page_or_section,IV.4.b; PDF p.1162 fn.5686
+Coding_S1-S5,AHR2021-S3,time_information,17:40 Alarmstufe 4; 22:04 Alarmstufe 5 / Katastrophenfall
+Coding_S1-S5,AHR2021-S3,basis (quotation or summary),TEL assumed command authority at 17:40 and announced onset of RAEP Alarmstufe 4. At 22:04 Landrat raised to Alarmstufe 5 / Katastrophenfall (TEL log entry).
+Coding_S1-S5,AHR2021-S3,reason_for_judgement,Named activation and escalation steps are documented with institution (TEL / Landrat) and times. Institutional activation is clearly established.
+Coding_S1-S5,AHR2021-S4,unit_id,AHR2021-S4
+Coding_S1-S5,AHR2021-S4,event_id,AHR2021
+Coding_S1-S5,AHR2021-S4,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S4,country,Germany
+Coding_S1-S5,AHR2021-S4,year,2021
+Coding_S1-S5,AHR2021-S4,hazard,flash flood
+Coding_S1-S5,AHR2021-S4,stage,S4
+Coding_S1-S5,AHR2021-S4,stage_name,Protective action
+Coding_S1-S5,AHR2021-S4,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,AHR2021-S4,source_id_used,DE-GSTA-20251027
+Coding_S1-S5,AHR2021-S4,page_or_section,IV.4.b
+Coding_S1-S5,AHR2021-S4,time_information,22:04 order issued
+Coding_S1-S5,AHR2021-S4,basis (quotation or summary),"Limited horizontal evacuation ordered within a 50-m corridor on both sides of the Ahr for Bad Neuenahr-Ahrweiler, Sinzig and Bad Bodendorf. Access to all bridges in Bad Neuenahr-Ahrweiler prohibited. Same order time 22:04."
+Coding_S1-S5,AHR2021-S4,reason_for_judgement,Institution specified and ordered a protective measure (limited corridor evacuation + bridge closures) before or at the onset of severe local impact. Scope was geographically restricted. Execution state coded partial because the order covered only a narrow corridor and later public dissemination was delayed.
+Coding_S1-S5,AHR2021-S4,coder_note,Order timing relative to rising water is tight; public notice via press release only at 23:15 and KATWARN arrangement requested later.
+Coding_S1-S5,AHR2021-S5,unit_id,AHR2021-S5
+Coding_S1-S5,AHR2021-S5,event_id,AHR2021
+Coding_S1-S5,AHR2021-S5,event,Ahr valley 2021
+Coding_S1-S5,AHR2021-S5,country,Germany
+Coding_S1-S5,AHR2021-S5,year,2021
+Coding_S1-S5,AHR2021-S5,hazard,flash flood
+Coding_S1-S5,AHR2021-S5,stage,S5
+Coding_S1-S5,AHR2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,AHR2021-S5,evidence_status,OBSERVED
+Coding_S1-S5,AHR2021-S5,execution_state (S4 and S5 only),partial
+Coding_S1-S5,AHR2021-S5,source_id_used,DE-GSTA-20251027|DE-LT-RLP-UA18-1
+Coding_S1-S5,AHR2021-S5,page_or_section,V; IV.4.b
+Coding_S1-S5,AHR2021-S5,time_information,from ~22:15 private notices; some movement after 23:00
+Coding_S1-S5,AHR2021-S5,basis (quotation or summary),Private notice by Landrat ~22:15 relayed by telephone. Some residents received warnings and moved (e.g. one residential group at Lebenshilfe moved to upper floor). Attempted evacuations occurred but were incomplete; many ground-floor residents at Lebenshilfe were not successfully moved before inundation.
+Coding_S1-S5,AHR2021-S5,reason_for_judgement,"Documented instances of actual human protective behaviour (movement to higher floors, some evacuations) exist. However the record also shows substantial incomplete conversion. Coded OBSERVED with partial execution because affirmative human action is present for parts of the exposed population, not a blanket non-execution."
+Coding_S1-S5,AHR2021-S5,coder_note,Evidence is stronger for certain facilities and individuals than for the corridor population as a whole. No comprehensive pre-impact movement figures located.
+Coding_S1-S5,BCHEAT2021-S1,unit_id,BCHEAT2021-S1
+Coding_S1-S5,BCHEAT2021-S1,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S1,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S1,country,Canada
+Coding_S1-S5,BCHEAT2021-S1,year,2021
+Coding_S1-S5,BCHEAT2021-S1,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S1,stage,S1
+Coding_S1-S5,BCHEAT2021-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BCHEAT2021-S1,evidence_status,OBSERVED
+Coding_S1-S5,BCHEAT2021-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S1,source_id_used,dossier forecast and warning items
+Coding_S1-S5,BCHEAT2021-S1,time_information,pre-heat dome peak
+Coding_S1-S5,BCHEAT2021-S1,basis (quotation or summary),Forecasts and heat warnings issued.
+Coding_S1-S5,BCHEAT2021-S1,reason_for_judgement,Hazard knowledge present.
+Coding_S1-S5,BCHEAT2021-S2,unit_id,BCHEAT2021-S2
+Coding_S1-S5,BCHEAT2021-S2,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S2,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S2,country,Canada
+Coding_S1-S5,BCHEAT2021-S2,year,2021
+Coding_S1-S5,BCHEAT2021-S2,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S2,stage,S2
+Coding_S1-S5,BCHEAT2021-S2,stage_name,Actionable risk information
+Coding_S1-S5,BCHEAT2021-S2,evidence_status,OBSERVED
+Coding_S1-S5,BCHEAT2021-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S2,source_id_used,dossier alert and response system items
+Coding_S1-S5,BCHEAT2021-S2,time_information,during the heat event
+Coding_S1-S5,BCHEAT2021-S2,basis (quotation or summary),Alerts and public messaging documented.
+Coding_S1-S5,BCHEAT2021-S2,reason_for_judgement,Actionable information issued.
+Coding_S1-S5,BCHEAT2021-S3,unit_id,BCHEAT2021-S3
+Coding_S1-S5,BCHEAT2021-S3,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S3,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S3,country,Canada
+Coding_S1-S5,BCHEAT2021-S3,year,2021
+Coding_S1-S5,BCHEAT2021-S3,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S3,stage,S3
+Coding_S1-S5,BCHEAT2021-S3,stage_name,Institutional activation
+Coding_S1-S5,BCHEAT2021-S3,evidence_status,OBSERVED
+Coding_S1-S5,BCHEAT2021-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BCHEAT2021-S3,source_id_used,dossier emergency calls and response items
+Coding_S1-S5,BCHEAT2021-S3,time_information,during peak
+Coding_S1-S5,BCHEAT2021-S3,basis (quotation or summary),Emergency response system activated; high call volumes.
+Coding_S1-S5,BCHEAT2021-S3,reason_for_judgement,Institutional activation present.
+Coding_S1-S5,BCHEAT2021-S4,unit_id,BCHEAT2021-S4
+Coding_S1-S5,BCHEAT2021-S4,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S4,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S4,country,Canada
+Coding_S1-S5,BCHEAT2021-S4,year,2021
+Coding_S1-S5,BCHEAT2021-S4,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S4,stage,S4
+Coding_S1-S5,BCHEAT2021-S4,stage_name,Protective action
+Coding_S1-S5,BCHEAT2021-S4,evidence_status,OBSERVED
+Coding_S1-S5,BCHEAT2021-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,BCHEAT2021-S4,source_id_used,dossier cooling centres items
+Coding_S1-S5,BCHEAT2021-S4,time_information,during the event
+Coding_S1-S5,BCHEAT2021-S4,basis (quotation or summary),Cooling centres opened as protective measure.
+Coding_S1-S5,BCHEAT2021-S4,reason_for_judgement,Protective actions (cooling centres) specified and operated; coverage relative to the most vulnerable is not fully quantified.
+Coding_S1-S5,BCHEAT2021-S5,unit_id,BCHEAT2021-S5
+Coding_S1-S5,BCHEAT2021-S5,event_id,BCHEAT2021
+Coding_S1-S5,BCHEAT2021-S5,event,BC heat dome 2021
+Coding_S1-S5,BCHEAT2021-S5,country,Canada
+Coding_S1-S5,BCHEAT2021-S5,year,2021
+Coding_S1-S5,BCHEAT2021-S5,hazard,extreme heat
+Coding_S1-S5,BCHEAT2021-S5,stage,S5
+Coding_S1-S5,BCHEAT2021-S5,stage_name,Actual human protective action
+Coding_S1-S5,BCHEAT2021-S5,evidence_status,UNRESOLVED
+Coding_S1-S5,BCHEAT2021-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,BCHEAT2021-S5,source_id_used,dossier circumstances of people who died; cooling centre use
+Coding_S1-S5,BCHEAT2021-S5,time_information,during peak heat
+Coding_S1-S5,BCHEAT2021-S5,basis (quotation or summary),Cooling centre use is documented at aggregate level. Circumstances of those who died indicate many did not or could not access protective environments. No clear casualty-independent count of successful pre-peak protective relocation for the highest-risk groups.
+Coding_S1-S5,BCHEAT2021-S5,reason_for_judgement,Affirmative human protective action exists for some; overall exposure reduction for the vulnerable population is not established with the required clarity. Coded UNRESOLVED.
+Coding_S1-S5,OSONG2023-S1,unit_id,OSONG2023-S1
+Coding_S1-S5,OSONG2023-S1,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S1,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S1,country,South Korea
+Coding_S1-S5,OSONG2023-S1,year,2023
+Coding_S1-S5,OSONG2023-S1,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S1,stage,S1
+Coding_S1-S5,OSONG2023-S1,stage_name,Hazard knowledge
+Coding_S1-S5,OSONG2023-S1,evidence_status,OBSERVED
+Coding_S1-S5,OSONG2023-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S1,source_id_used,KR-OPM-PR-20230728
+Coding_S1-S5,OSONG2023-S1,page_or_section,investigation findings on monitoring
+Coding_S1-S5,OSONG2023-S1,time_information,pre-event monitoring records exist but were not acted on adequately
+Coding_S1-S5,OSONG2023-S1,basis (quotation or summary),Hazard observation and monitoring records existed; flood-control related notices were generated. Post-event findings criticise monitoring and response.
+Coding_S1-S5,OSONG2023-S1,reason_for_judgement,"Competent bodies held observational knowledge of rising water / design flood level issues before the underpass inundation. S1 met on knowledge, not on subsequent action."
+Coding_S1-S5,OSONG2023-S2,unit_id,OSONG2023-S2
+Coding_S1-S5,OSONG2023-S2,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S2,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S2,country,South Korea
+Coding_S1-S5,OSONG2023-S2,year,2023
+Coding_S1-S5,OSONG2023-S2,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S2,stage,S2
+Coding_S1-S5,OSONG2023-S2,stage_name,Actionable risk information
+Coding_S1-S5,OSONG2023-S2,evidence_status,OBSERVED
+Coding_S1-S5,OSONG2023-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S2,source_id_used,KR-OPM-PR-20230728|KR-OPM-NOTICE-20230717
+Coding_S1-S5,OSONG2023-S2,page_or_section,agency-to-agency warning; 112 calls
+Coding_S1-S5,OSONG2023-S2,time_information,06:34 agency warning of design flood level; 07:02/07:58 public 112 calls; accident ~08:40
+Coding_S1-S5,OSONG2023-S2,basis (quotation or summary),"Agency-to-agency warning that design flood level was being reached (06:34). Two 112 calls requesting evacuation of residents and control of the underpass (07:02, 07:58)."
+Coding_S1-S5,OSONG2023-S2,reason_for_judgement,"Risk information (agency warning and citizen reports) existed before the critical inundation of the underpass. Whether it was fully actionable for the underpass users is a separate question, but the information itself is documented."
+Coding_S1-S5,OSONG2023-S2,coder_note,Public-facing warning specifically closing or restricting the underpass in time is not clearly established as having been issued and received by users.
+Coding_S1-S5,OSONG2023-S3,unit_id,OSONG2023-S3
+Coding_S1-S5,OSONG2023-S3,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S3,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S3,country,South Korea
+Coding_S1-S5,OSONG2023-S3,year,2023
+Coding_S1-S5,OSONG2023-S3,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S3,stage,S3
+Coding_S1-S5,OSONG2023-S3,stage_name,Institutional activation
+Coding_S1-S5,OSONG2023-S3,evidence_status,OBSERVED
+Coding_S1-S5,OSONG2023-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,OSONG2023-S3,source_id_used,KR-OPM-PR-20230728
+Coding_S1-S5,OSONG2023-S3,page_or_section,institutional status passages
+Coding_S1-S5,OSONG2023-S3,time_information,Province stage-3 at 16:40 on 14 July; City stage-3 at 02:15 on 15 July
+Coding_S1-S5,OSONG2023-S3,basis (quotation or summary),Province placed on stage-3 emergency duty (14 July 16:40). City placed on stage-3 (15 July 02:15). These are formal duty-level activations.
+Coding_S1-S5,OSONG2023-S3,reason_for_judgement,Institutional activation (emergency duty stages) is documented. Timing of city activation is after the main rainfall period but before the underpass accident.
+Coding_S1-S5,OSONG2023-S4,unit_id,OSONG2023-S4
+Coding_S1-S5,OSONG2023-S4,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S4,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S4,country,South Korea
+Coding_S1-S5,OSONG2023-S4,year,2023
+Coding_S1-S5,OSONG2023-S4,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S4,stage,S4
+Coding_S1-S5,OSONG2023-S4,stage_name,Protective action
+Coding_S1-S5,OSONG2023-S4,evidence_status,VERIFIED_0
+Coding_S1-S5,OSONG2023-S4,execution_state (S4 and S5 only),not executed
+Coding_S1-S5,OSONG2023-S4,source_id_used,KR-OPM-PR-20230728
+Coding_S1-S5,OSONG2023-S4,page_or_section,post-event investigation findings
+Coding_S1-S5,OSONG2023-S4,time_information,no pre-impact protective measure for the underpass located
+Coding_S1-S5,OSONG2023-S4,basis (quotation or summary),Investigation findings: city did not take necessary measures after receiving notice; provincial police did not attend after 112 calls; monitoring and traffic control were not properly imposed. No record of underpass closure or access control before the inundation that trapped vehicles.
+Coding_S1-S5,OSONG2023-S4,reason_for_judgement,The observation window can be closed for the critical protective action (closure or effective access control of the underpass). Affirmative evidence from the official investigation establishes that the required measure was not executed. Coded VERIFIED_0 / not executed.
+Coding_S1-S5,OSONG2023-S4,coder_note,This is one of the clearer non-execution cases in the set.
+Coding_S1-S5,OSONG2023-S5,unit_id,OSONG2023-S5
+Coding_S1-S5,OSONG2023-S5,event_id,OSONG2023
+Coding_S1-S5,OSONG2023-S5,event,Osong underpass 2023
+Coding_S1-S5,OSONG2023-S5,country,South Korea
+Coding_S1-S5,OSONG2023-S5,year,2023
+Coding_S1-S5,OSONG2023-S5,hazard,rainfall underpass inundation
+Coding_S1-S5,OSONG2023-S5,stage,S5
+Coding_S1-S5,OSONG2023-S5,stage_name,Actual human protective action
+Coding_S1-S5,OSONG2023-S5,evidence_status,UNRESOLVED
+Coding_S1-S5,OSONG2023-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,OSONG2023-S5,source_id_used,KR-OPM-PR-20230728|KR-KTV-20230716-681213
+Coding_S1-S5,OSONG2023-S5,page_or_section,rescue records; non-mention of pre-impact movement
+Coding_S1-S5,OSONG2023-S5,time_information,post-accident rescue of nine people; no pre-impact evacuation record located
+Coding_S1-S5,OSONG2023-S5,basis (quotation or summary),"Nine people rescued at the scene after the accident. The supplied investigation material does not report pre-impact evacuation or self-rescue from the underpass. Non-mention is not by itself proof of absence, but no affirmative record of pre-impact human protective action specific to the underpass users was located."
+Coding_S1-S5,OSONG2023-S5,reason_for_judgement,No affirmative documentation of actual human protective action before local impact at the underpass. Post-impact rescue is not counted as S5 pre-impact action. Coded UNRESOLVED rather than VERIFIED_0 because absence of record is not identical to documented non-action by the exposed persons themselves.
+Coding_S1-S5,MAUI2023-S1,unit_id,MAUI2023-S1
+Coding_S1-S5,MAUI2023-S1,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S1,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S1,country,United States
+Coding_S1-S5,MAUI2023-S1,year,2023
+Coding_S1-S5,MAUI2023-S1,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S1,stage,S1
+Coding_S1-S5,MAUI2023-S1,stage_name,Hazard knowledge
+Coding_S1-S5,MAUI2023-S1,evidence_status,OBSERVED
+Coding_S1-S5,MAUI2023-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S1,source_id_used,dossier items
+Coding_S1-S5,MAUI2023-S1,time_information,pre-fire
+Coding_S1-S5,MAUI2023-S1,basis (quotation or summary),Hazard knowledge of wildfire risk in the area existed.
+Coding_S1-S5,MAUI2023-S1,reason_for_judgement,S1 met.
+Coding_S1-S5,MAUI2023-S2,unit_id,MAUI2023-S2
+Coding_S1-S5,MAUI2023-S2,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S2,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S2,country,United States
+Coding_S1-S5,MAUI2023-S2,year,2023
+Coding_S1-S5,MAUI2023-S2,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S2,stage,S2
+Coding_S1-S5,MAUI2023-S2,stage_name,Actionable risk information
+Coding_S1-S5,MAUI2023-S2,evidence_status,UNRESOLVED
+Coding_S1-S5,MAUI2023-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S2,source_id_used,dossier warning-related items
+Coding_S1-S5,MAUI2023-S2,time_information,morning of 8 Aug 2023
+Coding_S1-S5,MAUI2023-S2,basis (quotation or summary),"Warning and alert issues are a central post-event controversy. The supplied dossier items do not clearly establish a timely, actionable public warning that reached Lahaina residents before the fire front arrived."
+Coding_S1-S5,MAUI2023-S2,reason_for_judgement,Evidence on existence and delivery of actionable risk information before local impact is contested/incomplete in the supplied material. Coded UNRESOLVED.
+Coding_S1-S5,MAUI2023-S3,unit_id,MAUI2023-S3
+Coding_S1-S5,MAUI2023-S3,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S3,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S3,country,United States
+Coding_S1-S5,MAUI2023-S3,year,2023
+Coding_S1-S5,MAUI2023-S3,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S3,stage,S3
+Coding_S1-S5,MAUI2023-S3,stage_name,Institutional activation
+Coding_S1-S5,MAUI2023-S3,evidence_status,OBSERVED
+Coding_S1-S5,MAUI2023-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,MAUI2023-S3,source_id_used,dossier mobilisation authority items
+Coding_S1-S5,MAUI2023-S3,time_information,morning of 8 Aug
+Coding_S1-S5,MAUI2023-S3,basis (quotation or summary),Institutional activation and authority steps occurred as the fire developed.
+Coding_S1-S5,MAUI2023-S3,reason_for_judgement,"Activation present, though timing relative to the rapid fire run is tight."
+Coding_S1-S5,MAUI2023-S4,unit_id,MAUI2023-S4
+Coding_S1-S5,MAUI2023-S4,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S4,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S4,country,United States
+Coding_S1-S5,MAUI2023-S4,year,2023
+Coding_S1-S5,MAUI2023-S4,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S4,stage,S4
+Coding_S1-S5,MAUI2023-S4,stage_name,Protective action
+Coding_S1-S5,MAUI2023-S4,evidence_status,VERIFIED_0
+Coding_S1-S5,MAUI2023-S4,execution_state (S4 and S5 only),not executed
+Coding_S1-S5,MAUI2023-S4,source_id_used,dossier protective and mobilisation items
+Coding_S1-S5,MAUI2023-S4,time_information,morning of 8 Aug
+Coding_S1-S5,MAUI2023-S4,basis (quotation or summary),"No effective, timely evacuation order or traffic control that would have cleared Lahaina before the fire front is documented as having been executed in the supplied material. Post-event focus has been on the absence of such measures."
+Coding_S1-S5,MAUI2023-S4,reason_for_judgement,Observation window for a critical protective action (timely evacuation of Lahaina) can be treated as closed; affirmative evidence of non-execution of an effective measure is present. Coded VERIFIED_0.
+Coding_S1-S5,MAUI2023-S5,unit_id,MAUI2023-S5
+Coding_S1-S5,MAUI2023-S5,event_id,MAUI2023
+Coding_S1-S5,MAUI2023-S5,event,Maui / Lahaina 2023
+Coding_S1-S5,MAUI2023-S5,country,United States
+Coding_S1-S5,MAUI2023-S5,year,2023
+Coding_S1-S5,MAUI2023-S5,hazard,wind-driven wildfire
+Coding_S1-S5,MAUI2023-S5,stage,S5
+Coding_S1-S5,MAUI2023-S5,stage_name,Actual human protective action
+Coding_S1-S5,MAUI2023-S5,evidence_status,UNRESOLVED
+Coding_S1-S5,MAUI2023-S5,execution_state (S4 and S5 only),unresolved
+Coding_S1-S5,MAUI2023-S5,source_id_used,dossier movement items
+Coding_S1-S5,MAUI2023-S5,time_information,during the fire
+Coding_S1-S5,MAUI2023-S5,basis (quotation or summary),Some residents did move and escape; many did not receive timely warning or clear routes. No systematic pre-impact exposure-reduction record for the town as a whole.
+Coding_S1-S5,MAUI2023-S5,reason_for_judgement,Human protective action occurred for some individuals but is not established as a general pre-impact pattern for the exposed population of Lahaina. UNRESOLVED.
+Coding_S1-S5,VALENCIA2024-S1,unit_id,VALENCIA2024-S1
+Coding_S1-S5,VALENCIA2024-S1,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S1,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S1,country,Spain
+Coding_S1-S5,VALENCIA2024-S1,year,2024
+Coding_S1-S5,VALENCIA2024-S1,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S1,stage,S1
+Coding_S1-S5,VALENCIA2024-S1,stage_name,Hazard knowledge
+Coding_S1-S5,VALENCIA2024-S1,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S1,source_id_used,dossier meteorological and hydrological items
+Coding_S1-S5,VALENCIA2024-S1,time_information,pre-event
+Coding_S1-S5,VALENCIA2024-S1,basis (quotation or summary),Meteorological and hydrological knowledge and measurements existed.
+Coding_S1-S5,VALENCIA2024-S1,reason_for_judgement,S1 met.
+Coding_S1-S5,VALENCIA2024-S2,unit_id,VALENCIA2024-S2
+Coding_S1-S5,VALENCIA2024-S2,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S2,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S2,country,Spain
+Coding_S1-S5,VALENCIA2024-S2,year,2024
+Coding_S1-S5,VALENCIA2024-S2,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S2,stage,S2
+Coding_S1-S5,VALENCIA2024-S2,stage_name,Actionable risk information
+Coding_S1-S5,VALENCIA2024-S2,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S2,source_id_used,dossier warning and emergency level items
+Coding_S1-S5,VALENCIA2024-S2,time_information,during the event development
+Coding_S1-S5,VALENCIA2024-S2,basis (quotation or summary),Warnings and emergency levels documented.
+Coding_S1-S5,VALENCIA2024-S2,reason_for_judgement,Actionable information present at institutional level.
+Coding_S1-S5,VALENCIA2024-S3,unit_id,VALENCIA2024-S3
+Coding_S1-S5,VALENCIA2024-S3,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S3,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S3,country,Spain
+Coding_S1-S5,VALENCIA2024-S3,year,2024
+Coding_S1-S5,VALENCIA2024-S3,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S3,stage,S3
+Coding_S1-S5,VALENCIA2024-S3,stage_name,Institutional activation
+Coding_S1-S5,VALENCIA2024-S3,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,VALENCIA2024-S3,source_id_used,dossier activation items
+Coding_S1-S5,VALENCIA2024-S3,time_information,during the event
+Coding_S1-S5,VALENCIA2024-S3,basis (quotation or summary),Activation and emergency level changes recorded.
+Coding_S1-S5,VALENCIA2024-S3,reason_for_judgement,Institutional activation documented.
+Coding_S1-S5,VALENCIA2024-S4,unit_id,VALENCIA2024-S4
+Coding_S1-S5,VALENCIA2024-S4,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S4,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S4,country,Spain
+Coding_S1-S5,VALENCIA2024-S4,year,2024
+Coding_S1-S5,VALENCIA2024-S4,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S4,stage,S4
+Coding_S1-S5,VALENCIA2024-S4,stage_name,Protective action
+Coding_S1-S5,VALENCIA2024-S4,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S4,execution_state (S4 and S5 only),partial
+Coding_S1-S5,VALENCIA2024-S4,source_id_used,dossier protective and mobilisation items
+Coding_S1-S5,VALENCIA2024-S4,time_information,during the event
+Coding_S1-S5,VALENCIA2024-S4,basis (quotation or summary),Some protective and mobilisation actions occurred; timing and completeness relative to the most affected municipalities (e.g. Poyo / L'Horta Sud) are problematic.
+Coding_S1-S5,VALENCIA2024-S4,reason_for_judgement,Protective actions specified in places; overall execution incomplete relative to the scale of flooding.
+Coding_S1-S5,VALENCIA2024-S5,unit_id,VALENCIA2024-S5
+Coding_S1-S5,VALENCIA2024-S5,event_id,VALENCIA2024
+Coding_S1-S5,VALENCIA2024-S5,event,Valencia 2024
+Coding_S1-S5,VALENCIA2024-S5,country,Spain
+Coding_S1-S5,VALENCIA2024-S5,year,2024
+Coding_S1-S5,VALENCIA2024-S5,hazard,extreme rainfall flash flood
+Coding_S1-S5,VALENCIA2024-S5,stage,S5
+Coding_S1-S5,VALENCIA2024-S5,stage_name,Actual human protective action
+Coding_S1-S5,VALENCIA2024-S5,evidence_status,OBSERVED
+Coding_S1-S5,VALENCIA2024-S5,execution_state (S4 and S5 only),partial
+Coding_S1-S5,VALENCIA2024-S5,source_id_used,dossier actual departure / movement items
+Coding_S1-S5,VALENCIA2024-S5,time_information,during flooding
+Coding_S1-S5,VALENCIA2024-S5,basis (quotation or summary),Documented movement and departures in some areas; many residents were caught by rapidly rising water.
+Coding_S1-S5,VALENCIA2024-S5,reason_for_judgement,Human protective action present for some; not generalisable to all affected localities without stronger timing evidence.
+Coding_S1-S5,BLATTEN2025-S1,unit_id,BLATTEN2025-S1
+Coding_S1-S5,BLATTEN2025-S1,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S1,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S1,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S1,year,2025
+Coding_S1-S5,BLATTEN2025-S1,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S1,stage,S1
+Coding_S1-S5,BLATTEN2025-S1,stage_name,Hazard knowledge
+Coding_S1-S5,BLATTEN2025-S1,evidence_status,OBSERVED
+Coding_S1-S5,BLATTEN2025-S1,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S1,source_id_used,dossier items
+Coding_S1-S5,BLATTEN2025-S1,time_information,pre-event monitoring
+Coding_S1-S5,BLATTEN2025-S1,basis (quotation or summary),Hazard knowledge and monitoring of the slope/glacier situation existed.
+Coding_S1-S5,BLATTEN2025-S1,reason_for_judgement,S1 met.
+Coding_S1-S5,BLATTEN2025-S2,unit_id,BLATTEN2025-S2
+Coding_S1-S5,BLATTEN2025-S2,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S2,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S2,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S2,year,2025
+Coding_S1-S5,BLATTEN2025-S2,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S2,stage,S2
+Coding_S1-S5,BLATTEN2025-S2,stage_name,Actionable risk information
+Coding_S1-S5,BLATTEN2025-S2,evidence_status,OBSERVED
+Coding_S1-S5,BLATTEN2025-S2,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S2,source_id_used,dossier protective measure / movement items
+Coding_S1-S5,BLATTEN2025-S2,time_information,pre-impact
+Coding_S1-S5,BLATTEN2025-S2,basis (quotation or summary),Risk information and protective measures leading to movement of people documented.
+Coding_S1-S5,BLATTEN2025-S2,reason_for_judgement,Actionable information led to action.
+Coding_S1-S5,BLATTEN2025-S3,unit_id,BLATTEN2025-S3
+Coding_S1-S5,BLATTEN2025-S3,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S3,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S3,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S3,year,2025
+Coding_S1-S5,BLATTEN2025-S3,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S3,stage,S3
+Coding_S1-S5,BLATTEN2025-S3,stage_name,Institutional activation
+Coding_S1-S5,BLATTEN2025-S3,evidence_status,OBSERVED
+Coding_S1-S5,BLATTEN2025-S3,execution_state (S4 and S5 only),not recorded for this stage
+Coding_S1-S5,BLATTEN2025-S3,source_id_used,dossier mobilisation authority items
+Coding_S1-S5,BLATTEN2025-S3,time_information,pre-impact
+Coding_S1-S5,BLATTEN2025-S3,basis (quotation or summary),Authority and escalation for protective measures documented.
+Coding_S1-S5,BLATTEN2025-S3,reason_for_judgement,Activation present.
+Coding_S1-S5,BLATTEN2025-S4,unit_id,BLATTEN2025-S4
+Coding_S1-S5,BLATTEN2025-S4,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S4,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S4,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S4,year,2025
+Coding_S1-S5,BLATTEN2025-S4,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S4,stage,S4
+Coding_S1-S5,BLATTEN2025-S4,stage_name,Protective action
+Coding_S1-S5,BLATTEN2025-S4,evidence_status,OBSERVED
+Coding_S1-S5,BLATTEN2025-S4,execution_state (S4 and S5 only),completed
+Coding_S1-S5,BLATTEN2025-S4,source_id_used,dossier protective measure items
+Coding_S1-S5,BLATTEN2025-S4,time_information,pre-impact
+Coding_S1-S5,BLATTEN2025-S4,basis (quotation or summary),Protective measures including movement of people out of the hazard zone were carried out before the main event.
+Coding_S1-S5,BLATTEN2025-S4,reason_for_judgement,Clear pre-impact protective action.
+Coding_S1-S5,BLATTEN2025-S5,unit_id,BLATTEN2025-S5
+Coding_S1-S5,BLATTEN2025-S5,event_id,BLATTEN2025
+Coding_S1-S5,BLATTEN2025-S5,event,Blatten 2025
+Coding_S1-S5,BLATTEN2025-S5,country,Switzerland
+Coding_S1-S5,BLATTEN2025-S5,year,2025
+Coding_S1-S5,BLATTEN2025-S5,hazard,rock-glacier collapse
+Coding_S1-S5,BLATTEN2025-S5,stage,S5
+Coding_S1-S5,BLATTEN2025-S5,stage_name,Actual human protective action
+Coding_S1-S5,BLATTEN2025-S5,evidence_status,OBSERVED
+Coding_S1-S5,BLATTEN2025-S5,execution_state (S4 and S5 only),completed
+Coding_S1-S5,BLATTEN2025-S5,source_id_used,dossier movement of people items
+Coding_S1-S5,BLATTEN2025-S5,time_information,pre-impact
+Coding_S1-S5,BLATTEN2025-S5,basis (quotation or summary),Residents were moved; the village was largely cleared before the major mass-movement impact.
+Coding_S1-S5,BLATTEN2025-S5,reason_for_judgement,Actual human protective action completed before local impact. One of the clearer positive cases.
+Coding_Break,WJAPAN2018-BREAK,unit_id,WJAPAN2018-BREAK
+Coding_Break,WJAPAN2018-BREAK,event_id,WJAPAN2018
+Coding_Break,WJAPAN2018-BREAK,event,West Japan heavy rain 2018
+Coding_Break,WJAPAN2018-BREAK,country,Japan
+Coding_Break,WJAPAN2018-BREAK,year,2018
+Coding_Break,WJAPAN2018-BREAK,hazard,rainfall flood landslide
+Coding_Break,WJAPAN2018-BREAK,primary_discontinuity,PROTECTIVE_ACTION_EXECUTION
+Coding_Break,WJAPAN2018-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,WJAPAN2018-BREAK,source_id_used,JP-KURASHIKI-KENSHO|JP-CAO-WG-H30-SANKO2
+Coding_Break,WJAPAN2018-BREAK,page_or_section,Mabi chronology
+Coding_Break,WJAPAN2018-BREAK,time_information,evacuation info from 22:00; overtopping ~23:45; deeper inundation later
+Coding_Break,WJAPAN2018-BREAK,basis (quotation or summary),Evacuation information was issued but the most severe inundation in Mabi still caught many. Break located at execution/scope of protective action relative to the actual hazard footprint.
+Coding_Break,WJAPAN2018-BREAK,reason_for_judgement,Primary at protective-action execution. No clear second distinct operational problem elevated to secondary.
+Coding_Break,HAGIBIS2019-BREAK,unit_id,HAGIBIS2019-BREAK
+Coding_Break,HAGIBIS2019-BREAK,event_id,HAGIBIS2019
+Coding_Break,HAGIBIS2019-BREAK,event,Typhoon Hagibis 2019
+Coding_Break,HAGIBIS2019-BREAK,country,Japan
+Coding_Break,HAGIBIS2019-BREAK,year,2019
+Coding_Break,HAGIBIS2019-BREAK,hazard,typhoon river flood
+Coding_Break,HAGIBIS2019-BREAK,primary_discontinuity,NO_ASSIGNMENT
+Coding_Break,HAGIBIS2019-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,HAGIBIS2019-BREAK,source_id_used,dossier overall
+Coding_Break,HAGIBIS2019-BREAK,page_or_section,various
+Coding_Break,HAGIBIS2019-BREAK,time_information,pre- and during impact
+Coding_Break,HAGIBIS2019-BREAK,basis (quotation or summary),"Warnings, activation and protective measures are documented. The record does not support a clear single operational discontinuity under the codebook rules."
+Coding_Break,HAGIBIS2019-BREAK,reason_for_judgement,No assignment. Missing detail in places does not automatically create a break.
+Coding_Break,LEKIMA2019-BREAK,unit_id,LEKIMA2019-BREAK
+Coding_Break,LEKIMA2019-BREAK,event_id,LEKIMA2019
+Coding_Break,LEKIMA2019-BREAK,event,Typhoon Lekima 2019
+Coding_Break,LEKIMA2019-BREAK,country,China
+Coding_Break,LEKIMA2019-BREAK,year,2019
+Coding_Break,LEKIMA2019-BREAK,hazard,typhoon rainfall flood
+Coding_Break,LEKIMA2019-BREAK,primary_discontinuity,NO_ASSIGNMENT
+Coding_Break,LEKIMA2019-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,LEKIMA2019-BREAK,source_id_used,dossier overall
+Coding_Break,LEKIMA2019-BREAK,page_or_section,various
+Coding_Break,LEKIMA2019-BREAK,time_information,pre-landfall to impact
+Coding_Break,LEKIMA2019-BREAK,basis (quotation or summary),"Preparatory measures, activation and movement are present. No clear break localised."
+Coding_Break,LEKIMA2019-BREAK,reason_for_judgement,No assignment.
+Coding_Break,BLACKSUMMER2019-BREAK,unit_id,BLACKSUMMER2019-BREAK
+Coding_Break,BLACKSUMMER2019-BREAK,event_id,BLACKSUMMER2019
+Coding_Break,BLACKSUMMER2019-BREAK,event,Black Summer 2019-20
+Coding_Break,BLACKSUMMER2019-BREAK,country,Australia
+Coding_Break,BLACKSUMMER2019-BREAK,year,2019
+Coding_Break,BLACKSUMMER2019-BREAK,hazard,wildfire
+Coding_Break,BLACKSUMMER2019-BREAK,primary_discontinuity,NO_ASSIGNMENT
+Coding_Break,BLACKSUMMER2019-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,BLACKSUMMER2019-BREAK,source_id_used,dossier overall
+Coding_Break,BLACKSUMMER2019-BREAK,page_or_section,season-long
+Coding_Break,BLACKSUMMER2019-BREAK,time_information,season
+Coding_Break,BLACKSUMMER2019-BREAK,basis (quotation or summary),"Across a multi-month campaign, warnings, activation and large-scale protective movement are documented. No single discontinuity dominates the record under the coding rules."
+Coding_Break,BLACKSUMMER2019-BREAK,reason_for_judgement,No assignment for the season as a whole.
+Coding_Break,ZHENGZHOU2021-BREAK,unit_id,ZHENGZHOU2021-BREAK
+Coding_Break,ZHENGZHOU2021-BREAK,event_id,ZHENGZHOU2021
+Coding_Break,ZHENGZHOU2021-BREAK,event,Zhengzhou 2021
+Coding_Break,ZHENGZHOU2021-BREAK,country,China
+Coding_Break,ZHENGZHOU2021-BREAK,year,2021
+Coding_Break,ZHENGZHOU2021-BREAK,hazard,extreme urban rainfall
+Coding_Break,ZHENGZHOU2021-BREAK,primary_discontinuity,PROTECTIVE_ACTION_EXECUTION
+Coding_Break,ZHENGZHOU2021-BREAK,secondary_discontinuity (only if applicable),PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+Coding_Break,ZHENGZHOU2021-BREAK,source_id_used,CN-MEM-QA-20220121|CN-STATECOUNCIL-20220121
+Coding_Break,ZHENGZHOU2021-BREAK,page_or_section,investigation report
+Coding_Break,ZHENGZHOU2021-BREAK,time_information,warning 16:01; Level I 16:30; urban impacts later afternoon/evening
+Coding_Break,ZHENGZHOU2021-BREAK,basis (quotation or summary),"Warnings and Level I response existed, but urban core protective execution (especially transport and low-lying areas) and public delivery effectiveness are documented as deficient in the investigation material."
+Coding_Break,ZHENGZHOU2021-BREAK,reason_for_judgement,Primary at protective-action execution; secondary at public delivery because the investigation highlights gaps between institutional knowledge/response and effective public protection in the urban core.
+Coding_Break,AHR2021-BREAK,unit_id,AHR2021-BREAK
+Coding_Break,AHR2021-BREAK,event_id,AHR2021
+Coding_Break,AHR2021-BREAK,event,Ahr valley 2021
+Coding_Break,AHR2021-BREAK,country,Germany
+Coding_Break,AHR2021-BREAK,year,2021
+Coding_Break,AHR2021-BREAK,hazard,flash flood
+Coding_Break,AHR2021-BREAK,primary_discontinuity,PROTECTIVE_ACTION_EXECUTION
+Coding_Break,AHR2021-BREAK,secondary_discontinuity (only if applicable),PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+Coding_Break,AHR2021-BREAK,source_id_used,DE-GSTA-20251027|DE-LT-RLP-UA18-1
+Coding_Break,AHR2021-BREAK,page_or_section,"IV.4.b; PDF pp.1162-1163, 1615-1616"
+Coding_Break,AHR2021-BREAK,time_information,order 22:04; public press 23:15; KATWARN arrangement ~22:37
+Coding_Break,AHR2021-BREAK,basis (quotation or summary),"Limited 50-m corridor evacuation ordered at 22:04. Public press release only at 23:15. KATWARN public message arrangement requested after the order. Private notices by Landrat ~22:15 reached some individuals. At Lebenshilfe, warning ~23:00-23:15 reached staff but full movement of residents was not achieved before inundation."
+Coding_Break,AHR2021-BREAK,reason_for_judgement,"Primary break located at protective-action execution: a formal order existed but its scope was narrow and timely, effective implementation across the exposed population is not fully documented. Secondary problem in public delivery: the formal order and wider public dissemination lagged, so actionable information reached many residents late or incompletely. Casualties not used for this judgement."
+Coding_Break,AHR2021-BREAK,coder_note,Secondary assigned because public delivery delay is distinct from and precedes incomplete execution of the limited order.
+Coding_Break,BCHEAT2021-BREAK,unit_id,BCHEAT2021-BREAK
+Coding_Break,BCHEAT2021-BREAK,event_id,BCHEAT2021
+Coding_Break,BCHEAT2021-BREAK,event,BC heat dome 2021
+Coding_Break,BCHEAT2021-BREAK,country,Canada
+Coding_Break,BCHEAT2021-BREAK,year,2021
+Coding_Break,BCHEAT2021-BREAK,hazard,extreme heat
+Coding_Break,BCHEAT2021-BREAK,primary_discontinuity,CONVERSION_TO_HUMAN_ACTION
+Coding_Break,BCHEAT2021-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,BCHEAT2021-BREAK,source_id_used,dossier cooling centres and mortality circumstances
+Coding_Break,BCHEAT2021-BREAK,page_or_section,during peak heat
+Coding_Break,BCHEAT2021-BREAK,time_information,peak period
+Coding_Break,BCHEAT2021-BREAK,basis (quotation or summary),"Cooling centres and alerts existed, but conversion into protective behaviour by the most vulnerable (many of whom died in place) is the central documented problem."
+Coding_Break,BCHEAT2021-BREAK,reason_for_judgement,Primary at conversion to human action. No secondary elevated.
+Coding_Break,OSONG2023-BREAK,unit_id,OSONG2023-BREAK
+Coding_Break,OSONG2023-BREAK,event_id,OSONG2023
+Coding_Break,OSONG2023-BREAK,event,Osong underpass 2023
+Coding_Break,OSONG2023-BREAK,country,South Korea
+Coding_Break,OSONG2023-BREAK,year,2023
+Coding_Break,OSONG2023-BREAK,hazard,rainfall underpass inundation
+Coding_Break,OSONG2023-BREAK,primary_discontinuity,PROTECTIVE_ACTION_EXECUTION
+Coding_Break,OSONG2023-BREAK,secondary_discontinuity (only if applicable),INSTITUTIONAL_ACTIVATION
+Coding_Break,OSONG2023-BREAK,source_id_used,KR-OPM-PR-20230728
+Coding_Break,OSONG2023-BREAK,page_or_section,investigation findings
+Coding_Break,OSONG2023-BREAK,time_information,agency warning 06:34; 112 calls 07:02/07:58; accident ~08:40
+Coding_Break,OSONG2023-BREAK,basis (quotation or summary),Critical protective action (underpass control/closure) was not executed despite agency knowledge and citizen reports. Institutional response after notices is also criticised.
+Coding_Break,OSONG2023-BREAK,reason_for_judgement,Primary at protective-action execution (clear non-execution). Secondary at institutional activation/response because duty stages existed but effective operational response to the underpass risk did not.
+Coding_Break,MAUI2023-BREAK,unit_id,MAUI2023-BREAK
+Coding_Break,MAUI2023-BREAK,event_id,MAUI2023
+Coding_Break,MAUI2023-BREAK,event,Maui / Lahaina 2023
+Coding_Break,MAUI2023-BREAK,country,United States
+Coding_Break,MAUI2023-BREAK,year,2023
+Coding_Break,MAUI2023-BREAK,hazard,wind-driven wildfire
+Coding_Break,MAUI2023-BREAK,primary_discontinuity,PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+Coding_Break,MAUI2023-BREAK,secondary_discontinuity (only if applicable),PROTECTIVE_ACTION_EXECUTION
+Coding_Break,MAUI2023-BREAK,source_id_used,dossier overall
+Coding_Break,MAUI2023-BREAK,page_or_section,morning 8 Aug 2023
+Coding_Break,MAUI2023-BREAK,time_information,rapid fire run on Lahaina
+Coding_Break,MAUI2023-BREAK,basis (quotation or summary),"The dominant documented problems are the failure of timely public warning delivery to Lahaina residents and the absence of an effective, executed evacuation/traffic-control measure before the fire front."
+Coding_Break,MAUI2023-BREAK,reason_for_judgement,Primary at public delivery of actionable information; secondary at protective-action execution. Both are strongly present in the post-event record.
+Coding_Break,VALENCIA2024-BREAK,unit_id,VALENCIA2024-BREAK
+Coding_Break,VALENCIA2024-BREAK,event_id,VALENCIA2024
+Coding_Break,VALENCIA2024-BREAK,event,Valencia 2024
+Coding_Break,VALENCIA2024-BREAK,country,Spain
+Coding_Break,VALENCIA2024-BREAK,year,2024
+Coding_Break,VALENCIA2024-BREAK,hazard,extreme rainfall flash flood
+Coding_Break,VALENCIA2024-BREAK,primary_discontinuity,PUBLIC_DELIVERY_OF_ACTIONABLE_INFORMATION
+Coding_Break,VALENCIA2024-BREAK,secondary_discontinuity (only if applicable),PROTECTIVE_ACTION_EXECUTION
+Coding_Break,VALENCIA2024-BREAK,source_id_used,dossier warning and mobilisation items
+Coding_Break,VALENCIA2024-BREAK,page_or_section,during the event
+Coding_Break,VALENCIA2024-BREAK,time_information,rapid flooding in Poyo / L'Horta Sud and other municipalities
+Coding_Break,VALENCIA2024-BREAK,basis (quotation or summary),"Institutional knowledge and some activation existed, but timely public delivery of actionable information and effective protective execution in the most affected localities are the documented weak links."
+Coding_Break,VALENCIA2024-BREAK,reason_for_judgement,Primary at public delivery; secondary at protective-action execution.
+Coding_Break,BLATTEN2025-BREAK,unit_id,BLATTEN2025-BREAK
+Coding_Break,BLATTEN2025-BREAK,event_id,BLATTEN2025
+Coding_Break,BLATTEN2025-BREAK,event,Blatten 2025
+Coding_Break,BLATTEN2025-BREAK,country,Switzerland
+Coding_Break,BLATTEN2025-BREAK,year,2025
+Coding_Break,BLATTEN2025-BREAK,hazard,rock-glacier collapse
+Coding_Break,BLATTEN2025-BREAK,primary_discontinuity,CONNECTED_CHAIN
+Coding_Break,BLATTEN2025-BREAK,secondary_discontinuity (only if applicable),NONE
+Coding_Break,BLATTEN2025-BREAK,source_id_used,dossier overall
+Coding_Break,BLATTEN2025-BREAK,page_or_section,pre-impact
+Coding_Break,BLATTEN2025-BREAK,time_information,pre-impact clearance
+Coding_Break,BLATTEN2025-BREAK,basis (quotation or summary),"Monitoring, risk information, institutional action and actual movement of residents out of the hazard zone are documented as having occurred before the main impact. The chain holds."
+Coding_Break,BLATTEN2025-BREAK,reason_for_judgement,CONNECTED_CHAIN. No discontinuity assigned.
+Coding_PreImpact,WJAPAN2018-PRE,unit_id,WJAPAN2018-PRE
+Coding_PreImpact,WJAPAN2018-PRE,event_id,WJAPAN2018
+Coding_PreImpact,WJAPAN2018-PRE,event,West Japan heavy rain 2018
+Coding_PreImpact,WJAPAN2018-PRE,focal locality or sub-unit (state it),"Mabi, Kurashiki (primary focus)"
+Coding_PreImpact,WJAPAN2018-PRE,actual_human_protective_action,YES (shelter movement documented at event scale; local pre-impact movement less quantified)
+Coding_PreImpact,WJAPAN2018-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,WJAPAN2018-PRE,local_impact_reference (what and when),Oda River levee issues and Mabi inundation from late 6 July into 7 July; overtopping ~23:45 6 July
+Coding_PreImpact,WJAPAN2018-PRE,protective_action_timing (as stated in the source),evacuation information from 22:00 6 July onward
+Coding_PreImpact,WJAPAN2018-PRE,timing_relative_to_local_impact,UNRESOLVED / IMPACT_OVERLAPPING for parts of Mabi
+Coding_PreImpact,WJAPAN2018-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,WJAPAN2018-PRE,source_id_used,JP-CAO-WG-H30-SANKO1|JP-KURASHIKI-KENSHO
+Coding_PreImpact,WJAPAN2018-PRE,page_or_section,Mabi chronology and shelter stats
+Coding_PreImpact,WJAPAN2018-PRE,basis (quotation or summary),"Event-wide shelter numbers exist but casualty-independent, timed exposure reduction specifically for the Mabi inundation footprint before local impact is not clearly established."
+Coding_PreImpact,WJAPAN2018-PRE,reason_for_judgement,Gate conditions not all affirmatively met for the focal locality.
+Coding_PreImpact,HAGIBIS2019-PRE,unit_id,HAGIBIS2019-PRE
+Coding_PreImpact,HAGIBIS2019-PRE,event_id,HAGIBIS2019
+Coding_PreImpact,HAGIBIS2019-PRE,event,Typhoon Hagibis 2019
+Coding_PreImpact,HAGIBIS2019-PRE,focal locality or sub-unit (state it),Nationwide / major river basins
+Coding_PreImpact,HAGIBIS2019-PRE,actual_human_protective_action,YES (movement documented)
+Coding_PreImpact,HAGIBIS2019-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,HAGIBIS2019-PRE,local_impact_reference (what and when),typhoon-related river flooding during and after landfall
+Coding_PreImpact,HAGIBIS2019-PRE,protective_action_timing (as stated in the source),pre- and during-impact evacuations
+Coding_PreImpact,HAGIBIS2019-PRE,timing_relative_to_local_impact,mixed
+Coding_PreImpact,HAGIBIS2019-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,HAGIBIS2019-PRE,source_id_used,dossier movement items
+Coding_PreImpact,HAGIBIS2019-PRE,page_or_section,various
+Coding_PreImpact,HAGIBIS2019-PRE,basis (quotation or summary),Human movement is documented but strict pre-impact exposure reduction with casualty-independent evidence and clear timing vs local river impacts is not uniformly established.
+Coding_PreImpact,HAGIBIS2019-PRE,reason_for_judgement,UNRESOLVED under the strict gate.
+Coding_PreImpact,LEKIMA2019-PRE,unit_id,LEKIMA2019-PRE
+Coding_PreImpact,LEKIMA2019-PRE,event_id,LEKIMA2019
+Coding_PreImpact,LEKIMA2019-PRE,event,Typhoon Lekima 2019
+Coding_PreImpact,LEKIMA2019-PRE,focal locality or sub-unit (state it),Zhejiang province (primary)
+Coding_PreImpact,LEKIMA2019-PRE,actual_human_protective_action,YES
+Coding_PreImpact,LEKIMA2019-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,LEKIMA2019-PRE,local_impact_reference (what and when),landfall and associated impacts
+Coding_PreImpact,LEKIMA2019-PRE,protective_action_timing (as stated in the source),pre-landfall preparatory movement
+Coding_PreImpact,LEKIMA2019-PRE,timing_relative_to_local_impact,PRE_IMPACT for preparatory actions
+Coding_PreImpact,LEKIMA2019-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,LEKIMA2019-PRE,source_id_used,dossier movement and preparatory items
+Coding_PreImpact,LEKIMA2019-PRE,page_or_section,various
+Coding_PreImpact,LEKIMA2019-PRE,basis (quotation or summary),Preparatory movement is documented; strict gate evidence for exposure reduction before local impacts is incomplete in the supplied summaries.
+Coding_PreImpact,LEKIMA2019-PRE,reason_for_judgement,UNRESOLVED.
+Coding_PreImpact,BLACKSUMMER2019-PRE,unit_id,BLACKSUMMER2019-PRE
+Coding_PreImpact,BLACKSUMMER2019-PRE,event_id,BLACKSUMMER2019
+Coding_PreImpact,BLACKSUMMER2019-PRE,event,Black Summer 2019-20
+Coding_PreImpact,BLACKSUMMER2019-PRE,focal locality or sub-unit (state it),Whole season (no single event-wide reference)
+Coding_PreImpact,BLACKSUMMER2019-PRE,actual_human_protective_action,YES (extensive)
+Coding_PreImpact,BLACKSUMMER2019-PRE,casualty_independent_exposure_evidence,"YES (in many firegrounds, people left inter-face areas)"
+Coding_PreImpact,BLACKSUMMER2019-PRE,local_impact_reference (what and when),multiple fire runs across months
+Coding_PreImpact,BLACKSUMMER2019-PRE,protective_action_timing (as stated in the source),numerous pre-fire-front evacuations
+Coding_PreImpact,BLACKSUMMER2019-PRE,timing_relative_to_local_impact,PRE_IMPACT in many documented cases
+Coding_PreImpact,BLACKSUMMER2019-PRE,strict_pre_impact_exposure_judgement,YES (for multiple documented localities; not claimed as universal)
+Coding_PreImpact,BLACKSUMMER2019-PRE,source_id_used,dossier human movement and protective action items
+Coding_PreImpact,BLACKSUMMER2019-PRE,page_or_section,season records
+Coding_PreImpact,BLACKSUMMER2019-PRE,basis (quotation or summary),"Across the season there are many documented cases of actual human protective action before local fire impact, with exposure evidence independent of casualties. The strict gate can be met for numerous sub-units even if not for every fireground."
+Coding_PreImpact,BLACKSUMMER2019-PRE,reason_for_judgement,YES at season level for the documented protective movements; individual firegrounds would require separate sub-unit rows if finer resolution were demanded.
+Coding_PreImpact,ZHENGZHOU2021-PRE,unit_id,ZHENGZHOU2021-PRE
+Coding_PreImpact,ZHENGZHOU2021-PRE,event_id,ZHENGZHOU2021
+Coding_PreImpact,ZHENGZHOU2021-PRE,event,Zhengzhou 2021
+Coding_PreImpact,ZHENGZHOU2021-PRE,focal locality or sub-unit (state it),Urban core vs mountainous districts (differ)
+Coding_PreImpact,ZHENGZHOU2021-PRE,actual_human_protective_action,YES (large transfer numbers cited)
+Coding_PreImpact,ZHENGZHOU2021-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,ZHENGZHOU2021-PRE,local_impact_reference (what and when),extreme rainfall and urban flooding 20 July afternoon/evening
+Coding_PreImpact,ZHENGZHOU2021-PRE,protective_action_timing (as stated in the source),transfers reported; exact timing vs urban inundation incomplete
+Coding_PreImpact,ZHENGZHOU2021-PRE,timing_relative_to_local_impact,UNRESOLVED for urban core
+Coding_PreImpact,ZHENGZHOU2021-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,ZHENGZHOU2021-PRE,source_id_used,CN-MEM-20210721-392454|CN-ERQI-20210722|CN-STATECOUNCIL-20220121
+Coding_PreImpact,ZHENGZHOU2021-PRE,page_or_section,transfer and investigation passages
+Coding_PreImpact,ZHENGZHOU2021-PRE,basis (quotation or summary),Large transfer figures exist but timing relative to urban core local impacts and casualty-independent exposure reduction for the most affected urban populations are not fully established.
+Coding_PreImpact,ZHENGZHOU2021-PRE,reason_for_judgement,UNRESOLVED under strict gate for the urban core; mountainous districts may differ.
+Coding_PreImpact,AHR2021-PRE,unit_id,AHR2021-PRE
+Coding_PreImpact,AHR2021-PRE,event_id,AHR2021
+Coding_PreImpact,AHR2021-PRE,event,Ahr valley 2021
+Coding_PreImpact,AHR2021-PRE,focal locality or sub-unit (state it),Bad Neuenahr-Ahrweiler / Sinzig corridor and Lebenshilfe facility (sub-units differ)
+Coding_PreImpact,AHR2021-PRE,actual_human_protective_action,YES (partial; some documented movement to upper floors and limited evacuations)
+Coding_PreImpact,AHR2021-PRE,casualty_independent_exposure_evidence,UNRESOLVED (no clear casualty-independent count of people who left the hazard footprint before inundation)
+Coding_PreImpact,AHR2021-PRE,local_impact_reference (what and when),Local inundation of facilities and low-lying areas evening/night of 14-15 July 2021; exact onset times for individual sites not uniformly stated
+Coding_PreImpact,AHR2021-PRE,protective_action_timing (as stated in the source),Private notices ~22:15; formal order 22:04; public press 23:15; facility warning ~23:00-23:15
+Coding_PreImpact,AHR2021-PRE,timing_relative_to_local_impact,UNRESOLVED for most of the corridor population; IMPACT_OVERLAPPING or POST for some facility actions
+Coding_PreImpact,AHR2021-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,AHR2021-PRE,source_id_used,DE-GSTA-20251027|DE-LT-RLP-UA18-1
+Coding_PreImpact,AHR2021-PRE,page_or_section,IV.4.b; V
+Coding_PreImpact,AHR2021-PRE,basis (quotation or summary),"Documented human movement exists (e.g. one Lebenshilfe group moved upstairs; some private notifications led to action). However, no systematic, casualty-independent evidence establishes that the population within the relevant hazard footprint had been reduced before local impact. Facility inundation timing relative to movement remains incompletely documented."
+Coding_PreImpact,AHR2021-PRE,reason_for_judgement,"All three gate conditions are not simultaneously satisfied with affirmative evidence. Actual human action is present in places, but exposure-reduction evidence independent of casualties and clear pre-impact timing for the main exposed population are not established. Therefore overall UNRESOLVED."
+Coding_PreImpact,AHR2021-PRE,coder_note,Sub-unit differences noted; positive evidence from one facility not transferred to the whole corridor.
+Coding_PreImpact,BCHEAT2021-PRE,unit_id,BCHEAT2021-PRE
+Coding_PreImpact,BCHEAT2021-PRE,event_id,BCHEAT2021
+Coding_PreImpact,BCHEAT2021-PRE,event,BC heat dome 2021
+Coding_PreImpact,BCHEAT2021-PRE,focal locality or sub-unit (state it),British Columbia (heat dome)
+Coding_PreImpact,BCHEAT2021-PRE,actual_human_protective_action,PARTIAL (cooling centre use)
+Coding_PreImpact,BCHEAT2021-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,BCHEAT2021-PRE,local_impact_reference (what and when),peak heat period late June 2021
+Coding_PreImpact,BCHEAT2021-PRE,protective_action_timing (as stated in the source),cooling centres during peak
+Coding_PreImpact,BCHEAT2021-PRE,timing_relative_to_local_impact,IMPACT_OVERLAPPING
+Coding_PreImpact,BCHEAT2021-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,BCHEAT2021-PRE,source_id_used,dossier cooling centres and mortality circumstances
+Coding_PreImpact,BCHEAT2021-PRE,page_or_section,various
+Coding_PreImpact,BCHEAT2021-PRE,basis (quotation or summary),Cooling centre use is documented but does not establish that the highest-risk population had reduced its exposure before peak heat in a casualty-independent way.
+Coding_PreImpact,BCHEAT2021-PRE,reason_for_judgement,UNRESOLVED.
+Coding_PreImpact,OSONG2023-PRE,unit_id,OSONG2023-PRE
+Coding_PreImpact,OSONG2023-PRE,event_id,OSONG2023
+Coding_PreImpact,OSONG2023-PRE,event,Osong underpass 2023
+Coding_PreImpact,OSONG2023-PRE,focal locality or sub-unit (state it),Gungpyeong 2 underpass
+Coding_PreImpact,OSONG2023-PRE,actual_human_protective_action,NO affirmative pre-impact record
+Coding_PreImpact,OSONG2023-PRE,casualty_independent_exposure_evidence,NO
+Coding_PreImpact,OSONG2023-PRE,local_impact_reference (what and when),underpass inundation ~08:40 15 July 2023
+Coding_PreImpact,OSONG2023-PRE,protective_action_timing (as stated in the source),no pre-impact protective action for underpass users located
+Coding_PreImpact,OSONG2023-PRE,timing_relative_to_local_impact,N/A
+Coding_PreImpact,OSONG2023-PRE,strict_pre_impact_exposure_judgement,NO
+Coding_PreImpact,OSONG2023-PRE,source_id_used,KR-OPM-PR-20230728|KR-KTV-20230716-681213
+Coding_PreImpact,OSONG2023-PRE,page_or_section,investigation and rescue records
+Coding_PreImpact,OSONG2023-PRE,basis (quotation or summary),No affirmative record of pre-impact human protective action by underpass users. Post-accident rescue does not satisfy the gate.
+Coding_PreImpact,OSONG2023-PRE,reason_for_judgement,NO. The gate fails on actual pre-impact human protective action.
+Coding_PreImpact,MAUI2023-PRE,unit_id,MAUI2023-PRE
+Coding_PreImpact,MAUI2023-PRE,event_id,MAUI2023
+Coding_PreImpact,MAUI2023-PRE,event,Maui / Lahaina 2023
+Coding_PreImpact,MAUI2023-PRE,focal locality or sub-unit (state it),Lahaina
+Coding_PreImpact,MAUI2023-PRE,actual_human_protective_action,PARTIAL (some residents escaped)
+Coding_PreImpact,MAUI2023-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,MAUI2023-PRE,local_impact_reference (what and when),fire front reaching Lahaina 8 Aug 2023
+Coding_PreImpact,MAUI2023-PRE,protective_action_timing (as stated in the source),limited pre-front movement for some; many did not receive timely warning
+Coding_PreImpact,MAUI2023-PRE,timing_relative_to_local_impact,mixed / largely IMPACT_OVERLAPPING or worse
+Coding_PreImpact,MAUI2023-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,MAUI2023-PRE,source_id_used,dossier movement items
+Coding_PreImpact,MAUI2023-PRE,page_or_section,various
+Coding_PreImpact,MAUI2023-PRE,basis (quotation or summary),Some individuals acted protectively; systematic pre-impact exposure reduction for Lahaina is not established.
+Coding_PreImpact,MAUI2023-PRE,reason_for_judgement,UNRESOLVED under the strict gate.
+Coding_PreImpact,VALENCIA2024-PRE,unit_id,VALENCIA2024-PRE
+Coding_PreImpact,VALENCIA2024-PRE,event_id,VALENCIA2024
+Coding_PreImpact,VALENCIA2024-PRE,event,Valencia 2024
+Coding_PreImpact,VALENCIA2024-PRE,focal locality or sub-unit (state it),Utiel-Requena and Poyo / L'Horta Sud (differ)
+Coding_PreImpact,VALENCIA2024-PRE,actual_human_protective_action,YES (some documented departures)
+Coding_PreImpact,VALENCIA2024-PRE,casualty_independent_exposure_evidence,UNRESOLVED
+Coding_PreImpact,VALENCIA2024-PRE,local_impact_reference (what and when),rapid flooding in multiple municipalities
+Coding_PreImpact,VALENCIA2024-PRE,protective_action_timing (as stated in the source),departures during rising water in places
+Coding_PreImpact,VALENCIA2024-PRE,timing_relative_to_local_impact,mixed
+Coding_PreImpact,VALENCIA2024-PRE,strict_pre_impact_exposure_judgement,UNRESOLVED
+Coding_PreImpact,VALENCIA2024-PRE,source_id_used,dossier actual departure items
+Coding_PreImpact,VALENCIA2024-PRE,page_or_section,various
+Coding_PreImpact,VALENCIA2024-PRE,basis (quotation or summary),Some human movement is documented; strict pre-impact exposure reduction with clear timing is not established for the hardest-hit localities.
+Coding_PreImpact,VALENCIA2024-PRE,reason_for_judgement,UNRESOLVED.
+Coding_PreImpact,BLATTEN2025-PRE,unit_id,BLATTEN2025-PRE
+Coding_PreImpact,BLATTEN2025-PRE,event_id,BLATTEN2025
+Coding_PreImpact,BLATTEN2025-PRE,event,Blatten 2025
+Coding_PreImpact,BLATTEN2025-PRE,focal locality or sub-unit (state it),Blatten
+Coding_PreImpact,BLATTEN2025-PRE,actual_human_protective_action,YES
+Coding_PreImpact,BLATTEN2025-PRE,casualty_independent_exposure_evidence,YES
+Coding_PreImpact,BLATTEN2025-PRE,local_impact_reference (what and when),major mass movement / debris impact on the village
+Coding_PreImpact,BLATTEN2025-PRE,protective_action_timing (as stated in the source),residents moved out before the main event
+Coding_PreImpact,BLATTEN2025-PRE,timing_relative_to_local_impact,PRE_IMPACT
+Coding_PreImpact,BLATTEN2025-PRE,strict_pre_impact_exposure_judgement,YES
+Coding_PreImpact,BLATTEN2025-PRE,source_id_used,dossier protective measure and movement items
+Coding_PreImpact,BLATTEN2025-PRE,page_or_section,pre-impact records
+Coding_PreImpact,BLATTEN2025-PRE,basis (quotation or summary),"Actual human protective action, exposure reduction (village largely cleared), and timing before local impact are all documented."
+Coding_PreImpact,BLATTEN2025-PRE,reason_for_judgement,YES. All three gate conditions met.
+Coding_PreImpact,SUB-01,unit_id,SUB-01
+Coding_PreImpact,SUB-01,event_id,(event_id)
+Coding_PreImpact,SUB-01,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-02,unit_id,SUB-02
+Coding_PreImpact,SUB-02,event_id,(event_id)
+Coding_PreImpact,SUB-02,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-03,unit_id,SUB-03
+Coding_PreImpact,SUB-03,event_id,(event_id)
+Coding_PreImpact,SUB-03,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-04,unit_id,SUB-04
+Coding_PreImpact,SUB-04,event_id,(event_id)
+Coding_PreImpact,SUB-04,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-05,unit_id,SUB-05
+Coding_PreImpact,SUB-05,event_id,(event_id)
+Coding_PreImpact,SUB-05,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-06,unit_id,SUB-06
+Coding_PreImpact,SUB-06,event_id,(event_id)
+Coding_PreImpact,SUB-06,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-07,unit_id,SUB-07
+Coding_PreImpact,SUB-07,event_id,(event_id)
+Coding_PreImpact,SUB-07,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-08,unit_id,SUB-08
+Coding_PreImpact,SUB-08,event_id,(event_id)
+Coding_PreImpact,SUB-08,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-09,unit_id,SUB-09
+Coding_PreImpact,SUB-09,event_id,(event_id)
+Coding_PreImpact,SUB-09,event,"(sub-unit row, only if needed)"
+Coding_PreImpact,SUB-10,unit_id,SUB-10
+Coding_PreImpact,SUB-10,event_id,(event_id)
+Coding_PreImpact,SUB-10,event,"(sub-unit row, only if needed)"
+Coding_Mobilisation,MOB-01,unit_id,MOB-01
+Coding_Mobilisation,MOB-01,event_id,WJAPAN2018
+Coding_Mobilisation,MOB-01,event,West Japan heavy rain 2018
+Coding_Mobilisation,MOB-01,locality,"Mabi, Kurashiki"
+Coding_Mobilisation,MOB-01,authority (institution and what),Municipal / prefectural authorities; FDMA structures
+Coding_Mobilisation,MOB-01,authority_time,from 6 July
+Coding_Mobilisation,MOB-01,request (institution and what),Kurashiki City requested SDF dispatch
+Coding_Mobilisation,MOB-01,request_time,shortly after 02:00 7 July
+Coding_Mobilisation,MOB-01,dispatch (institution and what),FDMA requested Emergency Fire Response Teams from multiple prefectures
+Coding_Mobilisation,MOB-01,dispatch_time,from 6 July
+Coding_Mobilisation,MOB-01,arrival (institution and what),UNRESOLVED for first arrival at Mabi specifically
+Coding_Mobilisation,MOB-01,deployment (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-01,field_action (institution and what),"Shelter operations and response; event-wide peak ~42,000"
+Coding_Mobilisation,MOB-01,field_action_time,7-8 July
+Coding_Mobilisation,MOB-01,local_impact_reference (what and when),Oda River / Mabi overtopping ~23:45 6 July; deeper inundation into 7 July
+Coding_Mobilisation,MOB-01,temporal_relation,IMPACT_OVERLAPPING / POST for much of the external mobilisation
+Coding_Mobilisation,MOB-01,time_precision,approximate / date only for several steps
+Coding_Mobilisation,MOB-01,source_ids_used,JP-KURASHIKI-KENSHO|JP-FDMA-WP-H30-TOPICS1|JP-CAO-WG-H30-SANKO2
+Coding_Mobilisation,MOB-01,pages_or_sections,Mabi chronology and FDMA records
+Coding_Mobilisation,MOB-01,basis (quotation or summary),Municipal request for SDF after 02:00 on 7 July. FDMA multi-prefecture dispatch requests from 6 July. Local impact in Mabi began late on 6 July. First arrival timing at Mabi itself not isolated.
+Coding_Mobilisation,MOB-01,reason_for_judgement,Authority and request stages documented. Later stages lack clean locality-timed evidence for Mabi. External mobilisation largely overlaps or follows local impact onset.
+Coding_Mobilisation,MOB-02,unit_id,MOB-02
+Coding_Mobilisation,MOB-02,event_id,HAGIBIS2019
+Coding_Mobilisation,MOB-02,event,Typhoon Hagibis 2019
+Coding_Mobilisation,MOB-02,locality,Nationwide
+Coding_Mobilisation,MOB-02,authority (institution and what),National and prefectural emergency structures
+Coding_Mobilisation,MOB-02,authority_time,during approach
+Coding_Mobilisation,MOB-02,request (institution and what),Documented request patterns for response forces
+Coding_Mobilisation,MOB-02,request_time,during event
+Coding_Mobilisation,MOB-02,dispatch (institution and what),Response force mobilisation
+Coding_Mobilisation,MOB-02,dispatch_time,during event
+Coding_Mobilisation,MOB-02,arrival (institution and what),Cumulative arrival of forces
+Coding_Mobilisation,MOB-02,arrival_time,during event
+Coding_Mobilisation,MOB-02,deployment (institution and what),Deployment of response forces
+Coding_Mobilisation,MOB-02,deployment_time,during event
+Coding_Mobilisation,MOB-02,field_action (institution and what),Field response and protective support
+Coding_Mobilisation,MOB-02,field_action_time,during event
+Coding_Mobilisation,MOB-02,local_impact_reference (what and when),Typhoon landfall and associated river flooding
+Coding_Mobilisation,MOB-02,temporal_relation,IMPACT_OVERLAPPING for much of the mobilisation
+Coding_Mobilisation,MOB-02,time_precision,approximate / cumulative
+Coding_Mobilisation,MOB-02,source_ids_used,dossier mobilisation and response force items
+Coding_Mobilisation,MOB-02,pages_or_sections,various
+Coding_Mobilisation,MOB-02,basis (quotation or summary),Nationwide mobilisation of response forces is documented in cumulative terms. Fine-grained first-arrival timing relative to earliest local impacts is not isolated in the supplied items.
+Coding_Mobilisation,MOB-02,reason_for_judgement,"All stages have some documentary support at national/prefectural scale, but time precision is limited and much activity overlaps impact."
+Coding_Mobilisation,MOB-03,unit_id,MOB-03
+Coding_Mobilisation,MOB-03,event_id,LEKIMA2019
+Coding_Mobilisation,MOB-03,event,Typhoon Lekima 2019
+Coding_Mobilisation,MOB-03,locality,Zhejiang province
+Coding_Mobilisation,MOB-03,authority (institution and what),Provincial and lower emergency authorities
+Coding_Mobilisation,MOB-03,authority_time,pre-landfall
+Coding_Mobilisation,MOB-03,request (institution and what),Documented
+Coding_Mobilisation,MOB-03,request_time,pre- and during
+Coding_Mobilisation,MOB-03,dispatch (institution and what),Documented
+Coding_Mobilisation,MOB-03,dispatch_time,pre- and during
+Coding_Mobilisation,MOB-03,arrival (institution and what),Documented in aggregate
+Coding_Mobilisation,MOB-03,arrival_time,pre- and during
+Coding_Mobilisation,MOB-03,deployment (institution and what),Documented
+Coding_Mobilisation,MOB-03,deployment_time,pre- and during
+Coding_Mobilisation,MOB-03,field_action (institution and what),Preparatory and response field actions
+Coding_Mobilisation,MOB-03,field_action_time,pre- and during
+Coding_Mobilisation,MOB-03,local_impact_reference (what and when),Landfall and associated impacts in Zhejiang
+Coding_Mobilisation,MOB-03,temporal_relation,PRE_IMPACT for preparatory stages; IMPACT_OVERLAPPING later
+Coding_Mobilisation,MOB-03,time_precision,approximate
+Coding_Mobilisation,MOB-03,source_ids_used,dossier mobilisation items
+Coding_Mobilisation,MOB-03,pages_or_sections,various
+Coding_Mobilisation,MOB-03,basis (quotation or summary),Mobilisation stages are present in the record for Zhejiang. Exact clock times for first dispatch/arrival are not fully detailed in the summary items.
+Coding_Mobilisation,MOB-03,reason_for_judgement,Stages coded from available evidence; precision remains approximate.
+Coding_Mobilisation,MOB-04,unit_id,MOB-04
+Coding_Mobilisation,MOB-04,event_id,BLACKSUMMER2019
+Coding_Mobilisation,MOB-04,event,Black Summer 2019-20
+Coding_Mobilisation,MOB-04,locality,Whole season (no single event-wide reference)
+Coding_Mobilisation,MOB-04,authority (institution and what),State and federal authorities; multiple legal instruments
+Coding_Mobilisation,MOB-04,authority_time,season-long
+Coding_Mobilisation,MOB-04,request (institution and what),Repeated request patterns across jurisdictions
+Coding_Mobilisation,MOB-04,request_time,season
+Coding_Mobilisation,MOB-04,dispatch (institution and what),Large-scale dispatch of fire and emergency resources
+Coding_Mobilisation,MOB-04,dispatch_time,season
+Coding_Mobilisation,MOB-04,arrival (institution and what),Extensive
+Coding_Mobilisation,MOB-04,arrival_time,season
+Coding_Mobilisation,MOB-04,deployment (institution and what),Extensive deployment
+Coding_Mobilisation,MOB-04,deployment_time,season
+Coding_Mobilisation,MOB-04,field_action (institution and what),"Field firefighting, evacuation support, shelter operations"
+Coding_Mobilisation,MOB-04,field_action_time,season
+Coding_Mobilisation,MOB-04,local_impact_reference (what and when),Multiple fire runs across months; no single event-wide reference
+Coding_Mobilisation,MOB-04,temporal_relation,PRE_IMPACT relative to individual fire fronts in many cases; overall campaign spans the season
+Coding_Mobilisation,MOB-04,time_precision,date / period only for most aggregates
+Coding_Mobilisation,MOB-04,source_ids_used,"dossier authority, request, deployment and field action items"
+Coding_Mobilisation,MOB-04,pages_or_sections,season records
+Coding_Mobilisation,MOB-04,basis (quotation or summary),"The Black Summer campaign involved repeated, large-scale mobilisation across states. Individual firegrounds would show different timings; the supplied material supports season-level presence of all stages."
+Coding_Mobilisation,MOB-04,reason_for_judgement,All stages present at campaign scale. Not treated as a single timed episode.
+Coding_Mobilisation,MOB-05,unit_id,MOB-05
+Coding_Mobilisation,MOB-05,event_id,ZHENGZHOU2021
+Coding_Mobilisation,MOB-05,event,Zhengzhou 2021
+Coding_Mobilisation,MOB-05,locality,Mountainous districts
+Coding_Mobilisation,MOB-05,authority (institution and what),Central leadership directed PLA / People's Armed Police deployment
+Coding_Mobilisation,MOB-05,authority_time,not precisely timed in sources
+Coding_Mobilisation,MOB-05,request (institution and what),UNRESOLVED in supplied items for mountainous districts specifically
+Coding_Mobilisation,MOB-05,dispatch (institution and what),Military and armed-police deployment directed
+Coding_Mobilisation,MOB-05,dispatch_time,not precisely timed
+Coding_Mobilisation,MOB-05,arrival (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-05,deployment (institution and what),Deployment directed
+Coding_Mobilisation,MOB-05,deployment_time,not precisely timed
+Coding_Mobilisation,MOB-05,field_action (institution and what),Downstream resident transfers reported
+Coding_Mobilisation,MOB-05,field_action_time,around the event period
+Coding_Mobilisation,MOB-05,local_impact_reference (what and when),Extreme rainfall and flooding 20 July; mountainous districts timing differs from urban core
+Coding_Mobilisation,MOB-05,temporal_relation,UNRESOLVED
+Coding_Mobilisation,MOB-05,time_precision,unknown / not established
+Coding_Mobilisation,MOB-05,source_ids_used,CN-STATECOUNCIL-20220121|CN-MEM-20210721-392454
+Coding_Mobilisation,MOB-05,pages_or_sections,investigation and news releases
+Coding_Mobilisation,MOB-05,basis (quotation or summary),Central direction of military/armed-police deployment is recorded. Specific request–dispatch–arrival sequence and timing for mountainous districts are not established in the supplied passages. Transfer of downstream residents is noted.
+Coding_Mobilisation,MOB-05,reason_for_judgement,Authority/deployment direction present; intermediate stages and precise timing unresolved.
+Coding_Mobilisation,MOB-06,unit_id,MOB-06
+Coding_Mobilisation,MOB-06,event_id,ZHENGZHOU2021
+Coding_Mobilisation,MOB-06,event,Zhengzhou 2021
+Coding_Mobilisation,MOB-06,locality,Urban core
+Coding_Mobilisation,MOB-06,authority (institution and what),Municipal and higher emergency response (Level I)
+Coding_Mobilisation,MOB-06,authority_time,16:30 Level I response
+Coding_Mobilisation,MOB-06,request (institution and what),UNRESOLVED for specific urban-core force requests
+Coding_Mobilisation,MOB-06,dispatch (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-06,arrival (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-06,deployment (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-06,field_action (institution and what),Some emergency measures and transfers; urban flooding still severe
+Coding_Mobilisation,MOB-06,field_action_time,afternoon/evening 20 July
+Coding_Mobilisation,MOB-06,local_impact_reference (what and when),Urban flooding and infrastructure impacts afternoon/evening 20 July 2021
+Coding_Mobilisation,MOB-06,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-06,time_precision,approximate
+Coding_Mobilisation,MOB-06,source_ids_used,CN-MEM-QA-20220121|CN-STATECOUNCIL-20220121
+Coding_Mobilisation,MOB-06,pages_or_sections,investigation report
+Coding_Mobilisation,MOB-06,basis (quotation or summary),"Level I response at 16:30 is documented. Detailed mobilisation sequence for the urban core (dispatch, arrival, deployment of protective forces before inundation of critical sites) is not clearly established in the supplied material."
+Coding_Mobilisation,MOB-06,reason_for_judgement,Activation present; full mobilisation chain for urban core protective action remains unresolved.
+Coding_Mobilisation,MOB-07,unit_id,MOB-07
+Coding_Mobilisation,MOB-07,event_id,AHR2021
+Coding_Mobilisation,MOB-07,event,Ahr valley 2021
+Coding_Mobilisation,MOB-07,locality,Altenahr
+Coding_Mobilisation,MOB-07,authority (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-07,request (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-07,dispatch (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-07,arrival (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-07,deployment (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-07,field_action (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-07,local_impact_reference (what and when),Local flooding evening/night 14-15 July 2021; precise onset for Altenahr not isolated in the supplied dossier
+Coding_Mobilisation,MOB-07,temporal_relation,UNRESOLVED
+Coding_Mobilisation,MOB-07,time_precision,unknown
+Coding_Mobilisation,MOB-07,source_ids_used,DE-GSTA-20251027|DE-LT-RLP-UA18-1
+Coding_Mobilisation,MOB-07,pages_or_sections,IV.4; general Kreis passages
+Coding_Mobilisation,MOB-07,basis (quotation or summary),No locality-specific mobilisation sequence for Altenahr located in the supplied evidence items. Kreis-level Bundeswehr request and later arrival (first forces ~02:00) are recorded at district level only.
+Coding_Mobilisation,MOB-07,reason_for_judgement,Evidence from Kreis level is not transferred to Altenahr. Stages left UNRESOLVED.
+Coding_Mobilisation,MOB-07,coder_note,Dossier limitations note that arrival locality of first federal forces is not stated.
+Coding_Mobilisation,MOB-08,unit_id,MOB-08
+Coding_Mobilisation,MOB-08,event_id,AHR2021
+Coding_Mobilisation,MOB-08,event,Ahr valley 2021
+Coding_Mobilisation,MOB-08,locality,Bad Neuenahr-Ahrweiler
+Coding_Mobilisation,MOB-08,authority (institution and what),Kreis TEL / Landrat: Alarmstufe 4 at 17:40; Alarmstufe 5 at 22:04
+Coding_Mobilisation,MOB-08,authority_time,2021-07-14T17:40 / 22:04
+Coding_Mobilisation,MOB-08,request (institution and what),Kreis crisis staff alerted KVK; first forces requested ~22:00
+Coding_Mobilisation,MOB-08,request_time,approx 21:00-22:00
+Coding_Mobilisation,MOB-08,dispatch (institution and what),UNRESOLVED (dispatch of specific units to BNA not isolated)
+Coding_Mobilisation,MOB-08,arrival (institution and what),First federal forces arrival recorded ~02:00 (locality not specified)
+Coding_Mobilisation,MOB-08,arrival_time,2021-07-15T02:00
+Coding_Mobilisation,MOB-08,deployment (institution and what),UNRESOLVED (first operational task time not stated)
+Coding_Mobilisation,MOB-08,field_action (institution and what),Limited: fire service and others active; specific field protective actions in BNA incompletely timed
+Coding_Mobilisation,MOB-08,field_action_time,various after 22:00
+Coding_Mobilisation,MOB-08,local_impact_reference (what and when),Inundation of low-lying areas and facilities in Bad Neuenahr-Ahrweiler evening/night 14-15 July
+Coding_Mobilisation,MOB-08,temporal_relation,IMPACT_OVERLAPPING / POST_IMPACT for most external force arrival
+Coding_Mobilisation,MOB-08,time_precision,window / approximate
+Coding_Mobilisation,MOB-08,source_ids_used,DE-GSTA-20251027|DE-LT-RLP-UA18-1
+Coding_Mobilisation,MOB-08,pages_or_sections,"IV.4.a-b; PDF pp.1030-1032, 1162"
+Coding_Mobilisation,MOB-08,basis (quotation or summary),Authority and escalation at Kreis level clearly documented. Request to KVK/Bundeswehr between ~21:00-22:00. Arrival of first forces ~02:00 (locality unspecified). Deployment and field-action timing for BNA specifically remain unresolved in the supplied passages.
+Coding_Mobilisation,MOB-08,reason_for_judgement,Authority and request stages can be coded from Kreis records that cover BNA. Later stages lack clear locality-specific timing relative to local impact in BNA.
+Coding_Mobilisation,MOB-09,unit_id,MOB-09
+Coding_Mobilisation,MOB-09,event_id,AHR2021
+Coding_Mobilisation,MOB-09,event,Ahr valley 2021
+Coding_Mobilisation,MOB-09,locality,Sinzig
+Coding_Mobilisation,MOB-09,authority (institution and what),Included in the 22:04 Kreis order (50-m corridor covering Sinzig)
+Coding_Mobilisation,MOB-09,authority_time,2021-07-14T22:04
+Coding_Mobilisation,MOB-09,request (institution and what),UNRESOLVED (no Sinzig-specific request isolated)
+Coding_Mobilisation,MOB-09,dispatch (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-09,arrival (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-09,deployment (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-09,field_action (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-09,local_impact_reference (what and when),Flooding in Sinzig area evening/night 14-15 July; precise local onset not isolated
+Coding_Mobilisation,MOB-09,temporal_relation,UNRESOLVED
+Coding_Mobilisation,MOB-09,time_precision,unknown
+Coding_Mobilisation,MOB-09,source_ids_used,DE-GSTA-20251027
+Coding_Mobilisation,MOB-09,pages_or_sections,IV.4.b
+Coding_Mobilisation,MOB-09,basis (quotation or summary),Sinzig is named in the 22:04 limited corridor evacuation order. No separate mobilisation sequence (request–dispatch–arrival–deployment–field action) for Sinzig is located in the supplied dossier items.
+Coding_Mobilisation,MOB-09,reason_for_judgement,Only the protective-action order covering Sinzig is documented. Mobilisation stages for external or local forces specific to Sinzig remain unresolved.
+Coding_Mobilisation,MOB-10,unit_id,MOB-10
+Coding_Mobilisation,MOB-10,event_id,BCHEAT2021
+Coding_Mobilisation,MOB-10,event,BC heat dome 2021
+Coding_Mobilisation,MOB-10,locality,British Columbia
+Coding_Mobilisation,MOB-10,authority (institution and what),Provincial emergency structures
+Coding_Mobilisation,MOB-10,authority_time,during the heat dome
+Coding_Mobilisation,MOB-10,request (institution and what),High emergency call volumes
+Coding_Mobilisation,MOB-10,request_time,peak period
+Coding_Mobilisation,MOB-10,dispatch (institution and what),Ambulance and emergency response mobilisation
+Coding_Mobilisation,MOB-10,dispatch_time,peak period
+Coding_Mobilisation,MOB-10,arrival (institution and what),Response to calls; delays documented in places
+Coding_Mobilisation,MOB-10,arrival_time,peak period
+Coding_Mobilisation,MOB-10,deployment (institution and what),Cooling centres and emergency resources
+Coding_Mobilisation,MOB-10,deployment_time,during peak
+Coding_Mobilisation,MOB-10,field_action (institution and what),Cooling centre operations; emergency medical response
+Coding_Mobilisation,MOB-10,field_action_time,during peak
+Coding_Mobilisation,MOB-10,local_impact_reference (what and when),Peak heat late June 2021
+Coding_Mobilisation,MOB-10,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-10,time_precision,approximate / period
+Coding_Mobilisation,MOB-10,source_ids_used,"dossier emergency calls, ambulance, cooling centres items"
+Coding_Mobilisation,MOB-10,pages_or_sections,various
+Coding_Mobilisation,MOB-10,basis (quotation or summary),Emergency system activation and cooling-centre deployment are documented. Response was under extreme demand; timing is period-level rather than minute-level.
+Coding_Mobilisation,MOB-10,reason_for_judgement,Stages present at provincial scale during the peak; precision limited.
+Coding_Mobilisation,MOB-11,unit_id,MOB-11
+Coding_Mobilisation,MOB-11,event_id,OSONG2023
+Coding_Mobilisation,MOB-11,event,Osong underpass 2023
+Coding_Mobilisation,MOB-11,locality,Gungpyeong 2 underpass
+Coding_Mobilisation,MOB-11,authority (institution and what),Province stage-3 16:40 14 July; City stage-3 02:15 15 July
+Coding_Mobilisation,MOB-11,authority_time,14-15 July
+Coding_Mobilisation,MOB-11,request (institution and what),112 calls requesting control/evacuation; agency notices
+Coding_Mobilisation,MOB-11,request_time,07:02 and 07:58 15 July
+Coding_Mobilisation,MOB-11,dispatch (institution and what),UNRESOLVED / not effectively executed for the underpass
+Coding_Mobilisation,MOB-11,arrival (institution and what),Provincial fire service attended overflow location after 119 call; police did not attend after 112 calls (investigation finding)
+Coding_Mobilisation,MOB-11,arrival_time,after reports
+Coding_Mobilisation,MOB-11,deployment (institution and what),UNRESOLVED for underpass control
+Coding_Mobilisation,MOB-11,field_action (institution and what),Post-accident rescue of nine people
+Coding_Mobilisation,MOB-11,field_action_time,after ~08:40
+Coding_Mobilisation,MOB-11,local_impact_reference (what and when),Underpass inundation / accident ~08:40 15 July 2023
+Coding_Mobilisation,MOB-11,temporal_relation,POST_IMPACT for the effective field action (rescue)
+Coding_Mobilisation,MOB-11,time_precision,exact for some call times; approximate for others
+Coding_Mobilisation,MOB-11,source_ids_used,KR-OPM-PR-20230728|KR-OPM-NOTICE-20230717|KR-KTV-20230716-681213
+Coding_Mobilisation,MOB-11,pages_or_sections,investigation findings and notices
+Coding_Mobilisation,MOB-11,basis (quotation or summary),Duty stages and citizen/agency reports existed. Effective dispatch and deployment to control the underpass before inundation did not occur according to the investigation. Field action recorded is post-accident rescue.
+Coding_Mobilisation,MOB-11,reason_for_judgement,Authority and request stages have records. Dispatch–deployment–protective field action for the underpass failed or did not occur in time. Coded accordingly.
+Coding_Mobilisation,MOB-12,unit_id,MOB-12
+Coding_Mobilisation,MOB-12,event_id,MAUI2023
+Coding_Mobilisation,MOB-12,event,Maui / Lahaina 2023
+Coding_Mobilisation,MOB-12,locality,Lahaina
+Coding_Mobilisation,MOB-12,authority (institution and what),County and state emergency authorities
+Coding_Mobilisation,MOB-12,authority_time,morning 8 Aug 2023
+Coding_Mobilisation,MOB-12,request (institution and what),UNRESOLVED / contested in post-event record
+Coding_Mobilisation,MOB-12,dispatch (institution and what),UNRESOLVED for timely protective dispatch to Lahaina
+Coding_Mobilisation,MOB-12,arrival (institution and what),UNRESOLVED for pre-fire-front protective resources
+Coding_Mobilisation,MOB-12,deployment (institution and what),UNRESOLVED
+Coding_Mobilisation,MOB-12,field_action (institution and what),Some resident self-movement; organised protective field action before the fire front not established
+Coding_Mobilisation,MOB-12,field_action_time,morning 8 Aug
+Coding_Mobilisation,MOB-12,local_impact_reference (what and when),Fire front reaching Lahaina 8 Aug 2023
+Coding_Mobilisation,MOB-12,temporal_relation,largely IMPACT_OVERLAPPING or POST for organised mobilisation
+Coding_Mobilisation,MOB-12,time_precision,approximate
+Coding_Mobilisation,MOB-12,source_ids_used,dossier mobilisation and movement items
+Coding_Mobilisation,MOB-12,pages_or_sections,various
+Coding_Mobilisation,MOB-12,basis (quotation or summary),"Authority structures existed. A clear, timed request–dispatch–arrival–deployment chain that produced effective pre-impact protection for Lahaina is not established in the supplied material."
+Coding_Mobilisation,MOB-12,reason_for_judgement,Most stages after authority remain unresolved or unsupported for pre-impact protective effect in Lahaina.
+Coding_Mobilisation,MOB-13,unit_id,MOB-13
+Coding_Mobilisation,MOB-13,event_id,VALENCIA2024
+Coding_Mobilisation,MOB-13,event,Valencia 2024
+Coding_Mobilisation,MOB-13,locality,Utiel-Requena
+Coding_Mobilisation,MOB-13,authority (institution and what),Regional / local emergency authorities
+Coding_Mobilisation,MOB-13,authority_time,during the event
+Coding_Mobilisation,MOB-13,request (institution and what),Documented in places
+Coding_Mobilisation,MOB-13,request_time,during the event
+Coding_Mobilisation,MOB-13,dispatch (institution and what),Documented in places
+Coding_Mobilisation,MOB-13,dispatch_time,during the event
+Coding_Mobilisation,MOB-13,arrival (institution and what),Documented in places
+Coding_Mobilisation,MOB-13,arrival_time,during the event
+Coding_Mobilisation,MOB-13,deployment (institution and what),Documented in places
+Coding_Mobilisation,MOB-13,deployment_time,during the event
+Coding_Mobilisation,MOB-13,field_action (institution and what),Some field response and movement support
+Coding_Mobilisation,MOB-13,field_action_time,during flooding
+Coding_Mobilisation,MOB-13,local_impact_reference (what and when),Flooding in Utiel-Requena area
+Coding_Mobilisation,MOB-13,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-13,time_precision,approximate
+Coding_Mobilisation,MOB-13,source_ids_used,"dossier activation, request, dispatch, arrival items"
+Coding_Mobilisation,MOB-13,pages_or_sections,various
+Coding_Mobilisation,MOB-13,basis (quotation or summary),Mobilisation elements are present for the broader event. Locality-specific clean sequencing for Utiel-Requena is limited in the supplied summaries.
+Coding_Mobilisation,MOB-13,reason_for_judgement,Stages partially supported; precision and completeness limited.
+Coding_Mobilisation,MOB-14,unit_id,MOB-14
+Coding_Mobilisation,MOB-14,event_id,VALENCIA2024
+Coding_Mobilisation,MOB-14,event,Valencia 2024
+Coding_Mobilisation,MOB-14,locality,Poyo / L'Horta Sud
+Coding_Mobilisation,MOB-14,authority (institution and what),Regional / local
+Coding_Mobilisation,MOB-14,authority_time,during the event
+Coding_Mobilisation,MOB-14,request (institution and what),Documented in places
+Coding_Mobilisation,MOB-14,request_time,during
+Coding_Mobilisation,MOB-14,dispatch (institution and what),Documented in places
+Coding_Mobilisation,MOB-14,dispatch_time,during
+Coding_Mobilisation,MOB-14,arrival (institution and what),Documented in places
+Coding_Mobilisation,MOB-14,arrival_time,during
+Coding_Mobilisation,MOB-14,deployment (institution and what),Documented in places
+Coding_Mobilisation,MOB-14,deployment_time,during
+Coding_Mobilisation,MOB-14,field_action (institution and what),Some field action; many residents still caught by rapid flooding
+Coding_Mobilisation,MOB-14,field_action_time,during
+Coding_Mobilisation,MOB-14,local_impact_reference (what and when),Rapid flooding in Poyo / L'Horta Sud
+Coding_Mobilisation,MOB-14,temporal_relation,IMPACT_OVERLAPPING
+Coding_Mobilisation,MOB-14,time_precision,approximate
+Coding_Mobilisation,MOB-14,source_ids_used,dossier items for the event
+Coding_Mobilisation,MOB-14,pages_or_sections,various
+Coding_Mobilisation,MOB-14,basis (quotation or summary),Similar to other Valencia localities: mobilisation elements exist but effective pre-impact sequencing for the hardest-hit zones is not cleanly established.
+Coding_Mobilisation,MOB-14,reason_for_judgement,Partial support for stages; overall protective effect incomplete.
+Coding_Mobilisation,MOB-15,unit_id,MOB-15
+Coding_Mobilisation,MOB-15,event_id,BLATTEN2025
+Coding_Mobilisation,MOB-15,event,Blatten 2025
+Coding_Mobilisation,MOB-15,locality,Blatten
+Coding_Mobilisation,MOB-15,authority (institution and what),Cantonal / local authorities; escalation for protective measures
+Coding_Mobilisation,MOB-15,authority_time,pre-impact
+Coding_Mobilisation,MOB-15,request (institution and what),Documented as part of protective decision
+Coding_Mobilisation,MOB-15,request_time,pre-impact
+Coding_Mobilisation,MOB-15,dispatch (institution and what),Resources for evacuation / clearance
+Coding_Mobilisation,MOB-15,dispatch_time,pre-impact
+Coding_Mobilisation,MOB-15,arrival (institution and what),Support for movement of residents
+Coding_Mobilisation,MOB-15,arrival_time,pre-impact
+Coding_Mobilisation,MOB-15,deployment (institution and what),Deployment to enable clearance
+Coding_Mobilisation,MOB-15,deployment_time,pre-impact
+Coding_Mobilisation,MOB-15,field_action (institution and what),Residents moved; village largely cleared before main impact
+Coding_Mobilisation,MOB-15,field_action_time,pre-impact
+Coding_Mobilisation,MOB-15,local_impact_reference (what and when),Major mass-movement / debris impact on Blatten
+Coding_Mobilisation,MOB-15,temporal_relation,PRE_IMPACT
+Coding_Mobilisation,MOB-15,time_precision,sufficient to establish pre-impact relation
+Coding_Mobilisation,MOB-15,source_ids_used,dossier mobilisation and protective measure items
+Coding_Mobilisation,MOB-15,pages_or_sections,pre-impact records
+Coding_Mobilisation,MOB-15,basis (quotation or summary),"Authority, decision and execution of protective movement of the population occurred before the main impact. The village was largely cleared."
+Coding_Mobilisation,MOB-15,reason_for_judgement,Full chain present and pre-impact. Clear positive case.

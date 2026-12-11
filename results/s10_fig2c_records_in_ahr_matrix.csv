@@ -1,0 +1,3 @@
+variable,rows_found,evidence_status,execution_state,source_id,source_section,time_precision
+protective_action_street_planned,1,OBSERVED,PLANNED,DE-GSTA-20251027,IV.4.b,APPROXIMATE
+protective_action_street_executed,1,UNRESOLVED,UNRESOLVED,DE-GSTA-20251027,IV.4.b|V,UNKNOWN

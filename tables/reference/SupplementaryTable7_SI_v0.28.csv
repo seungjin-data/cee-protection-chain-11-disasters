@@ -1,0 +1,13 @@
+Quantity or statement,As submitted,Corrected,Cells changed / leave-one-event-out
+S1,10 / 0 / 1,11 / 0 / 0,Black Summer 2019-20
+S2,10 / 0 / 1,10 / 0 / 1,none
+S3,10 / 0 / 1,11 / 0 / 0,Valencia 2024
+S4,9 / 1 / 1,10 / 1 / 0,Black Summer 2019-20
+S5,7 / 0 / 4,8 / 0 / 3,Maui 2023
+All stage cells,46 of 55 observed,50 of 55 observed,4 cells
+Discontinuity assignments,"5 discontinuities, 1 connected chain, 5 no assignment","5 discontinuities, 1 connected chain, 5 no assignment",none
+S1 and S3 observed in every event,Does not hold,Holds,Holds in 0 of 11 (submitted) and 11 of 11 (corrected) exclusion sets
+S5 the least often observed stage,Holds,Holds,Holds in 11 of 11 (submitted) and 11 of 11 (corrected) exclusion sets
+Upstream stages (S1-S3) observed at least as often as downstream stages (S4-S5),Holds,Holds,Holds in 11 of 11 (submitted) and 11 of 11 (corrected) exclusion sets
+Each discontinuity at a different transition,Holds,Holds,Holds in 11 of 11 (submitted) and 11 of 11 (corrected) exclusion sets
+A connected chain present,Holds,Holds,Holds in 10 of 11 (submitted) and 10 of 11 (corrected) exclusion sets

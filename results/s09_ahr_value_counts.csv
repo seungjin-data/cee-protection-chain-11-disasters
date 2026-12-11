@@ -1,0 +1,10 @@
+column,value,v1.0.0,v1.1.0
+evidence_status,OBSERVED,67,67
+evidence_status,UNRESOLVED,15,15
+execution_state,,35,36
+execution_state,COMPLETED,24,23
+execution_state,INITIATED,9,9
+execution_state,NOT_EXECUTED,3,3
+execution_state,PARTIAL,2,2
+execution_state,PLANNED,4,4
+execution_state,UNRESOLVED,5,5

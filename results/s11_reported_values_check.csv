@@ -1,0 +1,20 @@
+quantity,reported_in_manuscript,computed,result
+events,11,11,MATCH
+countries,9,9,MATCH
+event_locality_records,15,15,MATCH
+observed_by_stage_corrected,"[11, 10, 11, 10, 8]","[11, 10, 11, 10, 8]",MATCH
+observed_by_stage_submitted,"[10, 10, 10, 9, 7]","[10, 10, 10, 9, 7]",MATCH
+stage_cells_observed_unresolved_nonexecution,"[50, 4, 1]","[50, 4, 1]",MATCH
+primary_connected_none,"[5, 1, 5]","[5, 1, 5]",MATCH
+table2_symbols,"[37, 12, 41]","[37, 12, 41]",MATCH
+cohen_kappa_stages,"[""0.48"", ""0.48"", ""0.55""]","[""0.48"", ""0.48"", ""0.55""]",MATCH
+cohen_kappa_discontinuity,"[""0.44"", ""0.00"", ""0.00""]","[""0.44"", ""0.00"", ""0.00""]",MATCH
+fleiss_kappa_stages,"""0.50""","""0.50""",MATCH
+fleiss_kappa_discontinuity,"""0.07""","""0.07""",MATCH
+differing_units,25,25,MATCH
+strict_preimpact_yes_events,"[""BLATTEN2025""]","[""BLATTEN2025""]",MATCH
+strict_preimpact_yes_locality_no_unresolved,"[1, 1, 2, 7]","[1, 1, 2, 7]",MATCH
+table1_cells_differing_from_manuscript,0,0,MATCH
+table2_cells_differing_from_manuscript,0,0,MATCH
+supplementary_table_1_classification_cells_differing,0,0,MATCH
+leave_one_out_rows_differing_from_supplementary_table_6,0,0,MATCH

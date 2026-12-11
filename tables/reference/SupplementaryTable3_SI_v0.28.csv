@@ -1,0 +1,21 @@
+Comparison,n,Agreements,Raw agreement,Kappa
+Stage evidence status (S1-S5): first returns (primary analysis),Stage evidence status (S1-S5): first returns (primary analysis),Stage evidence status (S1-S5): first returns (primary analysis),Stage evidence status (S1-S5): first returns (primary analysis),Stage evidence status (S1-S5): first returns (primary analysis)
+Submitted - Coder B,55,48,87.3%,0.478 (Cohen)
+Submitted - Coder C,55,47,85.5%,0.479 (Cohen)
+Coder B - Coder C,55,49,89.1%,0.552 (Cohen)
+Three codings,55,45 unanimous; 9 two agree; 1 all differ,87.3% (mean pairwise),0.500 (Fleiss)
+Stage evidence status (S1-S5): final return of Coder B (sensitivity),Stage evidence status (S1-S5): final return of Coder B (sensitivity),Stage evidence status (S1-S5): final return of Coder B (sensitivity),Stage evidence status (S1-S5): final return of Coder B (sensitivity),Stage evidence status (S1-S5): final return of Coder B (sensitivity)
+"Submitted - Coder B, final return",55,42,76.4%,0.309 (Cohen)
+Three codings with the final return,55,41 unanimous; 14 two agree,83.0% (mean pairwise),0.468 (Fleiss)
+Primary discontinuity: first returns (primary analysis),Primary discontinuity: first returns (primary analysis),Primary discontinuity: first returns (primary analysis),Primary discontinuity: first returns (primary analysis),Primary discontinuity: first returns (primary analysis)
+Submitted - Coder B,11,6,54.5%,0.439 (Cohen)
+Submitted - Coder C,10,5,50.0%,0.000 (Cohen)
+Coder B - Coder C,10,3,30.0%,0.000 (Cohen)
+Three codings,10,3 unanimous; 4 two agree; 3 all differ,43.3% (mean pairwise),0.069 (Fleiss)
+Primary discontinuity: sensitivity,Primary discontinuity: sensitivity,Primary discontinuity: sensitivity,Primary discontinuity: sensitivity,Primary discontinuity: sensitivity
+"Submitted - Coder B, final return",11,5,45.5%,0.327 (Cohen)
+Three codings; the off-list entry of Coder C read as the nearest listed category,11,3 unanimous,-,0.127 (Fleiss)
+Six assignments of the submitted classification reproduced,Six assignments of the submitted classification reproduced,Six assignments of the submitted classification reproduced,Six assignments of the submitted classification reproduced,Six assignments of the submitted classification reproduced
+"Coder B, first return",6,"3 (Osong, Maui, Blatten)",-,-
+"Coder B, final return",6,"3 (Ahr, Osong, Blatten)",-,-
+Coder C,6,0 of 5 comparable (no assignment in five; the entry for Osong is not on the category list),-,-
